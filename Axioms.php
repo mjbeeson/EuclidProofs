@@ -2657,16 +2657,6 @@ $results = array(
 		      ),
 		 array("ORCRPQAB|CRPQAC")
 			),			
-	new Theorem("lemma","III.04helper",
-				array("EEFAFB",
-						"EEFAFC",
-						"EEFAFD",
-						"BEAEC",
-						"BEBED",
-						"NCABC"
-						),
-						array("ORCRACFB|CRACFD|BEAFC")
-				),
 	 new Theorem( "lemma", "outsidesecant",
 	 			array("CIJEPQ",
 						"NEPQ", 
@@ -2688,20 +2678,6 @@ $results = array(
 						"BEABC"          // C past B from A
 						),
 				array("OCCJ")          // C is outside J
-				),
-	new Theorem( "proposition", "III.04",
-		// if chords AB and CD bisect each other at E, then E is the center
-			   array("CIJFFA",
-					 "EEFAFB",
-					 "EEFAFC",
-					 "EEFAFD",
-					 "NCACF",
-					 "NCBDF",
-					 "CUABCDE",
-					 "MIAEC",
-					 "MIBED"
-					),
-				array("EQEF")
 				),
 	new Theorem("lemma", "angleorderNC",
 				array("AOABCDEF"),
@@ -2971,6 +2947,19 @@ new Theorem("lemma","twosides",
 				array( "ORSSPQAB|OSPABQ"
 				)
 			), 
+new Theorem( "proposition", "III.04",
+		// if chords AC and BD bisect each other at E, then E is the center F
+		// (moved after twosides, which its proof uses)
+			   array("CIJFFA",
+					 "EEFAFB",
+					 "EEFAFC",
+					 "EEFAFD",
+					 "CUACBDE",  // AC cuts BD at E
+					 "MIAEC",
+					 "MIBED"
+					),
+				array("EQEF")
+				),
 new Theorem("lemma", "twosidescqhelper",
 	// the same-side case of twosidescq, after the points on BD are ordered
 			array("EEFAFB",

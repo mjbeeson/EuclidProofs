@@ -2,25 +2,115 @@ CIJFFA
 EEFAFB
 EEFAFC
 EEFAFD
-NCACF
-NCBDF
-CUABCDE
+CUACBDE
 MIAEC
 MIBED
-CUCDABE   lemma:cutsymmetric
-NCCDA  defn:cut
-NCCDB  defn:cut
-NCADC  lemma:NCorder
-BEBED  defn:midpoint
-BEAEC  defn:midpoint
-
+BEAEC    defn:cut
+BEBED    defn:cut
+NCACB    defn:cut
+NCACD    defn:cut
+NCABC    lemma:NCorder
+NCADC    lemma:NCorder
 EEAEEC defn:midpoint
 EEBEED defn:midpoint
 EEEDDE cn:equalityreverse
 EEBEDE lemma:congruencetransitive
 EEECCE cn:equalityreverse
 EEAECE lemma:congruencetransitive
-NEEF   assumption
+NEEF assumption
+	COACF  assumption
+		OREQAC|EQAF|EQCF|BECAF|BEACF|BEAFC  defn:collinear
+		cases EQEF:EQAC|EQAF|EQCF|BECAF|BEACF|BEAFC
+			case 1:EQAC
+				NEEF  assumption
+					NEAC  lemma:NCdistinct
+				EQEF  reductio
+			qedcase
+			case 2:EQAF
+				NEEF  assumption
+					EEAAAC  cn:equalitysub
+					EEACAA  lemma:congruencesymmetric
+					NEAC  lemma:NCdistinct
+					NEAA  axiom:nocollapse
+					EQAA  cn:equalityreflexive
+				EQEF  reductio
+			qedcase
+			case 3:EQCF
+				NEEF  assumption
+					EECACC  cn:equalitysub
+					NECA  lemma:NCdistinct
+					NECC  axiom:nocollapse
+					EQCC  cn:equalityreflexive
+				EQEF  reductio
+			qedcase
+			case 4:BECAF
+				NEEF  assumption
+					BEFAC  axiom:betweennesssymmetry
+					NOEEFAFC  lemma:partnotequalwhole
+				EQEF  reductio
+			qedcase
+			case 5:BEACF
+				NEEF  assumption
+					BEFCA  axiom:betweennesssymmetry
+					EEFCFA  lemma:congruencesymmetric
+					NOEEFCFA  lemma:partnotequalwhole
+				EQEF  reductio
+			qedcase
+			case 6:BEAFC
+				EEAFFC  lemma:congruenceflip
+				MIAFC  defn:midpoint
+				EQEF  lemma:midpointunique
+			qedcase
+		EQEF  cases
+	NCACF  reductio
+	EEFBFA  lemma:congruencesymmetric
+	EEFBFD  lemma:congruencetransitive
+	EEFDFA  lemma:congruencesymmetric
+	EEFDFB  lemma:congruencetransitive
+	NEBD  lemma:betweennotequal
+	NEBA  lemma:NCdistinct
+	NEDA  lemma:NCdistinct
+	COBDF  assumption
+		OREQBD|EQBF|EQDF|BEDBF|BEBDF|BEBFD  defn:collinear
+		cases EQEF:EQBD|EQBF|EQDF|BEDBF|BEBDF|BEBFD
+			case 1:EQBD
+				NEEF  assumption
+					NEBD
+				EQEF  reductio
+			qedcase
+			case 2:EQBF
+				NEEF  assumption
+					EEBABB  cn:equalitysub
+					NEBB  axiom:nocollapse
+					EQBB  cn:equalityreflexive
+				EQEF  reductio
+			qedcase
+			case 3:EQDF
+				NEEF  assumption
+					EEDADD  cn:equalitysub
+					NEDD  axiom:nocollapse
+					EQDD  cn:equalityreflexive
+				EQEF  reductio
+			qedcase
+			case 4:BEDBF
+				NEEF  assumption
+					BEFBD  axiom:betweennesssymmetry
+					NOEEFBFD  lemma:partnotequalwhole
+				EQEF  reductio
+			qedcase
+			case 5:BEBDF
+				NEEF  assumption
+					BEFDB  axiom:betweennesssymmetry
+					NOEEFDFB  lemma:partnotequalwhole
+				EQEF  reductio
+			qedcase
+			case 6:BEBFD
+				EEBFFD  lemma:congruenceflip
+				MIBFD  defn:midpoint
+				EQEF  lemma:midpointunique
+			qedcase
+		EQEF  cases
+	NCBDF  reductio
 	NEFE  lemma:inequalitysymmetric
 	EEFBFD cn:congruencetransitive
 	EEBFDF lemma:congruenceflip
@@ -43,16 +133,26 @@ NEEF   assumption
 	EABEFAEF lemma:Euclid4
 	EABEFCEF lemma:Euclid4
 	NEAE  lemma:betweennotequal
-	NCABC  defn:cut
-	NCABD  defn:cut
-
-	ORCRACFB|CRACFD|BEAFC lemma:III.04helper
-	cases EQEF:CRACFB|CRACFD|BEAFC
-		case 1:CRACFB
+	NEFA  lemma:NCdistinct
+	NEAC  lemma:NCdistinct
+	EEFAFA  cn:congruencereflexive
+	ONAJ  defn:on
+	EEFCFA  lemma:congruencesymmetric
+	ONCJ  defn:on
+	NEFB  lemma:NCdistinct
+	ORSSFBAC|OSFACB  lemma:twosides
+	cases EQEF:SSFBAC|OSFACB
+		case 1:OSFACB
+			ANBEFMB+COACM+NCACF  defn:oppositeside
+			BEFMB
+			COACM
+			EEFMFM  cn:congruencereflexive
+			LTFMFB  defn:lessthan
+			LTFMFA  lemma:lessthancongruence
+			OREQMF|LTFMFA
+			ICMJ  defn:inside
+			BEAMC  lemma:III.02converse
 			NEEF  assumption
-				ANBEAMC+BEFMB  defn:cross
-				BEAMC
-				BEFMB
 				BEBMF  axiom:betweennesssymmetry
 			  % as in Euclid's diagram
 				EQBB   cn:equalityreflexive
@@ -145,12 +245,21 @@ NEEF   assumption
 				NOBEAME
 				EQME  axiom:connectivity
 			EQEF reductio
-			qedcase
-		case 2: CRACFD  
-				% The case Euclid did not present
-			ANBEAMC+BEFMD  defn:cross
-			BEAMC
+		qedcase
+		case 2:SSFBAC
+			COAEC  defn:collinear
+			COACE  lemma:collinearorder
+			OSBACD  defn:oppositeside
+			OSFACD  lemma:planeseparation
+			ANBEFMD+COACM+NCACF  defn:oppositeside
 			BEFMD
+			COACM
+			EEFMFM  cn:congruencereflexive
+			LTFMFD  defn:lessthan
+			LTFMFA  lemma:lessthancongruence
+			OREQMF|LTFMFA
+			ICMJ  defn:inside
+			BEAMC  lemma:III.02converse
 			BEDMF  axiom:betweennesssymmetry
 			EQDD   cn:equalityreflexive
 			NEED   lemma:betweennotequal
@@ -252,14 +361,6 @@ NEEF   assumption
 			NEEF assumption
 				EQME
 			EQEF reductio
-			qedcase
-		case 3: BEAFC
-			COAFC  defn:collinear
-			COACF  lemma:collinearorder
-			NEEF  assumption
-				NCACF 
-			EQEF  reductio
-			qedcase
-	EQEF cases
-EQEF reductio
-
+		qedcase
+	EQEF  cases
+EQEF  reductio
