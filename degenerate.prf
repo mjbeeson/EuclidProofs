@@ -1,0 +1,27 @@
+CIJEED
+ONGJ
+ONHJ
+NEGH
+BEAED
+ONAJ
+ONDJ
+BEEFD
+EEFGFH
+NEEG     lemma:centernotoncircle
+BEAEF    axiom:innertransitivity
+NOANCOADG+COADH  proposition:III.07Bhelper2
+NOORNCADG|NCADH  assumption
+	ANCOADG+COADH
+ORNCADG|NCADH  reductio
+NEHG     lemma:inequalitysymmetric
+EEFHFG   lemma:congruencesymmetric
+cases ANNCADG+NCADH:NCADG|NCADH
+	case 1:NCADG
+		NCADH    proposition:III.07B-NC
+		ANNCADG+NCADH
+	qedcase
+	case 2:NCADH
+		NCADG    proposition:III.07B-NC
+		ANNCADG+NCADH
+	qedcase
+ANNCADG+NCADH  cases

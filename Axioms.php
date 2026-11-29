@@ -2782,6 +2782,22 @@ new Theorem("proposition", "III.07B-NC",
 					),
 				array("NCADK")
 			),
+new Theorem("lemma", "degenerate",
+	// neither of two points on the circle equidistant from F is collinear with the diameter AD through F
+			array("CIJEED",
+					"ONGJ",
+					"ONHJ",
+					"NEGH",
+					"BEAED",
+					"ONAJ",
+					"ONDJ",
+					"BEEFD",
+					"EEFGFH"
+				 ),
+			array("NCADG",
+					"NCADH"
+				 )
+			),
 new Theorem("lemma", "crosssymmetric",
 				array("CRABCD"),
 				array("CRCDAB")
