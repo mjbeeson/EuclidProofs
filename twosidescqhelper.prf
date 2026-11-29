@@ -1,0 +1,66 @@
+EEFAFB
+EEFAFC
+EEFAFD
+EEFAFR
+NEFA
+NEAB
+NEAD
+NEBC
+NEBD
+NERB
+NERC
+BEBMD
+BEAMR
+BECVR
+BEBMV
+CIJFFA   postulate:Euclid3
+EEFAFA   cn:congruencereflexive
+ONAJ     defn:on
+EEFBFA   lemma:congruencesymmetric
+ONBJ     defn:on
+EEFCFA   lemma:congruencesymmetric
+ONCJ     defn:on
+EEFDFA   lemma:congruencesymmetric
+ONDJ     defn:on
+EEFRFA   lemma:congruencesymmetric
+ONRJ     defn:on
+NECB     lemma:inequalitysymmetric
+NEBA     lemma:inequalitysymmetric
+NEDA     lemma:inequalitysymmetric
+BERVC    axiom:betweennesssymmetry
+CORCB    assumption
+	COBRC  lemma:collinearorder
+	EQCB   lemma:nothreeoncircle
+NCRCB    reductio
+ANBEBWC+BERMW  postulate:Pasch-outer
+BEBWC
+BERMW
+ICWJ     proposition:III.02
+COAMR    defn:collinear
+COMRA    lemma:collinearorder
+CORMW    defn:collinear
+COMRW    lemma:collinearorder
+NEMR     lemma:betweennotequal
+NEAR     lemma:betweennotequal
+CORAW    lemma:collinear4
+COARW    lemma:collinearorder
+BEAWR    lemma:III.02converse
+BEWMR    axiom:betweennesssymmetry
+BEAWM    lemma:3.6c
+COBDA    assumption
+	COABD  lemma:collinearorder
+	EQDA   lemma:nothreeoncircle
+NCBDA    reductio
+ANBEAZD+BEBWZ  postulate:Pasch-outer
+BEAZD
+BEBWZ
+ICZJ     proposition:III.02
+COBWC    defn:collinear
+COWBC    lemma:collinearorder
+COBWZ    defn:collinear
+COWBZ    lemma:collinearorder
+NEBW     lemma:betweennotequal
+NEWB     lemma:inequalitysymmetric
+COBCZ    lemma:collinear4
+BEBZC    lemma:III.02converse
+CRADBC   defn:cross

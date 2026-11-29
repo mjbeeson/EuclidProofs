@@ -1,0 +1,125 @@
+EEFAFB
+EEFAFC
+EEFAFP
+EEFAFQ
+NEAB
+NEAC
+NEBC
+NEPQ
+BEBEC
+BEPEQ
+NEAP
+NEAQ
+NEPB
+NEPC
+NEQB
+NEQC
+EQFA     assumption
+	EQAF   lemma:equalitysymmetric
+	EQAA   cn:equalityreflexive
+	EEFAFB
+	EEAAAB  cn:equalitysub
+	EEABAA  lemma:congruencesymmetric
+	NEAA   axiom:nocollapse
+NEFA     reductio
+CIJFFA   postulate:Euclid3
+EEFAFA   cn:congruencereflexive
+ONAJ     defn:on
+EEFBFA   lemma:congruencesymmetric
+ONBJ     defn:on
+EEFCFA   lemma:congruencesymmetric
+ONCJ     defn:on
+EEFPFA   lemma:congruencesymmetric
+ONPJ     defn:on
+EEFQFA   lemma:congruencesymmetric
+ONQJ     defn:on
+NEQP     lemma:inequalitysymmetric
+NECP     lemma:inequalitysymmetric
+NEBP     lemma:inequalitysymmetric
+NEBQ     lemma:inequalitysymmetric
+NEEQ     lemma:betweennotequal
+NEPE     lemma:betweennotequal
+NEEP     lemma:inequalitysymmetric
+COPEQ    defn:collinear
+COEPQ    lemma:collinearorder
+COEQP    lemma:collinearorder
+NOORCRACQP|CRAQCP|CRAPQC  assumption
+	ANNOCRACQP+NOCRAQCP+NOCRAPQC
+	NOCRACQP
+	NOCRAQCP
+	NOCRAPQC
+	CRACQP   postulate:cyclicquad
+ORCRACQP|CRAQCP|CRAPQC  reductio
+cases ORCRPQAB|CRPQAC:CRACQP|CRAQCP|CRAPQC
+	case 1:CRACQP
+		ANBEAMC+BEQMP  defn:cross
+		BEAMC
+		BEQMP
+		BEPMQ    axiom:betweennesssymmetry
+		CRPQAC   defn:cross
+		ORCRPQAB|CRPQAC
+	qedcase
+	case 2:CRAQCP
+		ANBEAMQ+BECMP  defn:cross
+		BEAMQ
+		BECMP
+		BEQMA    axiom:betweennesssymmetry
+		BEQEP    axiom:betweennesssymmetry
+		COQPC    assumption
+			COCPQ  lemma:collinearorder
+			EQQC   lemma:nothreeoncircle
+		NCQPC    reductio
+		ANBEQDM+BECDE  postulate:Pasch-inner
+		BEQDM
+		BECDE
+		BEEDC    axiom:betweennesssymmetry
+		BEBED    lemma:3.6c
+		BEQDA    lemma:3.6b
+		COQAB    assumption
+			EQBQ   lemma:nothreeoncircle
+		NCQAB    reductio
+		ANBEBGA+BEQEG  postulate:Pasch-outer
+		BEBGA
+		BEQEG
+		ICGJ     proposition:III.02
+		COQEG    defn:collinear
+		COEQG    lemma:collinearorder
+		COQPG    lemma:collinear4
+		COPQG    lemma:collinearorder
+		BEPGQ    lemma:III.02converse
+		BEAGB    axiom:betweennesssymmetry
+		CRPQAB   defn:cross
+		ORCRPQAB|CRPQAC
+	qedcase
+	case 3:CRAPQC
+		ANBEAMP+BEQMC  defn:cross
+		BEAMP
+		BEQMC
+		BEPMA    axiom:betweennesssymmetry
+		BECMQ    axiom:betweennesssymmetry
+		COPQC    assumption
+			COCQP  lemma:collinearorder
+			EQPC   lemma:nothreeoncircle
+		NCPQC    reductio
+		ANBEPDM+BECDE  postulate:Pasch-inner
+		BEPDM
+		BECDE
+		BEEDC    axiom:betweennesssymmetry
+		BEBED    lemma:3.6c
+		BEPDA    lemma:3.6b
+		COPAB    assumption
+			EQBP   lemma:nothreeoncircle
+		NCPAB    reductio
+		ANBEBGA+BEPEG  postulate:Pasch-outer
+		BEBGA
+		BEPEG
+		ICGJ     proposition:III.02
+		COPEG    defn:collinear
+		COEPG    lemma:collinearorder
+		COPQG    lemma:collinear4
+		BEPGQ    lemma:III.02converse
+		BEAGB    axiom:betweennesssymmetry
+		CRPQAB   defn:cross
+		ORCRPQAB|CRPQAC
+	qedcase
+ORCRPQAB|CRPQAC  cases

@@ -47,7 +47,7 @@ NEKG          assumption
   NEHD           lemma:NCdistinct
   NEEG            lemma:centernotoncircle
   EEEGEA         lemma:congruencetransitive
-  CRGHAD        lemma:cyclicquad
+  CRGHAD        postulate:cyclicquad
  
   ANBEGQH+BEAQD defn:cross
   BEGQH
@@ -132,7 +132,7 @@ NEKG          assumption
   NEAD
   NEKD
   NEEH
-  CRHKAD        lemma:cyclicquad 
+  CRHKAD        postulate:cyclicquad 
   CRKHAD        lemma:crossflip  
   
   % Now repeat what we did after CRGHAD  but with K instead of G and S instead of Q

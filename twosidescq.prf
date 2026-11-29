@@ -1,0 +1,134 @@
+EEFAFB
+EEFAFC
+EEFAFD
+NEAB
+NEAC
+NEAD
+NEBC
+NEBD
+NECD
+NEFA
+CIJFFA   postulate:Euclid3
+EEFAFA   cn:congruencereflexive
+ONAJ     defn:on
+EEFBFA   lemma:congruencesymmetric
+ONBJ     defn:on
+EEFCFA   lemma:congruencesymmetric
+ONCJ     defn:on
+EEFDFA   lemma:congruencesymmetric
+ONDJ     defn:on
+NEBA     lemma:inequalitysymmetric
+NEDA     lemma:inequalitysymmetric
+NEDB     lemma:inequalitysymmetric
+NECB     lemma:inequalitysymmetric
+NEDC     lemma:inequalitysymmetric
+COBDA    assumption
+	COABD  lemma:collinearorder
+	EQDA   lemma:nothreeoncircle
+NCBDA    reductio
+COBDC    assumption
+	COCBD  lemma:collinearorder
+	EQDC   lemma:nothreeoncircle
+NCBDC    reductio
+ORSSACBD|OSABDC  lemma:twosides
+cases ORCRACBD|CRADBC|CRABCD:SSACBD|OSABDC
+	case 1:SSACBD
+		ANBEBMD+EEMBMD  proposition:10
+		BEBMD
+		EEMBMD
+		ICMJ     proposition:III.02
+		COBMD    defn:collinear
+		COBDM    lemma:collinearorder
+		EQAM     assumption
+			BEBAD  cn:equalitysub
+			COBAD  defn:collinear
+			COBDA  lemma:collinearorder
+		NEAM     reductio
+		ANCOAMK+BEAMR+ONKJ+ONRJ+BEKMR  postulate:line-circle
+		COAMK
+		BEAMR
+		ONKJ
+		ONRJ
+		BEKMR
+		EEFRFA   axiom:circle-center-radius
+		EEFAFR   lemma:congruencesymmetric
+		OSABDR   defn:oppositeside
+		SSCABD   lemma:samesidesymmetric
+		OSCBDR   lemma:planeseparation
+		ANBECVR+COBDV+NCBDC  defn:oppositeside
+		BECVR
+		COBDV
+		ICVJ     proposition:III.02
+		BEBVD    lemma:III.02converse
+		EQRC     assumption
+			BECVC  cn:equalitysub
+			NOBECVC  axiom:betweennessidentity
+		NERC     reductio
+		NEMR     lemma:betweennotequal
+		NEAR     lemma:betweennotequal
+		COAMR    defn:collinear
+		COMRA    lemma:collinearorder
+		NEBM     lemma:betweennotequal
+		NEMB     lemma:inequalitysymmetric
+		NEMD     lemma:betweennotequal
+		NEDM     lemma:inequalitysymmetric
+		EQRB     assumption
+			BEAMB  cn:equalitysub
+			COAMB  defn:collinear
+			COMBA  lemma:collinearorder
+			COMBD  lemma:collinearorder
+			NEMB   lemma:inequalitysymmetric
+			COBAD  lemma:collinear4
+			COBDA  lemma:collinearorder
+		NERB     reductio
+		EQRD     assumption
+			BEAMD  cn:equalitysub
+			COAMD  defn:collinear
+			COMDA  lemma:collinearorder
+			COMDB  lemma:collinearorder
+			CODAB  lemma:collinear4
+			COBDA  lemma:collinearorder
+		NERD     reductio
+		EQMV     assumption
+			BECMR  cn:equalitysub
+			COCMR  defn:collinear
+			COMRC  lemma:collinearorder
+			CORCA  lemma:collinear4
+			COCAR  lemma:collinearorder
+			EQRC   lemma:nothreeoncircle
+		NEMV     reductio
+		NOORBEBMV|BEBVM  assumption
+			ANNOBEBMV+NOBEBVM
+			NOBEBMV
+			NOBEBVM
+			EQMV   axiom:connectivity
+		ORBEBMV|BEBVM  reductio
+		cases ORCRACBD|CRADBC|CRABCD:BEBMV|BEBVM
+			case 1:BEBMV
+				CRADBC  lemma:twosidescqhelper
+				ORCRACBD|CRADBC|CRABCD
+			qedcase
+			case 2:BEBVM
+				BEVMD   lemma:3.6a
+				BEDMV   axiom:betweennesssymmetry
+				BEDMB   axiom:betweennesssymmetry
+				CRABDC  lemma:twosidescqhelper
+				ANBEAXB+BEDXC  defn:cross
+				BEAXB
+				BEDXC
+				BECXD   axiom:betweennesssymmetry
+				CRABCD  defn:cross
+				ORCRACBD|CRADBC|CRABCD
+			qedcase
+		ORCRACBD|CRADBC|CRABCD  cases
+	qedcase
+	case 2:OSABDC
+		ANBEAXC+COBDX+NCBDA  defn:oppositeside
+		BEAXC
+		COBDX
+		ICXJ     proposition:III.02
+		BEBXD    lemma:III.02converse
+		CRACBD   defn:cross
+		ORCRACBD|CRADBC|CRABCD
+	qedcase
+ORCRACBD|CRADBC|CRABCD  cases

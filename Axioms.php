@@ -302,25 +302,23 @@ $axioms = array(
 			array("BEpaX","BEsqX"),
 			"X"
 			),
-	new Axiom("postulate", "circlePasch",
-	// a chord of circle ABC that crosses BC crosses AB or AC or contains A
-	   array(
-		       "EEFAFB",
-					 "EEFAFC",
-					 "EEFAFP",
-					 "EEFAFQ",
-					 "NEAB",
-					 "NEAC",
-					 "NEBC",
-					 "NEPQ",
-					 "BEBEC",
-					 "BEPEQ",
-					 "NEAP",
-					 "NEAQ"
-		      ),
-		 array("ORCRPQAB|CRPQAC")
-			),
-			
+	new Axiom("postulate", "cyclicquad",
+					array("EEFAFB",
+							"EEFAFC",
+							"EEFAFD",
+							"NEAB",
+							"NEAC",
+							"NEAD",
+							"NEBC",
+							"NEBD",
+							"NECD",
+							"NEFA",
+							"NOCRADBC",
+							"NOCRABCD"
+							),
+					array("CRACBD"
+							)
+				),
 	// following says a circle is given by its center and radius,
 	// and the radius is positive.
 	// Implicit in Euclid's use of "the centre of the circle CDB". 
@@ -2602,16 +2600,6 @@ $results = array(
 						),
 				array("NCABC")
 			),
-	new Theorem("lemma","III.04helper",
-				array("EEFAFB",
-						"EEFAFC",
-						"EEFAFD",
-						"BEAEC",
-						"BEBED",
-						"NCABC"
-						),
-						array("ORCRACFB|CRACFD|BEAFC")
-				),
 	new Theorem("lemma","cutsymmetric",
 				array("CUABCDE"),
 				array("CUCDABE")
@@ -2647,6 +2635,38 @@ $results = array(
 						 ),
 				array("BEACB")
 				 ), 
+	new Theorem("lemma", "circlePasch",
+	// a chord of circle ABC that crosses BC crosses AB or AC or contains A
+	   array(
+		       "EEFAFB",
+					 "EEFAFC",
+					 "EEFAFP",
+					 "EEFAFQ",
+					 "NEAB",
+					 "NEAC",
+					 "NEBC",
+					 "NEPQ",
+					 "BEBEC",
+					 "BEPEQ",
+					 "NEAP",
+					 "NEAQ",
+					 "NEPB",
+					 "NEPC",
+					 "NEQB",
+					 "NEQC"
+		      ),
+		 array("ORCRPQAB|CRPQAC")
+			),			
+	new Theorem("lemma","III.04helper",
+				array("EEFAFB",
+						"EEFAFC",
+						"EEFAFD",
+						"BEAEC",
+						"BEBED",
+						"NCABC"
+						),
+						array("ORCRACFB|CRACFD|BEAFC")
+				),
 	 new Theorem( "lemma", "outsidesecant",
 	 			array("CIJEPQ",
 						"NEPQ", 
@@ -2734,23 +2754,6 @@ $results = array(
 						"LTFDFA"
 					)
 		    ),
-new Theorem("lemma", "cyclicquad",
-				array("EEFAFB",
-						"EEFAFC",
-						"EEFAFD",
-						"NEAB",
-						"NEAC",
-						"NEAD",
-						"NEBC",
-						"NEBD",
-						"NECD",
-						"NEFA",
-						"NOCRADBC",
-						"NOCRABCD"
-						),
-				array("CRACBD"
-						)
-			),
 new Theorem("proposition", "III.07Bhelper",
 				array("CIJEED",  //  E is the center and EB the radius of J
 						"BEAED",  // AD is a diameter
@@ -2959,7 +2962,7 @@ new Theorem("lemma","Pasch",
 					), 
 			"X"
 			), 
-new Theorem("lemma","sidedichotomy",
+new Theorem("lemma","twosides",
 			array("NEAB", 
 					"NEPQ",
 					"NCABP", 
@@ -2968,6 +2971,41 @@ new Theorem("lemma","sidedichotomy",
 				array( "ORSSPQAB|OSPABQ"
 				)
 			), 
+new Theorem("lemma", "twosidescqhelper",
+	// the same-side case of twosidescq, after the points on BD are ordered
+			array("EEFAFB",
+					"EEFAFC",
+					"EEFAFD",
+					"EEFAFR",
+					"NEFA",
+					"NEAB",
+					"NEAD",
+					"NEBC",
+					"NEBD",
+					"NERB",
+					"NERC",
+					"BEBMD",  // M is between B and D (the midpoint, in twosidescq)
+					"BEAMR",  // R is the second point where AM meets the circle
+					"BECVR",  // CR crosses BD at V
+					"BEBMV"
+				 ),
+			array("CRADBC")
+			),
+new Theorem("lemma", "twosidescq",
+	// twosides implies cyclicquad: some pair of diagonals of a cyclic quadrilateral cross
+			array("EEFAFB",
+					"EEFAFC",
+					"EEFAFD",
+					"NEAB",
+					"NEAC",
+					"NEAD",
+					"NEBC",
+					"NEBD",
+					"NECD",
+					"NEFA"
+				 ),
+			array("ORCRACBD|CRADBC|CRABCD")
+			),
 new Theorem( "lemma", "erectedperpendicularunique3",
 			array("RRABC",
 					"RRABE"

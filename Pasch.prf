@@ -50,6 +50,37 @@ COFEQ  defn:collinear
 COEFQ  lemma:collinearorder
 COFPQ  lemma:collinear4
 COPQF  lemma:collinearorder
+NEBE  lemma:betweennotequal
+NEEB  lemma:inequalitysymmetric
+NEEC  lemma:betweennotequal
+EQPB  assumption
+ COEFB  cn:equalitysub
+ COEBF  lemma:collinearorder
+ COEBC  lemma:collinearorder
+ COBFC  lemma:collinear4
+ COBCF  lemma:collinearorder
+NEPB  reductio
+EQPC  assumption
+ COEFC  cn:equalitysub
+ COECF  lemma:collinearorder
+ COECB  lemma:collinearorder
+ COCFB  lemma:collinear4
+ COBCF  lemma:collinearorder
+NEPC  reductio
+EQQB  assumption
+ COEFB  cn:equalitysub
+ COEBF  lemma:collinearorder
+ COEBC  lemma:collinearorder
+ COBFC  lemma:collinear4
+ COBCF  lemma:collinearorder
+NEQB  reductio
+EQQC  assumption
+ COEFC  cn:equalitysub
+ COECF  lemma:collinearorder
+ COECB  lemma:collinearorder
+ COCFB  lemma:collinear4
+ COBCF  lemma:collinearorder
+NEQC  reductio
 cases ANCOEFX+ORBEAXB|BEAXC|EQXA:EQAP|NEAP
  case 1:EQAP
   ANRAEAX+EEEXEA  lemma:layoff
@@ -84,7 +115,7 @@ cases ANCOEFX+ORBEAXB|BEAXC|EQXA:EQAP|NEAP
     ANCOEFX+ORBEAXB|BEAXC|EQXA
    qedcase
    case 2:NEAQ
-    ORCRPQAB|CRPQAC  postulate:circlePasch
+    ORCRPQAB|CRPQAC  lemma:circlePasch
     cases ANCOEFX+ORBEAXB|BEAXC|EQXA:CRPQAB|CRPQAC
      case 1:CRPQAB
       ANBEPXQ+BEAXB  defn:cross

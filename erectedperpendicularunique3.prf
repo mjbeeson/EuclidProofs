@@ -8,7 +8,7 @@ cases COBCE:EQCE|NECE
   NCABC  lemma:rightangleNC
   NCABE  lemma:rightangleNC
   NEAB  lemma:NCdistinct
-  ORSSCEAB|OSCABE  lemma:sidedichotomy
+  ORSSCEAB|OSCABE  lemma:twosides
   cases COBCE:SSCEAB|OSCABE
    case 1:SSCEAB
     RABCE  lemma:erectedperpendicularunique

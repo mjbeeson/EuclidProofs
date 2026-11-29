@@ -20,6 +20,18 @@ NEAB    lemma:NCdistinct
 NEBD    lemma:betweennotequal
 NEAB     lemma:NCdistinct
 NEAC    lemma:betweennotequal
+EQCD    assumption
+	BEBEC  cn:equalitysub
+	COBEC  defn:collinear
+	COAEC  defn:collinear
+	COECB  lemma:collinearorder
+	COECA  lemma:collinearorder
+	NEEC   lemma:betweennotequal
+	COCBA  lemma:collinear4
+	COABC  lemma:collinearorder
+NECD    reductio
+NEBC    lemma:NCdistinct
+NECB    lemma:inequalitysymmetric
 EQFA     assumption 
 	EQAF   lemma:equalitysymmetric
 	EQAA   cn:equalityreflexive
@@ -78,7 +90,7 @@ cases ORCRACFB|CRACFD|BEAFC:EQCH|NECH
 						NEAC
 						BEBED
 						BEAEC
-						ORCRACHB|CRACHD  postulate:circlePasch
+						ORCRACHB|CRACHD  lemma:circlePasch
 						qedcase
 				ORCRACHB|CRACHD cases
 				qedcase
