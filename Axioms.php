@@ -3006,6 +3006,27 @@ new Theorem("lemma", "twosidescq",
 				 ),
 			array("ORCRACBD|CRADBC|CRABCD")
 			),
+new Theorem("lemma", "insidecrossbar",
+	// crossbar for a point D inside angle BAC, given by sides; uses Pasch
+			array("SSDCAB",   // D is on the same side of AB as C
+					"SSDBAC"    // D is on the same side of AC as B
+				 ),
+			array("COADX",
+					"BEBXC"
+				 ),
+			"X"
+			),
+new Theorem("lemma", "fourcoplanar",
+	// cyclicquad (through twosides) implies any four distinct points are coplanar
+			array("NEAB",
+					"NEAC",
+					"NEAD",
+					"NEBC",
+					"NEBD",
+					"NECD"
+				 ),
+			array("ORMEABCD|MEACBD|MEADBC")
+			),
 new Theorem( "lemma", "erectedperpendicularunique3",
 			array("RRABC",
 					"RRABE"

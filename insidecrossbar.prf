@@ -1,0 +1,116 @@
+SSDCAB
+SSDBAC
+ANCOABU+COABV+BEDUW+BECVW+NCABD+NCABC  defn:sameside
+NCABD
+NCABC
+ANCOACP+COACR+BEDPS+BEBRS+NCACD+NCACB  defn:sameside
+NCACD
+NCACB
+NEAD     lemma:NCdistinct
+NECA     lemma:NCdistinct
+ANBECAK+EEAKCA  lemma:extension
+BECAK
+EEAKCA
+NECK     lemma:betweennotequal
+NEAK     lemma:betweennotequal
+EQCC     cn:equalityreflexive
+EQAA     cn:equalityreflexive
+EQBB     cn:equalityreflexive
+COACC    defn:collinear
+COACA    defn:collinear
+COABA    defn:collinear
+COABB    defn:collinear
+COAAB    defn:collinear
+COCAK    defn:collinear
+COACK    lemma:collinearorder
+COAKC    lemma:collinearorder
+NCCKD    lemma:NChelper
+NCCKB    lemma:NChelper
+NCBCK    lemma:NCorder
+NEKB     lemma:NCdistinct
+NEBK     lemma:NCdistinct
+TRBCK    defn:triangle
+NCAKB    lemma:NChelper
+NCABK    lemma:NCorder
+ANCOADX+ORBEBXC|BEBXK|EQXB  lemma:Pasch
+COADX
+ORBEBXC|BEBXK|EQXB
+cases ANCOADX+BEBXC:BEBXC|BEBXK|EQXB
+	case 1:BEBXC
+		ANCOADX+BEBXC
+	qedcase
+	case 2:BEBXK
+		NOANCOADX+BEBXC  assumption
+			EQAX     assumption
+				BEBAK  cn:equalitysub
+				COBAK  defn:collinear
+				COAKB  lemma:collinearorder
+				NCAKB
+			NEAX     reductio
+			OREQAD|EQAX|EQDX|BEDAX|BEADX|BEAXD  defn:collinear
+			cases SSDXAB:EQAD|EQAX|EQDX|BEDAX|BEADX|BEAXD
+				case 1:EQAD
+					NOSSDXAB  assumption
+						NEAD
+					SSDXAB   reductio
+				qedcase
+				case 2:EQAX
+					NOSSDXAB  assumption
+						NEAX
+					SSDXAB   reductio
+				qedcase
+				case 3:EQDX
+					EQXD     lemma:equalitysymmetric
+					ORBEAXD|EQXD|BEADX
+					RAADX    lemma:ray4
+					SSDDAB   lemma:samesidereflexive
+					SSDXAB   lemma:sameside2
+				qedcase
+				case 4:BEDAX
+					NOSSDXAB  assumption
+						OSDACX   defn:oppositeside
+						BEKXB    axiom:betweennesssymmetry
+						ORBEKXB|EQXB|BEKBX
+						RAKBX    lemma:ray4
+						SSBBAC   lemma:samesidereflexive
+						SSBXAC   lemma:sameside2
+						SSDXAC   lemma:samesidetransitive
+						NOOSDACX  lemma:samenotopposite
+					SSDXAB   reductio
+				qedcase
+				case 5:BEADX
+					ORBEAXD|EQXD|BEADX
+					RAADX    lemma:ray4
+					SSDDAB   lemma:samesidereflexive
+					SSDXAB   lemma:sameside2
+				qedcase
+				case 6:BEAXD
+					ORBEAXD|EQXD|BEADX
+					RAADX    lemma:ray4
+					SSDDAB   lemma:samesidereflexive
+					SSDXAB   lemma:sameside2
+				qedcase
+			SSDXAB   cases
+			ORBEBXK|EQXK|BEBKX
+			RABKX    lemma:ray4
+			SSKKAB   lemma:samesidereflexive
+			SSKXAB   lemma:sameside2
+			SSXKAB   lemma:samesidesymmetric
+			BEKAC    axiom:betweennesssymmetry
+			OSKABC   defn:oppositeside
+			OSXABC   lemma:planeseparation
+			OSCABX   lemma:oppositesidesymmetric
+			OSDABX   lemma:planeseparation
+			OSXABD   lemma:oppositesidesymmetric
+			SSXDAB   lemma:samesidesymmetric
+			NOOSXABD  lemma:samenotopposite
+		ANCOADX+BEBXC  reductio
+	qedcase
+	case 3:EQXB
+		NOANCOADX+BEBXC  assumption
+			COADB    cn:equalitysub
+			COABD    lemma:collinearorder
+			NCABD
+		ANCOADX+BEBXC  reductio
+	qedcase
+ANCOADX+BEBXC  cases

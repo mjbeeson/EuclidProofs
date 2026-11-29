@@ -1,0 +1,73 @@
+NEAB
+NEAC
+NEAD
+NEBC
+NEBD
+NECD
+EQCC     cn:equalityreflexive
+EQDD     cn:equalityreflexive
+cases ORMEABCD|MEACBD|MEADBC:COABC|NCABC
+	case 1:COABC
+		COCDC    defn:collinear
+		MEABCD   defn:meet
+		ORMEABCD|MEACBD|MEADBC
+	qedcase
+	case 2:NCABC
+		cases ORMEABCD|MEACBD|MEADBC:COABD|NCABD
+			case 1:COABD
+				COCDD    defn:collinear
+				MEABCD   defn:meet
+				ORMEABCD|MEACBD|MEADBC
+			qedcase
+			case 2:NCABD
+				ORSSCDAB|OSCABD  lemma:twosides
+				cases ORMEABCD|MEACBD|MEADBC:SSCDAB|OSCABD
+					case 1:SSCDAB
+						cases ORMEABCD|MEACBD|MEADBC:COACD|NCACD
+							case 1:COACD
+								COBDD    defn:collinear
+								MEACBD   defn:meet
+								ORMEABCD|MEACBD|MEADBC
+							qedcase
+							case 2:NCACD
+								NCACB    lemma:NCorder
+								ORSSBDAC|OSBACD  lemma:twosides
+								cases ORMEABCD|MEACBD|MEADBC:SSBDAC|OSBACD
+									case 1:SSBDAC
+										SSDCAB   lemma:samesidesymmetric
+										SSDBAC   lemma:samesidesymmetric
+										ANCOADX+BEBXC  lemma:insidecrossbar
+										COADX
+										BEBXC
+										COBXC    defn:collinear
+										COBCX    lemma:collinearorder
+										MEADBC   defn:meet
+										ORMEABCD|MEACBD|MEADBC
+									qedcase
+									case 2:OSBACD
+										ANBEBXD+COACX+NCACB  defn:oppositeside
+										BEBXD
+										COACX
+										COBXD    defn:collinear
+										COBDX    lemma:collinearorder
+										MEACBD   defn:meet
+										ORMEABCD|MEACBD|MEADBC
+									qedcase
+								ORMEABCD|MEACBD|MEADBC  cases
+							qedcase
+						ORMEABCD|MEACBD|MEADBC  cases
+					qedcase
+					case 2:OSCABD
+						ANBECXD+COABX+NCABC  defn:oppositeside
+						BECXD
+						COABX
+						COCXD    defn:collinear
+						COCDX    lemma:collinearorder
+						MEABCD   defn:meet
+						ORMEABCD|MEACBD|MEADBC
+					qedcase
+				ORMEABCD|MEACBD|MEADBC  cases
+			qedcase
+		ORMEABCD|MEACBD|MEADBC  cases
+	qedcase
+ORMEABCD|MEACBD|MEADBC  cases
