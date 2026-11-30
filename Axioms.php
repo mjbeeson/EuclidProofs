@@ -117,8 +117,10 @@ function arity($f)
 	  "CA" => 4,    // segment AB cuts circle J at E
 	  "LC" => 4,    // line AB (produced) cuts circle J 
 	  "TA" => 4,    // line AB touches (is tangent to ) circle J at C	  
-	  "CT" => 3,    // circles C and K touch at A
-	  "CC" => 3,    // circles C cuts circle K at A
+	  "CT" => 3,    // circles J and K touch at A
+	  "CC" => 2,    // circle J cuts circle K
+	  "TI" => 3,    // circle J touches circle K internally at A (J inside K)
+	  "TX" => 3,    // circles J and K touch externally at A
 	  "ER" => 3   // points A and B are equally distant from center of J
 
 	);
@@ -784,23 +786,48 @@ $definitions = array(
 						 ),
 					"XYxyzu"
 					),
-	new Definition( "circlecut", "CCJKB",  
-	// first used in III.5,  and never defined by Euclid
-	// we define it as Euclid uses it in III.5
-					"circle J cuts circle K  at B",
-					array("ONBJ",
-					      "ONBK",
-					      "ONXK",
-					      "ONYK",
-						  "ONxJ",
-						  "ONyJ",
-					      "CIJEPQ",
-						  "CIKepq",
-						  "BEEXy",
-						  "BEExY"
-					     ),
-					"XYUV"
-				   ), 
+	// Euclid never defines "cut" for circles.  Definition III.2 says a circle
+	// touches a circle if it meets it without cutting it.  We define cutting
+	// by inside and outside, as the comment on III.05 suggests.  The definition
+	// is one-sided; that J cuts K implies K cuts J is a lemma.
+	new Definition( "circlecut", "CCJK",
+					"circle J cuts circle K",
+					array("ONXJ",
+						  "ONYJ",
+						  "ICXK",
+						  "OCYK"
+						 ),
+					"XY"
+				   ),
+	// Euclid Def. III.2: meeting without cutting
+	new Definition( "circlestouch", "CTJKA",
+					"circles J and K touch at A",
+					array("ONAJ",
+						  "ONAK",
+						  "NOCCJK",
+						  "NOCCKJ"
+						 )
+				   ),
+	// used in III.11 and never defined by Euclid
+	new Definition( "touchinternally", "TIJKA",
+					"circle J touches circle K internally at A",
+					array("CTJKA",
+						  "ONXJ",
+						  "ICXK"
+						 ),
+					"X"
+				   ),
+	// used in III.12 and never defined by Euclid
+	new Definition( "touchexternally", "TXJKA",
+					"circles J and K touch externally at A",
+					array("CTJKA",
+						  "ONXJ",
+						  "OCXK",
+						  "ONYK",
+						  "OCYJ"
+						 ),
+					"XY"
+				   ),
 	new Definition("acute","ACABC", 
 					"angle ABC is less than a right angle", 
 					array("RRXYZ", 
