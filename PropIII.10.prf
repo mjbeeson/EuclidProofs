@@ -1,0 +1,145 @@
+CIJKKB
+CITNNB
+ONHJ
+ONGJ
+ONHT
+ONGT
+NEBH
+NEBG
+NEHG
+EEKHKB  axiom:circle-center-radius
+EEKGKB  axiom:circle-center-radius
+EENHNB  axiom:circle-center-radius
+EENGNB  axiom:circle-center-radius
+EEKBKG  lemma:congruencesymmetric
+EENBNG  lemma:congruencesymmetric
+EEHKBK  lemma:congruenceflip
+EEHNBN  lemma:congruenceflip
+EEBKGK  lemma:congruenceflip
+EEBNGN  lemma:congruenceflip
+ANBEBDH+EEDBDH  proposition:10
+BEBDH
+EEDBDH
+ANBEBLG+EELBLG  proposition:10
+BEBLG
+EELBLG
+BEHDB  axiom:betweennesssymmetry
+NEBD  lemma:betweennotequal
+NEDB  lemma:inequalitysymmetric
+NEBL  lemma:betweennotequal
+COHDB  defn:collinear
+EEDHDB  lemma:congruencesymmetric
+EEHDBD  lemma:congruenceflip
+EEBLGL  lemma:congruenceflip
+RRHDP  proposition:11
+RRBLQ  proposition:11
+NCHDP  lemma:rightangleNC
+NEDP  lemma:NCdistinct
+NEPD  lemma:inequalitysymmetric
+NCBLQ  lemma:rightangleNC
+NELQ  lemma:NCdistinct
+NEQL  lemma:inequalitysymmetric
+cases CODPK:EQKD|NEKD
+ case 1:EQKD
+  EQDK  lemma:equalitysymmetric
+  CODPK  defn:collinear
+ qedcase
+ case 2:NEKD
+  NEDK  lemma:inequalitysymmetric
+  RRHDK  defn:rightangle
+  CODPK  lemma:erectedperpendicularunique3
+ qedcase
+CODPK  cases
+cases CODPN:EQND|NEND
+ case 1:EQND
+  EQDN  lemma:equalitysymmetric
+  CODPN  defn:collinear
+ qedcase
+ case 2:NEND
+  NEDN  lemma:inequalitysymmetric
+  RRHDN  defn:rightangle
+  CODPN  lemma:erectedperpendicularunique3
+ qedcase
+CODPN  cases
+cases COLQK:EQKL|NEKL
+ case 1:EQKL
+  EQLK  lemma:equalitysymmetric
+  COLQK  defn:collinear
+ qedcase
+ case 2:NEKL
+  NELK  lemma:inequalitysymmetric
+  RRBLK  defn:rightangle
+  COLQK  lemma:erectedperpendicularunique3
+ qedcase
+COLQK  cases
+cases COLQN:EQNL|NENL
+ case 1:EQNL
+  EQLN  lemma:equalitysymmetric
+  COLQN  defn:collinear
+ qedcase
+ case 2:NENL
+  NELN  lemma:inequalitysymmetric
+  RRBLN  defn:rightangle
+  COLQN  lemma:erectedperpendicularunique3
+ qedcase
+COLQN  cases
+NEKN  assumption
+ COPDK  lemma:collinearorder
+ COPDN  lemma:collinearorder
+ CODKN  lemma:collinear4
+ COQLK  lemma:collinearorder
+ COQLN  lemma:collinearorder
+ COLKN  lemma:collinear4
+ EQDL  assumption
+  BEBDG  cn:equalitysub
+  EEDBDG  cn:equalitysub
+  EEDHDG  cn:congruencetransitive
+  EQHG  lemma:extensionunique
+  NEHG
+ NEDL  reductio
+ NELD  lemma:inequalitysymmetric
+ CONKD  lemma:collinearorder
+ CONKL  lemma:collinearorder
+ NENK  lemma:inequalitysymmetric
+ COKDL  lemma:collinear4
+ COKLD  lemma:collinear4
+ cases RRLDB:EQKD|NEKD
+  case 1:EQKD
+   EQDK  lemma:equalitysymmetric
+   NEDN  cn:equalitysub
+   RRHDN  defn:rightangle
+   RRBDN  lemma:collinearright
+   RRNDB  lemma:8.2
+   COLDN  cn:equalitysub
+   CONDL  lemma:collinearorder
+   RRLDB  lemma:collinearright
+  qedcase
+  case 2:NEKD
+   NEDK  lemma:inequalitysymmetric
+   RRHDK  defn:rightangle
+   RRBDK  lemma:collinearright
+   RRKDB  lemma:8.2
+   RRLDB  lemma:collinearright
+  qedcase
+ RRLDB  cases
+ cases RRBLD:EQKL|NEKL
+  case 1:EQKL
+   EQLK  lemma:equalitysymmetric
+   NELN  cn:equalitysub
+   RRBLN  defn:rightangle
+   RRNLB  lemma:8.2
+   CODLN  cn:equalitysub
+   CONLD  lemma:collinearorder
+   RRDLB  lemma:collinearright
+   RRBLD  lemma:8.2
+  qedcase
+  case 2:NEKL
+   NELK  lemma:inequalitysymmetric
+   RRBLK  defn:rightangle
+   RRKLB  lemma:8.2
+   RRDLB  lemma:collinearright
+   RRBLD  lemma:8.2
+  qedcase
+ RRBLD  cases
+ NORRBLD  lemma:8.7
+EQKN  reductio

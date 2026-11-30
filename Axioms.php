@@ -3051,6 +3051,23 @@ new Theorem("proposition", "III.09",
 					),
 			array("EQDM")
 			),
+new Theorem("proposition", "III.10",
+	// A circle does not cut a circle at more points than two.
+	// Formulated: if circles J (center K) and T (center N) both pass through
+	// three distinct points B, H, G, then they have the same center, and since
+	// both radii are KB = NB, they are the same circle.
+			array("CIJKKB",
+					"CITNNB",
+					"ONHJ",
+					"ONGJ",
+					"ONHT",
+					"ONGT",
+					"NEBH",
+					"NEBG",
+					"NEHG"
+					),
+			array("EQKN")
+			),
 
 
 				
