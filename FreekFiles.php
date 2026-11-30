@@ -1,6 +1,6 @@
 #!/usr/bin/php
 <?php 
-error_reporting(E_ALL|E_STRICT); 
+error_reporting(E_ALL); 
 ini_set('display_errors', true);
 require_once('Axioms.php');
 require_once('array_to_file.php');

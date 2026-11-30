@@ -1,7 +1,7 @@
 <?php 
 // Strings can be written on two lines by using a period to concatenate the lines.
 // We did this in some places to permit this file to be printed for archival purposes.
-error_reporting(E_ALL|E_STRICT); 
+error_reporting(E_ALL); 
 ini_set('display_errors', true); 
 //______________________________________________________________
 
