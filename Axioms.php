@@ -3096,6 +3096,18 @@ new Theorem("proposition", "III.10",
 			array("EQKN")
 			),
 
+new Theorem("proposition", "III.11",
+// If two circles touch one another internally, and their centers be taken,
+// the straight line joining their centers, if it be also produced, will fall
+// on the point of contact of the circles. [Implicitly the centers are different, so they can be "joined".
+// I made the conclusion BEFGA, not just COFGA  
+			array("CIJFAF",
+				"CIKGAG",
+				"TIKJA",
+				"NEFG"
+			),
+			array("BEFGA")
+			),
 
 				
 /*

@@ -1,0 +1,64 @@
+CIJFAF
+CIKGAG
+TIKJA
+NEFG
+ANCTKJA+ONPK+ICPJ  defn:touchinternally
+CTKJA
+ONPK
+ICPJ
+ANONAK+ONAJ+NOCCKJ+NOCCJK  defn:circlestouch
+ONAK
+ONAJ
+NOCCKJ
+NEFA  lemma:centernotoncircle
+NEGA  lemma:centernotoncircle
+NEAG  lemma:inequalitysymmetric
+ANBEFGD+EEGDGA  lemma:localextension
+BEFGD
+EEGDGA
+EEGDAG  lemma:congruenceflip
+ONDK  defn:on
+OCDJ  assumption
+ CCKJ  defn:circlecut
+ NOCCKJ
+NOOCDJ  reductio
+NOBEFGA  assumption
+ BEGFA  assumption
+  BEAFG  axiom:betweennesssymmetry
+  EEAFAF  cn:congruencereflexive
+  LTAFAG  defn:lessthan
+  BEDGF  axiom:betweennesssymmetry
+  EEDGDG  cn:congruencereflexive
+  LTDGDF  defn:lessthan
+  EEAGGD  lemma:congruencesymmetric
+  EEAGDG  lemma:congruenceflip
+  LTAFDG  lemma:lessthancongruence
+  LTAFDF  lemma:lessthantransitive
+  EEDFFD  cn:equalityreverse
+  LTAFFD  lemma:lessthancongruence
+  ANBEFHD+EEFHAF  defn:lessthan
+  BEFHD
+  EEFHAF
+  OCDJ  defn:outside
+  NOOCDJ
+ NOBEGFA  reductio
+ BEFAG  assumption
+  BEFAD  lemma:3.6b
+  EEFAAF  cn:equalityreverse
+  OCDJ  defn:outside
+  NOOCDJ
+ NOBEFAG  reductio
+ NCFGA  defn:noncollinear
+ NCGFA  lemma:NCorder
+ TRGFA  defn:triangle
+ TGFGGAFA  proposition:20
+ EEFGFG  cn:congruencereflexive
+ EEFAFA  cn:congruencereflexive
+ LTFAFD  lemma:together
+ ANBEFHD+EEFHFA  defn:lessthan
+ BEFHD
+ EEFHFA
+ EEFHAF  lemma:congruenceflip
+ OCDJ  defn:outside
+ NOOCDJ
+BEFGA  reductio
