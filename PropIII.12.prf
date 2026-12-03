@@ -1,10 +1,10 @@
-CIJFAF
-CIKGAG
+CIJFPQ
+CIKGRS
 TXJKA
-ANCTJKA+CIJMPQ+CIKNRS+OCMK+OCNJ  defn:touchexternally
+ANCTJKA+CIJMpq+CIKNrs+OCMK+OCNJ  defn:touchexternally
 CTJKA
-CIJMPQ
-CIKNRS
+CIJMpq
+CIKNrs
 OCMK
 OCNJ
 ANONAJ+ONAK+NOCCJK+NOCCKJ  defn:circlestouch
@@ -17,22 +17,25 @@ OCFK  cn:equalitysub
 OCGJ  cn:equalitysub
 NEFA  lemma:centernotoncircle
 NEGA  lemma:centernotoncircle
-NEAF  lemma:inequalitysymmetric
 NEAG  lemma:inequalitysymmetric
-LTAGGF  lemma:outsidecircle
-LTAFFG  lemma:outsidecircle
-ANBEGDF+EEGDAG  defn:lessthan
+EEFAPQ  axiom:circle-center-radius
+EEGARS  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+NERS  axiom:nocollapse
+LTRSGF  lemma:outsidecircle
+LTPQFG  lemma:outsidecircle
+ANBEGDF+EEGDRS  defn:lessthan
 BEGDF
-EEGDAG
+EEGDRS
 ONDK  defn:on
-ANBEFHG+EEFHAF  defn:lessthan
+ANBEFHG+EEFHPQ  defn:lessthan
 BEFHG
-EEFHAF
+EEFHPQ
 NEFG  lemma:betweennotequal
 ANBEFGE+EEGEGA  lemma:localextension
 BEFGE
 EEGEGA
-EEGEAG  lemma:congruenceflip
+EEGERS  lemma:congruencetransitive
 ONEK  defn:on
 BEFHE  lemma:3.6b
 OCEJ  defn:outside
@@ -41,14 +44,14 @@ NOBEFAG  assumption
   BEGFA  axiom:betweennesssymmetry
   EEGFGF  cn:congruencereflexive
   LTGFGA  defn:lessthan
-  EEAGGA  cn:equalityreverse
+  EERSGA  lemma:congruencesymmetric
   LTGAGF  lemma:lessthancongruence2
   NOLTGFGA  lemma:trichotomy2
  NOBEAFG  reductio
  BEFGA  assumption
   EEFGFG  cn:congruencereflexive
   LTFGFA  defn:lessthan
-  EEAFFA  cn:equalityreverse
+  EEPQFA  lemma:congruencesymmetric
   LTFAFG  lemma:lessthancongruence2
   NOLTFGFA  lemma:trichotomy2
  NOBEFGA  reductio
@@ -56,11 +59,13 @@ NOBEFAG  assumption
  NCAGF  lemma:NCorder
  TRAGF  defn:triangle
  TGGAAFGF  proposition:20
- EEAGGD  lemma:congruencesymmetric
- EEGAGD  lemma:congruenceflip
+ EERSGD  lemma:congruencesymmetric
+ EEGAGD  lemma:congruencetransitive
  LTDFAF  lemma:togethersplit
  EEDFFD  cn:equalityreverse
  LTFDAF  lemma:lessthancongruence2
+ EEAFPQ  lemma:congruenceflip
+ LTFDPQ  lemma:lessthancongruence
  ICDJ  defn:inside
  CCKJ  defn:circlecut
  NOCCKJ

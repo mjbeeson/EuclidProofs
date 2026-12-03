@@ -1,0 +1,37 @@
+CIJFPQ
+CIKGRS
+NEFG
+CTJKA
+CTJKB
+ORTIJKA|TIKJA|TXJKA  lemma:III.13C
+cases EQAB:TIJKA|TIKJA|TXJKA
+ case 1:TIJKA
+  ANCTJKA+ONMJ+ICMK  defn:touchinternally
+  ONMJ
+  ICMK
+  TIJKB  defn:touchinternally
+  EQAB  lemma:III.13B
+ qedcase
+ case 2:TIKJA
+  ANCTKJA+ONMK+ICMJ  defn:touchinternally
+  ONMK
+  ICMJ
+  ANONBJ+ONBK+NOCCJK+NOCCKJ  defn:circlestouch
+  ONBJ
+  ONBK
+  NOCCJK
+  NOCCKJ
+  CTKJB  defn:circlestouch
+  TIKJB  defn:touchinternally
+  EQAB  lemma:III.13B
+ qedcase
+ case 3:TXJKA
+  ANCTJKA+CIJMpq+CIKNrs+OCMK+OCNJ  defn:touchexternally
+  CIJMpq
+  CIKNrs
+  OCMK
+  OCNJ
+  TXJKB  defn:touchexternally
+  EQAB  lemma:III.13A
+ qedcase
+EQAB  cases

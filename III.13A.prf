@@ -1,0 +1,21 @@
+CIJFPQ
+CIKGRS
+TXJKA
+TXJKB
+ANCTJKA+CIJMpq+CIKNrs+OCMK+OCNJ  defn:touchexternally
+CTJKA
+ANONAJ+ONAK+NOCCJK+NOCCKJ  defn:circlestouch
+ONAJ
+CTJKB  defn:touchexternally
+ANONBJ+ONBK+NOCCJK+NOCCKJ  defn:circlestouch
+ONBJ
+BEFAG  proposition:III.12
+BEFBG  proposition:III.12
+EEFAPQ  axiom:circle-center-radius
+EEFBPQ  axiom:circle-center-radius
+EEPQFB  lemma:congruencesymmetric
+EEFAFB  lemma:congruencetransitive
+NEFG  lemma:betweennotequal
+RAFGA  lemma:ray4
+RAFGB  lemma:ray4
+EQAB  lemma:layoffunique

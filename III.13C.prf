@@ -1,0 +1,177 @@
+CIJFPQ
+CIKGRS
+NEFG
+CTJKA
+ANONAJ+ONAK+NOCCJK+NOCCKJ  defn:circlestouch
+ONAJ
+ONAK
+NOCCJK
+NOCCKJ
+CTKJA  defn:circlestouch
+NEGF  lemma:inequalitysymmetric
+NEFA  lemma:centernotoncircle
+NEGA  lemma:centernotoncircle
+NEAG  lemma:inequalitysymmetric
+EEFAPQ  axiom:circle-center-radius
+EEGARS  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+NERS  axiom:nocollapse
+ANRAGFD+EEGDGA  lemma:layoff
+RAGFD
+EEGDGA
+EEGDRS  lemma:congruencetransitive
+ONDK  defn:on
+ORBEGDF|EQFD|BEGFD  lemma:ray1
+ANRAFGU+EEFUFA  lemma:layoff
+RAFGU
+EEFUFA
+EEFUPQ  lemma:congruencetransitive
+ONUJ  defn:on
+ORBEFUG|EQGU|BEFGU  lemma:ray1
+cases ORTIJKA|TIKJA|TXJKA:BEFAG|NOBEFAG
+ case 1:BEFAG
+  OCGJ  defn:outside
+  BEGAF  axiom:betweennesssymmetry
+  OCFK  defn:outside
+  TXJKA  defn:touchexternally
+  ORTIJKA|TIKJA|TXJKA
+ qedcase
+ case 2:NOBEFAG
+  cases ORTIJKA|TIKJA|TXJKA:BEFGA|NOBEFGA
+   case 1:BEFGA
+    cases ICDJ:BEGDF|EQFD|BEGFD
+     case 1:BEGDF
+      BEFDG  axiom:betweennesssymmetry
+      EEFDFD  cn:congruencereflexive
+      LTFDFG  defn:lessthan
+      EEFGFG  cn:congruencereflexive
+      LTFGFA  defn:lessthan
+      LTFDFA  lemma:lessthantransitive
+      LTFDPQ  lemma:lessthancongruence
+      ICDJ  defn:inside
+     qedcase
+     case 2:EQFD
+      EQDF  lemma:equalitysymmetric
+      ICDJ  defn:inside
+     qedcase
+     case 3:BEGFD
+      BEDFG  axiom:betweennesssymmetry
+      EEDFDF  cn:congruencereflexive
+      LTDFDG  defn:lessthan
+      EEDFFD  cn:equalityreverse
+      LTFDDG  lemma:lessthancongruence2
+      EEDGGA  lemma:congruenceflip
+      LTFDGA  lemma:lessthancongruence
+      BEAGF  axiom:betweennesssymmetry
+      EEAGAG  cn:congruencereflexive
+      LTAGAF  defn:lessthan
+      EEAGGA  cn:equalityreverse
+      LTGAAF  lemma:lessthancongruence2
+      EEAFFA  cn:equalityreverse
+      LTGAFA  lemma:lessthancongruence
+      LTFDFA  lemma:lessthantransitive
+      LTFDPQ  lemma:lessthancongruence
+      ICDJ  defn:inside
+     qedcase
+    ICDJ  cases
+    TIKJA  defn:touchinternally
+    ORTIJKA|TIKJA|TXJKA
+   qedcase
+   case 2:NOBEFGA
+    cases ORTIJKA|TIKJA|TXJKA:BEAFG|NOBEAFG
+     case 1:BEAFG
+      BEGFA  axiom:betweennesssymmetry
+      cases ICUK:BEFUG|EQGU|BEFGU
+       case 1:BEFUG
+        BEGUF  axiom:betweennesssymmetry
+        EEGUGU  cn:congruencereflexive
+        LTGUGF  defn:lessthan
+        EEGFGF  cn:congruencereflexive
+        LTGFGA  defn:lessthan
+        LTGUGA  lemma:lessthantransitive
+        LTGURS  lemma:lessthancongruence
+        ICUK  defn:inside
+       qedcase
+       case 2:EQGU
+        EQUG  lemma:equalitysymmetric
+        ICUK  defn:inside
+       qedcase
+       case 3:BEFGU
+        BEUGF  axiom:betweennesssymmetry
+        EEUGUG  cn:congruencereflexive
+        LTUGUF  defn:lessthan
+        EEUGGU  cn:equalityreverse
+        LTGUUF  lemma:lessthancongruence2
+        EEUFFA  lemma:congruenceflip
+        LTGUFA  lemma:lessthancongruence
+        BEAFG  axiom:betweennesssymmetry
+        EEAFAF  cn:congruencereflexive
+        LTAFAG  defn:lessthan
+        EEAFFA  cn:equalityreverse
+        LTFAAG  lemma:lessthancongruence2
+        EEAGGA  cn:equalityreverse
+        LTFAGA  lemma:lessthancongruence
+        LTGUGA  lemma:lessthantransitive
+        LTGURS  lemma:lessthancongruence
+        ICUK  defn:inside
+       qedcase
+      ICUK  cases
+      TIJKA  defn:touchinternally
+      ORTIJKA|TIKJA|TXJKA
+     qedcase
+     case 2:NOBEAFG
+      NOTIJKA  assumption
+       NCFAG  defn:noncollinear
+       NCAGF  lemma:NCorder
+       TRAGF  defn:triangle
+       TGGAAFGF  proposition:20
+       NCFGA  lemma:NCorder
+       TRFGA  defn:triangle
+       TGGFFAGA  proposition:20
+       EERSGD  lemma:congruencesymmetric
+       EEGAGD  lemma:congruencetransitive
+       cases ICDJ:BEGDF|EQFD|BEGFD
+        case 1:BEGDF
+         LTDFAF  lemma:togethersplit
+         EEDFFD  cn:equalityreverse
+         LTFDAF  lemma:lessthancongruence2
+         EEAFPQ  lemma:congruenceflip
+         LTFDPQ  lemma:lessthancongruence
+         ICDJ  defn:inside
+        qedcase
+        case 2:EQFD
+         EQDF  lemma:equalitysymmetric
+         ICDJ  defn:inside
+        qedcase
+        case 3:BEGFD
+         LTFDFA  lemma:togethersubtract
+         LTFDPQ  lemma:lessthancongruence
+         ICDJ  defn:inside
+        qedcase
+       ICDJ  cases
+       ANBEFGE+EEGEGA  lemma:localextension
+       BEFGE
+       EEGEGA
+       EEGERS  lemma:congruencetransitive
+       ONEK  defn:on
+       NCGFA  lemma:NCorder
+       TRGFA  defn:triangle
+       TGFGGAFA  proposition:20
+       EEFGFG  cn:congruencereflexive
+       EEFAFA  cn:congruencereflexive
+       LTFAFE  lemma:together
+       ANBEFHE+EEFHFA  defn:lessthan
+       BEFHE
+       EEFHFA
+       EEFHPQ  lemma:congruencetransitive
+       OCEJ  defn:outside
+       CCKJ  defn:circlecut
+       NOCCKJ
+      TIJKA  reductio
+      ORTIJKA|TIKJA|TXJKA
+     qedcase
+    ORTIJKA|TIKJA|TXJKA  cases
+   qedcase
+  ORTIJKA|TIKJA|TXJKA  cases
+ qedcase
+ORTIJKA|TIKJA|TXJKA  cases

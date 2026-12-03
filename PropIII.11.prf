@@ -1,11 +1,11 @@
-CIJFAF
-CIKGAG
+CIJFPQ
+CIKGRS
 TIKJA
 NEFG
-ANCTKJA+ONPK+ICPJ  defn:touchinternally
+ANCTKJA+ONMK+ICMJ  defn:touchinternally
 CTKJA
-ONPK
-ICPJ
+ONMK
+ICMJ
 ANONAK+ONAJ+NOCCKJ+NOCCJK  defn:circlestouch
 ONAK
 ONAJ
@@ -16,6 +16,10 @@ NEAG  lemma:inequalitysymmetric
 ANBEFGD+EEGDGA  lemma:localextension
 BEFGD
 EEGDGA
+EEFAPQ  axiom:circle-center-radius
+EEGARS  axiom:circle-center-radius
+NERS  axiom:nocollapse
+EEGDRS  lemma:congruencetransitive
 EEGDAG  lemma:congruenceflip
 ONDK  defn:on
 OCDJ  assumption
@@ -39,12 +43,13 @@ NOBEFGA  assumption
   ANBEFHD+EEFHAF  defn:lessthan
   BEFHD
   EEFHAF
+  EEFHFA  lemma:congruenceflip
+  EEFHPQ  lemma:congruencetransitive
   OCDJ  defn:outside
   NOOCDJ
  NOBEGFA  reductio
  BEFAG  assumption
   BEFAD  lemma:3.6b
-  EEFAAF  cn:equalityreverse
   OCDJ  defn:outside
   NOOCDJ
  NOBEFAG  reductio
@@ -58,7 +63,7 @@ NOBEFGA  assumption
  ANBEFHD+EEFHFA  defn:lessthan
  BEFHD
  EEFHFA
- EEFHAF  lemma:congruenceflip
+ EEFHPQ  lemma:congruencetransitive
  OCDJ  defn:outside
  NOOCDJ
 BEFGA  reductio

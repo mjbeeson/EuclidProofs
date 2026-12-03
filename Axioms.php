@@ -799,7 +799,7 @@ $definitions = array(
 						 ),
 					"XY"
 				   ),
-	// Euclid Def. III.2: meeting without cutting
+	// Euclid Def. III.3: meeting without cutting
 	new Definition( "circlestouch", "CTJKA",
 					"circles J and K touch at A",
 					array("ONAJ",
@@ -3104,8 +3104,8 @@ new Theorem("proposition", "III.11",
 // the straight line joining their centers, if it be also produced, will fall
 // on the point of contact of the circles. [Implicitly the centers are different, so they can be "joined".
 // I made the conclusion BEFGA, not just COFGA  
-			array("CIJFAF",
-				"CIKGAG",
+			array("CIJFPQ",
+				"CIKGRS",
 				"TIKJA",
 				"NEFG"
 			),
@@ -3116,13 +3116,50 @@ new Theorem("proposition", "III.12",
 // the straight line joining their centers will pass through
 // the point of contact.
 // I made the conclusion BEFAG, not just COFAG  
-			array("CIJFAF",
-				"CIKGAG",
+			array("CIJFPQ",
+				"CIKGRS",
 				"TXJKA"
 			),
 			array("BEFAG")
 			),
-
+new Theorem("lemma", "III.13A",
+// A circle does not touch a circle externally at more points than one,
+			array("CIJFPQ",
+				"CIKGRS",
+				"TXJKA",
+				"TXJKB"
+			),
+			array("EQAB")
+			),			
+new Theorem("lemma", "III.13B",
+// A circle does not touch a circle internally at more points than one,
+			array("CIJFPQ",
+				"CIKGRS",
+				"TIJKA",
+				"TIJKB"
+			),
+			array("EQAB")
+			),			
+new Theorem("lemma", "III.13C",
+// If two circles touch, they touch externally or internally.
+			array("CIJFPQ",
+				"CIKGRS",
+				"NEFG",
+				"CTJKA"
+			),
+			array("ORTIJKA|TIKJA|TXJKA")
+			),
+new Theorem("proposition", "III.13",
+// A circle does not touch a circle at more points than one,
+// whether it touch it internally or externally. 
+			array("CIJFPQ",
+				"CIKGRS",
+				"NEFG",
+				"CTJKA",
+				"CTJKB"
+			),
+			array("EQAB")
+			),
 				
 /*
 

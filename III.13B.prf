@@ -1,0 +1,50 @@
+CIJFPQ
+CIKGRS
+TIJKA
+TIJKB
+ANCTJKA+ONMJ+ICMK  defn:touchinternally
+CTJKA
+ONMJ
+ICMK
+ANONAJ+ONAK+NOCCJK+NOCCKJ  defn:circlestouch
+ONAJ
+ONAK
+CTJKB  defn:touchinternally
+ANONBJ+ONBK+NOCCJK+NOCCKJ  defn:circlestouch
+ONBJ
+ONBK
+EEFMPQ  axiom:circle-center-radius
+EEFAPQ  axiom:circle-center-radius
+EEFBPQ  axiom:circle-center-radius
+EEGARS  axiom:circle-center-radius
+EEGBRS  axiom:circle-center-radius
+EEPQFA  lemma:congruencesymmetric
+EEPQFB  lemma:congruencesymmetric
+EEFMFA  lemma:congruencetransitive
+EEFAFB  lemma:congruencetransitive
+EERSGB  lemma:congruencesymmetric
+EEGAGB  lemma:congruencetransitive
+NEGA  lemma:centernotoncircle
+NERS  axiom:nocollapse
+NEFM  lemma:centernotoncircle
+NEMF  lemma:inequalitysymmetric
+OREQMG|LTGMRS  lemma:insidecircle
+cases NEGF:EQMG|LTGMRS
+ case 1:EQMG
+  EQGF  assumption
+   EQMF  cn:equalitysub
+   NEMF
+  NEGF  reductio
+ qedcase
+ case 2:LTGMRS
+  EQGF  assumption
+   EEGMGA  cn:equalitysub
+   EEGMRS  lemma:congruencetransitive
+   LTRSRS  lemma:lessthancongruence2
+   NOLTRSRS  lemma:trichotomy2
+  NEGF  reductio
+ qedcase
+NEGF  cases
+BEGFA  proposition:III.11
+BEGFB  proposition:III.11
+EQAB  lemma:extensionunique
