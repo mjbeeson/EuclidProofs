@@ -1,0 +1,63 @@
+CIJEPQ
+ONAJ
+ONBJ
+ONCJ
+ONDJ
+BEAFB
+BECGD
+RRAFE
+RRCGE
+EEEFEG
+EEEAEB  lemma:radiiequal
+EEECED  lemma:radiiequal
+EEAEBE  lemma:congruenceflip
+EECEDE  lemma:congruenceflip
+MIAFB  lemma:altitudebisectsbase
+MICGD  lemma:altitudebisectsbase
+EEAFFB  defn:midpoint
+EECGGD  defn:midpoint
+EEEAEC  lemma:radiiequal
+EEAECE  lemma:congruenceflip
+EEEBED  lemma:radiiequal
+NEAF  lemma:betweennotequal
+NEFA  lemma:inequalitysymmetric
+BEDGC  axiom:betweennesssymmetry
+NEDG  lemma:betweennotequal
+ANBEDGH+EEGHFA  lemma:extension
+BEDGH
+EEGHFA
+NEDH  lemma:betweennotequal
+NEHD  lemma:inequalitysymmetric
+NEGH  lemma:betweennotequal
+NEHG  lemma:inequalitysymmetric
+CODGH  defn:collinear
+CODGC  defn:collinear
+COGHC  lemma:collinear4
+COCGH  lemma:collinearorder
+RRHGE  lemma:collinearright
+EAAFEHGE  lemma:Euclid4
+EEFAGH  lemma:congruencesymmetric
+EEFEGE  lemma:congruenceflip
+EEAEHE  proposition:04
+EEHEAE  lemma:congruencesymmetric
+EEHECE  lemma:congruencetransitive
+EEEHEC  lemma:congruenceflip
+EEEHED  lemma:congruencetransitive
+NECD  lemma:betweennotequal
+NCHGE  lemma:rightangleNC
+NEHE  lemma:NCdistinct
+NEHC  assumption
+ NCHCD  lemma:circleNC
+ COGDH  lemma:collinearorder
+ COGDC  lemma:collinearorder
+ NEGD  lemma:inequalitysymmetric
+ CODHC  lemma:collinear4
+ COHCD  lemma:collinearorder
+EQHC  reductio
+EEGCFA  cn:equalitysub
+EEFAGC  lemma:congruencesymmetric
+EEAFCG  lemma:congruenceflip
+EEFBAF  lemma:congruencesymmetric
+EEFBCG  lemma:congruencetransitive
+EEFBGD  lemma:congruencetransitive
+EEABCD  cn:sumofparts

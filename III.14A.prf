@@ -1,0 +1,38 @@
+CIJEPQ
+ONAJ
+ONBJ
+ONCJ
+ONDJ
+BEAFB
+BECGD
+RRAFE
+RRCGE
+EEABCD
+EEEAEB  lemma:radiiequal
+EEECED  lemma:radiiequal
+EEAEBE  lemma:congruenceflip
+EECEDE  lemma:congruenceflip
+MIAFB  lemma:altitudebisectsbase
+MICGD  lemma:altitudebisectsbase
+EEAFFB  defn:midpoint
+EECGGD  defn:midpoint
+EEEAEC  lemma:radiiequal
+EEAECE  lemma:congruenceflip
+EEEBED  lemma:radiiequal
+EEBEDE  lemma:congruenceflip
+EEAFAF  cn:congruencereflexive
+LTAFAB  defn:lessthan
+LTAFCD  lemma:lessthancongruence
+ANBECHD+EECHAF  defn:lessthan
+BECHD
+EECHAF
+EEAFCH  lemma:congruencesymmetric
+EEFBHD  lemma:differenceofparts
+EECHFB  lemma:congruencetransitive
+EECHHD  lemma:congruencetransitive
+MICHD  defn:midpoint
+EQHG  lemma:midpointunique
+EEAFCG  cn:equalitysub
+EEFBGD  cn:equalitysub
+EEFEGE  lemma:interior5
+EEEFEG  lemma:congruenceflip

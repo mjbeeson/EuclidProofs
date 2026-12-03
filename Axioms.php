@@ -3160,6 +3160,37 @@ new Theorem("proposition", "III.13",
 			),
 			array("EQAB")
 			),
+new Theorem("lemma", "III.14A",
+// In a circle equal straight lines are equally distant from the center.
+// EF and EG are the perpendiculars from the center, as in Definition III.4
+			array("CIJEPQ",
+				"ONAJ",
+				"ONBJ",
+				"ONCJ",
+				"ONDJ",
+				"BEAFB",
+				"BECGD",
+				"RRAFE",
+				"RRCGE",
+				"EEABCD"
+			),
+			array("EEEFEG")
+			),
+new Theorem("lemma", "III.14B",
+// Straight lines equally distant from the center are equal.
+			array("CIJEPQ",
+				"ONAJ",
+				"ONBJ",
+				"ONCJ",
+				"ONDJ",
+				"BEAFB",
+				"BECGD",
+				"RRAFE",
+				"RRCGE",
+				"EEEFEG"
+			),
+			array("EEABCD")
+			),
 				
 /*
 
