@@ -818,15 +818,18 @@ $definitions = array(
 					"X"
 				   ),
 	// used in III.12 and never defined by Euclid
+	// Each center is outside the other circle.  We cannot similarly define "touches internally"
+	// by "the center of J is inside K", since if J and K touch internally and the inner circle
+	// has more than half the radius of the outer one, then each center is inside the other circle.
 	new Definition( "touchexternally", "TXJKA",
 					"circles J and K touch externally at A",
 					array("CTJKA",
-						  "ONXJ",
-						  "OCXK",
-						  "ONYK",
-						  "OCYJ"
+						  "CIJUVW",  // U is the center of J
+						  "CIKuvw",  // u is the center of K
+						  "OCUK",
+						  "OCuJ"
 						 ),
-					"XY"
+					"UVWuvw"
 				   ),
 	new Definition("acute","ACABC", 
 					"angle ABC is less than a right angle", 
@@ -3107,6 +3110,17 @@ new Theorem("proposition", "III.11",
 				"NEFG"
 			),
 			array("BEFGA")
+			),
+new Theorem("proposition", "III.12",
+// If two circles touch one another externally, 
+// the straight line joining their centers will pass through
+// the point of contact.
+// I made the conclusion BEFAG, not just COFAG  
+			array("CIJFAF",
+				"CIKGAG",
+				"TXJKA"
+			),
+			array("BEFAG")
 			),
 
 				
