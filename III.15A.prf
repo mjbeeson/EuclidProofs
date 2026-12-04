@@ -1,0 +1,65 @@
+CIJEPQ
+ONAJ
+ONDJ
+BEAED
+ONBJ
+ONCJ
+NEBC
+NOBEBEC
+EEEBEC  lemma:radiiequal
+EEEAEB  lemma:radiiequal
+EEEDEC  lemma:radiiequal
+NEEB  lemma:centernotoncircle
+NEEC  lemma:centernotoncircle
+COBEC  assumption
+	OREQBE|EQBC|EQEC|BEEBC|BEBEC|BEBCE  defn:collinear
+	cases NCBEC:EQBE|EQBC|EQEC|BEEBC|BEBEC|BEBCE
+		case 1:EQBE
+			COBEC  assumption
+				EQEB  lemma:equalitysymmetric
+				NEEB
+			NCBEC  reductio
+			qedcase
+		case 2:EQBC
+			COBEC  assumption
+				NEBC
+			NCBEC  reductio
+			qedcase
+		case 3:EQEC
+			COBEC  assumption
+				NEEC
+			NCBEC  reductio
+			qedcase
+		case 4:BEEBC
+			COBEC  assumption
+				NOEEEBEC  lemma:partnotequalwhole
+				EEEBEC
+			NCBEC  reductio
+			qedcase
+		case 5:BEBEC
+			COBEC  assumption
+				NOBEBEC
+			NCBEC  reductio
+			qedcase
+		case 6:BEBCE
+			COBEC  assumption
+				BEECB  axiom:betweennesssymmetry
+				NOEEECEB  lemma:partnotequalwhole
+				EEECEB  lemma:congruencesymmetric
+			NCBEC  reductio
+			qedcase
+	NCBEC  cases
+NCBEC  reductio
+NCEBC  lemma:NCorder
+TREBC  defn:triangle
+TGBEECBC  proposition:20
+ANBEBEH+EEEHEC+LTBCBH  defn:togethergreater
+BEBEH
+EEEHEC
+LTBCBH
+EEAEBE  lemma:congruenceflip
+EEECEH  lemma:congruencesymmetric
+EEEDEH  lemma:congruencetransitive
+EEADBH  cn:sumofparts
+EEBHAD  lemma:congruencesymmetric
+LTBCAD  lemma:lessthancongruence

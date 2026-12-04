@@ -1,0 +1,251 @@
+CIJEPQ
+ONAJ
+ONBJ
+ONFJ
+ONGJ
+NEAB
+NEFG
+CLABFGE
+ANPAEXABX+PAEYFGY+LTEXEY  defn:nearertocenter
+PAEXABX
+PAEYFGY
+LTEXEY
+ANCOEXX+COABX+COABU+RRUXE  defn:perpat
+COABX
+COABU
+RRUXE
+ANCOEYY+COFGY+COFGV+RRVYE  defn:perpat
+COFGY
+COFGV
+RRVYE
+EEEAEB  lemma:radiiequal
+EEEFEG  lemma:radiiequal
+EEEAEF  lemma:radiiequal
+ANBEAMB+EEMAMB  proposition:10
+BEAMB
+EEMAMB
+NCUXE  lemma:rightangleNC
+COABM  defn:collinear
+EQME  assumption
+	EQEM  lemma:equalitysymmetric
+	COABE  cn:equalitysub
+	COUXE  lemma:collinear5
+	NCUXE
+NEME  reductio
+EEAMBM  lemma:congruenceflip
+EEAEBE  lemma:congruenceflip
+RRAME  defn:rightangle
+COBUX  lemma:collinear4
+COUXB  lemma:collinearorder
+COBAU  lemma:collinearorder
+COBAX  lemma:collinearorder
+NEBA  lemma:inequalitysymmetric
+COAUX  lemma:collinear4
+COUXA  lemma:collinearorder
+COBAM  lemma:collinearorder
+COAMX  lemma:collinear4
+COBMX  lemma:collinear4
+COAMB  defn:collinear
+NEMB  lemma:betweennotequal
+NEBM  lemma:inequalitysymmetric
+cases EQMX:EQAX|NEAX
+	case 1:EQAX
+		EQXA  lemma:equalitysymmetric
+		NEXB  cn:equalitysub
+		NEBX  lemma:inequalitysymmetric
+		RRBXE  lemma:collinearright
+		RRBME  lemma:collinearright
+		EQMX  lemma:droppedperpendicularunique
+		qedcase
+	case 2:NEAX
+		RRAXE  lemma:collinearright
+		EQMX  lemma:droppedperpendicularunique
+		qedcase
+EQMX  cases
+EQXM  lemma:equalitysymmetric
+BEAXB  cn:equalitysub
+EEXAXB  cn:equalitysub
+RRAXE  cn:equalitysub
+ANBEFNG+EENFNG  proposition:10
+BEFNG
+EENFNG
+NCVYE  lemma:rightangleNC
+COFGN  defn:collinear
+EQNE  assumption
+	EQEN  lemma:equalitysymmetric
+	COFGE  cn:equalitysub
+	COVYE  lemma:collinear5
+	NCVYE
+NENE  reductio
+EEFNGN  lemma:congruenceflip
+EEFEGE  lemma:congruenceflip
+RRFNE  defn:rightangle
+COGVY  lemma:collinear4
+COVYG  lemma:collinearorder
+COGFV  lemma:collinearorder
+COGFY  lemma:collinearorder
+NEGF  lemma:inequalitysymmetric
+COFVY  lemma:collinear4
+COVYF  lemma:collinearorder
+COGFN  lemma:collinearorder
+COFNY  lemma:collinear4
+COGNY  lemma:collinear4
+COFNG  defn:collinear
+NENG  lemma:betweennotequal
+NEGN  lemma:inequalitysymmetric
+cases EQNY:EQFY|NEFY
+	case 1:EQFY
+		EQYF  lemma:equalitysymmetric
+		NEYG  cn:equalitysub
+		NEGY  lemma:inequalitysymmetric
+		RRGYE  lemma:collinearright
+		RRGNE  lemma:collinearright
+		EQNY  lemma:droppedperpendicularunique
+		qedcase
+	case 2:NEFY
+		RRFYE  lemma:collinearright
+		EQNY  lemma:droppedperpendicularunique
+		qedcase
+EQNY  cases
+EQYN  lemma:equalitysymmetric
+BEFYG  cn:equalitysub
+EEYFYG  cn:equalitysub
+RRFYE  cn:equalitysub
+ANBEEZY+EEEZEX  defn:lessthan
+BEEZY
+EEEZEX
+NEAX  lemma:betweennotequal
+NEXA  lemma:inequalitysymmetric
+NEFY  lemma:betweennotequal
+NEYF  lemma:inequalitysymmetric
+ANRAXAW+EEXWYF  lemma:layoff
+RAXAW
+EEXWYF
+NEXW  lemma:raystrict
+NEWX  lemma:inequalitysymmetric
+COXAW  lemma:rayimpliescollinear
+COAXW  lemma:collinearorder
+RRWXE  lemma:collinearright
+NCAXE  lemma:rightangleNC
+NEXE  lemma:NCdistinct
+NEZY  lemma:betweennotequal
+ANBEXEK+EEEKZY  lemma:extension
+BEXEK
+EEEKZY
+EEEXEZ  lemma:congruencesymmetric
+EEXEEZ  lemma:congruenceflip
+EEXKEY  cn:sumofparts
+RREXW  lemma:8.2
+COXEK  defn:collinear
+COEXK  lemma:collinearorder
+NEXK  lemma:betweennotequal
+NEKX  lemma:inequalitysymmetric
+RRKXW  lemma:collinearright
+RRWXK  lemma:8.2
+EAWXKFYE  lemma:Euclid4
+EEXKYE  lemma:congruenceflip
+EEWKFE  proposition:04
+NCWXE  lemma:rightangleNC
+TRWXE  defn:triangle
+AOEXWWEK  proposition:16
+ACXKW  lemma:anglesofrightareacute
+ANRRRST+AOXKWRST  defn:acute
+RRRST
+AOXKWRST
+NCKXW  lemma:rightangleNC
+NCXKW  lemma:NCorder
+EAXKWXKW  lemma:equalanglesreflexive
+BEKEX  axiom:betweennesssymmetry
+ORBEKEX|EQEX|BEKXE
+RAKXE  lemma:ray4
+EQWW  cn:equalityreflexive
+ORBEKWW|EQWW|BEKWW
+NEKW  lemma:NCdistinct
+RAKWW  lemma:ray4
+EAXKWEKW  lemma:equalangleshelper
+EAEKWXKW  lemma:equalanglessymmetric
+AOEKWRST  lemma:angleorderrespectscongruence2
+EAEXWRST  lemma:Euclid4
+AOEKWEXW  lemma:angleorderrespectscongruence
+AOEKWWEK  lemma:angleordertransitive
+NCXEW  lemma:NCorder
+EQEE  cn:equalityreflexive
+COXEE  defn:collinear
+NEEK  lemma:betweennotequal
+NCEKW  lemma:NChelper
+NCWEK  lemma:NCorder
+TRWEK  defn:triangle
+LTWEWK  proposition:19
+LTWEFE  lemma:lessthancongruence
+EEAEFE  lemma:congruenceflip
+EEFEAE  lemma:congruencesymmetric
+EEFEEA  lemma:congruenceflip
+ORBEXWA|EQAW|BEXAW  lemma:ray1
+cases BEXWA:BEXWA|EQAW|BEXAW
+	case 1:BEXWA
+		qedcase
+	case 2:EQAW
+		NOBEXWA  assumption
+			EQWA  lemma:equalitysymmetric
+			EEWEFE  cn:equalitysub
+			LTFEFE  lemma:lessthancongruence2
+			NOLTFEFE  lemma:trichotomy2
+		BEXWA  reductio
+		qedcase
+	case 3:BEXAW
+		NOBEXWA  assumption
+			RREXA  lemma:8.2
+			NCEXA  lemma:rightangleNC
+			TREXA  defn:triangle
+			AOAXEEAW  proposition:16
+			ACXWE  lemma:anglesofrightareacute
+			ANRRrst+AOXWErst  defn:acute
+			RRrst
+			AOXWErst
+			NCXWE  lemma:NCorder
+			EAXWEXWE  lemma:equalanglesreflexive
+			BEWAX  axiom:betweennesssymmetry
+			ORBEWAX|EQAX|BEWXA
+			RAWXA  lemma:ray4
+			ORBEWEE|EQEE|BEWEE
+			NEWE  lemma:NCdistinct
+			RAWEE  lemma:ray4
+			EAXWEAWE  lemma:equalangleshelper
+			EAAWEXWE  lemma:equalanglessymmetric
+			AOAWErst  lemma:angleorderrespectscongruence2
+			EAAXErst  lemma:Euclid4
+			AOAWEAXE  lemma:angleorderrespectscongruence
+			AOAWEEAW  lemma:angleordertransitive
+			NCXAE  lemma:NCorder
+			EQAA  cn:equalityreflexive
+			COXAA  defn:collinear
+			NEAW  lemma:betweennotequal
+			NCAWE  lemma:NChelper
+			NCEAW  lemma:NCorder
+			TREAW  defn:triangle
+			LTEAEW  proposition:19
+			EEEWWE  cn:equalityreverse
+			LTEAWE  lemma:lessthancongruence
+			LTEAFE  lemma:lessthantransitive
+			LTEAEA  lemma:lessthancongruence
+			NOLTEAEA  lemma:trichotomy2
+		BEXWA  reductio
+		qedcase
+BEXWA  cases
+LTYFXA  defn:lessthan
+EEYFFY  cn:equalityreverse
+LTFYXA  lemma:lessthancongruence2
+EEXAAX  cn:equalityreverse
+LTFYAX  lemma:lessthancongruence
+LTYGXA  lemma:lessthancongruence2
+LTYGXB  lemma:lessthancongruence
+ANBEXHB+EEXHYG  defn:lessthan
+BEXHB
+EEXHYG
+BEAXH  axiom:innertransitivity
+EEYGXH  lemma:congruencesymmetric
+LTFGAH  lemma:lessthanadditive
+BEAHB  lemma:3.5b
+EEAHAH  cn:congruencereflexive
+LTAHAB  defn:lessthan
+LTFGAB  lemma:lessthantransitive

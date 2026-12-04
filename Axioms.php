@@ -121,7 +121,7 @@ function arity($f)
 	  "CC" => 2,    // circle J cuts circle K
 	  "TI" => 3,    // circle J touches circle K internally at A (J inside K)
 	  "TX" => 3,    // circles J and K touch externally at A
-	  "ER" => 3   // points A and B are equally distant from center of J
+	  "CL" => 5    // AB is nearer than CD to the center E
 
 	);
   if(! key_exists($f,$arities))
@@ -831,6 +831,14 @@ $definitions = array(
 						 ),
 					"UVWuvw"
 				   ),
+	new Definition("nearertocenter", "CLABCDE", 
+					"AB is nearer to E than CD is",
+					array("PAEXABX",
+						  "PAEYCDY",
+						  "LTEXEY"
+						),
+					"XY"
+					),
 	new Definition("acute","ACABC", 
 					"angle ABC is less than a right angle", 
 					array("RRXYZ", 
@@ -3191,7 +3199,32 @@ new Theorem("lemma", "III.14B",
 			),
 			array("EEABCD")
 			),
-				
+new Theorem("lemma","III.15A",
+// Of straight lines in a circle, the diameter is greater
+			array("CIJEPQ",
+				"ONAJ",
+				"ONDJ",
+				"BEAED",
+				"ONBJ",
+				"ONCJ",
+				"NEBC",
+				"NOBEBEC"
+			),
+			array("LTBCAD")
+	),
+new Theorem("lemma","III.15B",
+// and of the rest the nearer to the center is always greater than the more remote
+			array("CIJEPQ",
+			"ONAJ", 
+			"ONBJ",
+			"ONFJ",
+			"ONGJ",
+			"NEAB",
+			"NEFG",
+			"CLABFGE",  // AB is closer to E than FG
+			),
+			array("LTFGAB")
+	),	
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
