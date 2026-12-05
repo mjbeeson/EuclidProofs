@@ -1,0 +1,22 @@
+CIJDPQ
+ONAJ
+ONBJ
+BEADB
+RRCAB
+NEAB  lemma:betweennotequal
+ORBEADB|EQDB|BEABD
+RAABD  lemma:ray4
+RRCAD  lemma:8.3
+RRDAC  lemma:8.2
+NCCAD  lemma:rightangleNC
+NCDAC  lemma:NCorder
+TRDAC  defn:triangle
+NORRDCA  lemma:8.7
+ONCJ  assumption
+	EEDADC  lemma:radiiequal
+	ISDAC  defn:isosceles
+	EADACDCA  proposition:05
+	EADCADAC  lemma:equalanglessymmetric
+	RRDCA  lemma:equaltorightisright
+	NORRDCA
+NOONCJ  reductio

@@ -1,0 +1,46 @@
+CIJDPQ
+ONAJ
+ONBJ
+BEADB
+PADGFAG
+PAEAABA
+AOFABEAB
+ANCODGG+COFAG+COFAX+RRXGD  defn:perpat
+COFAG
+COFAX
+RRXGD
+ANCOEAA+COABA+COABY+RRYAE  defn:perpat
+COABY
+RRYAE
+NEAB  lemma:betweennotequal
+NEBA  lemma:inequalitysymmetric
+NEAD  lemma:betweennotequal
+COYAB  lemma:collinearorder
+RRBAE  lemma:collinearright
+RREAB  lemma:8.2
+ORBEABD|EQBD|BEADB
+RAADB  lemma:ray4
+NCFAB  lemma:angleorderNC
+NEFA  lemma:NCdistinct
+EQGA  assumption
+	EQAG  lemma:equalitysymmetric
+	RRXAD  cn:equalitysub
+	COXAF  lemma:collinearorder
+	RRFAD  lemma:collinearright
+	RRFAB  lemma:8.3
+	EAFABEAB  lemma:Euclid4
+	AOFABFAB  lemma:angleorderrespectscongruence
+	NOAOFABFAB  lemma:angletrichotomy
+NEGA  reductio
+NEAG  lemma:inequalitysymmetric
+COAGX  lemma:collinear4
+COXGA  lemma:collinearorder
+RRAGD  lemma:collinearright
+LTGDAD  lemma:legsmallerhypotenuse
+EEDAPQ  axiom:circle-center-radius
+EEADPQ  lemma:congruenceflip
+LTGDPQ  lemma:lessthancongruence
+EEGDDG  cn:equalityreverse
+LTDGPQ  lemma:lessthancongruence2
+OREQGD|LTDGPQ
+ICGJ  defn:inside

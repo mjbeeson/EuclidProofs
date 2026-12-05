@@ -3225,6 +3225,30 @@ new Theorem("lemma","III.15B",
 			),
 			array("LTFGAB")
 	),	
+new Theorem("lemma","III.16A",
+// The straight line drawn at right angles to the diameter of a ircle from its extremity will fall outside the circle
+// Euclid actually just proves that line doesn't meet the cirle, not that every point of it is outside the circle
+			array("CIJDPQ",
+			"ONAJ", 
+			"ONBJ",
+			"BEADB" , // AB as diameter, D as center
+			"RRCAB"   // CAB is a right angle
+			),
+			array("NOONCJ")  // C is not on the circle
+	),	
+new Theorem("lemma","III.16B",
+// The straight line drawn at right angles to the diameter of a ircle from its extremity will fall outside the circle
+// Euclid actually just proves that line doesn't meet the cirle, not that every point of it is outside the circle
+			array("CIJDPQ",
+			"ONAJ", 
+			"ONBJ",
+			"BEADB",  // AB as diameter, D as center
+			"PADGFAG",  // DG perpendicular to FA at G
+			"PAEAABA", // EA perpendicular to AB at A
+			"AOFABEAB",  // angle FAB < EAB
+			),
+			array("ICGJ")  // G is inside the circle
+	),	
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
