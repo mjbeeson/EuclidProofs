@@ -1,0 +1,416 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONDJ
+SSFABD
+ANCOBDu+COBDv+BEFux+BEAvx+NCBDF+NCBDA  defn:sameside
+NCBDF
+NCBDA
+NCABD  lemma:NCorder
+NCADB  lemma:NCorder
+NCDBA  lemma:NCorder
+NCDBF  lemma:NCorder
+SSFADB  lemma:samesideflip
+NEAB  lemma:NCdistinct
+NEAD  lemma:NCdistinct
+NEBD  lemma:NCdistinct
+NEDB  lemma:inequalitysymmetric
+NEBA  lemma:inequalitysymmetric
+NEDA  lemma:inequalitysymmetric
+EEFAFB  lemma:radiiequal
+EEFAFD  lemma:radiiequal
+NEFA  lemma:centernotoncircle
+NEFB  lemma:centernotoncircle
+NEFD  lemma:centernotoncircle
+NEAF  lemma:inequalitysymmetric
+EEFAPQ  axiom:circle-center-radius
+EEFBPQ  axiom:circle-center-radius
+EEFDPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+EQFF  cn:equalityreflexive
+OREQFF|LTFFPQ
+ICFJ  defn:inside
+EQAA  cn:equalityreflexive
+EQBB  cn:equalityreflexive
+EQDD  cn:equalityreflexive
+cases DABFDBAD:COABF|NOCOABF
+	case 1:COABF
+		BEAFB  lemma:III.02converse
+		EQAA  cn:equalityreflexive
+		COABA  defn:collinear
+		NCAFD  lemma:NChelper
+		NCDAF  lemma:NCorder
+		NCFAD  lemma:NCorder
+		TRDAF  defn:triangle
+		ASFDADAFDFB  proposition:32
+		TRFAD  defn:triangle
+		ISFAD  defn:isosceles
+		EAFADFDA  proposition:05
+		EAFDAFAD  lemma:equalanglessymmetric
+		EAFADDAF  lemma:ABCequalsCBA
+		EAFDADAF  lemma:equalanglestransitive
+		COAFF  defn:collinear
+		COAFB  defn:collinear
+		NEFB  lemma:betweennotequal
+		NCFBD  lemma:NChelper
+		NCDFB  lemma:NCorder
+		EADFBBFD  lemma:ABCequalsCBA
+		ASFDADAFBFD  lemma:angleaddition2
+		DABFDFDA  lemma:sumofequalsisdouble
+		ANEABFGGFD+BEBGD+EABFGFDA  defn:doubleangle
+		EABFGGFD
+		BEBGD
+		EABFGFDA
+		EAFADFAD  lemma:equalanglesreflexive
+		ORBEABF|EQBF|BEAFB
+		RAAFB  lemma:ray4
+		ORBEADD|EQDD|BEADD
+		RAADD  lemma:ray4
+		EAFADBAD  lemma:equalangleshelper
+		EAFDABAD  lemma:equalanglestransitive
+		EABFGBAD  lemma:equalanglestransitive
+		DABFDBAD  defn:doubleangle
+		qedcase
+	case 2:NOCOABF
+		COABF  assumption
+			NOCOABF
+		NCABF  reductio
+		cases DABFDBAD:COADF|NOCOADF
+			case 1:COADF
+				BEAFD  lemma:III.02converse
+				COADA  defn:collinear
+				NCAFB  lemma:NChelper
+				NCBAF  lemma:NCorder
+				NCFAB  lemma:NCorder
+				TRBAF  defn:triangle
+				ASFBABAFBFD  proposition:32
+				TRFAB  defn:triangle
+				ISFAB  defn:isosceles
+				EAFABFBA  proposition:05
+				EAFBAFAB  lemma:equalanglessymmetric
+				EAFABBAF  lemma:ABCequalsCBA
+				EAFBABAF  lemma:equalanglestransitive
+				DABFDFBA  lemma:sumofequalsisdouble
+				ANEABFGGFD+BEBGD+EABFGFBA  defn:doubleangle
+				EABFGGFD
+				BEBGD
+				EABFGFBA
+				EABAFBAF  lemma:equalanglesreflexive
+				ORBEABB|EQBB|BEABB
+				RAABB  lemma:ray4
+				ORBEADF|EQDF|BEAFD
+				RAAFD  lemma:ray4
+				EABAFBAD  lemma:equalangleshelper
+				EAFBABAD  lemma:equalanglestransitive
+				EABFGBAD  lemma:equalanglestransitive
+				DABFDBAD  defn:doubleangle
+				qedcase
+			case 2:NOCOADF
+				COADF  assumption
+					NOCOADF
+				NCADF  reductio
+				ORSSFDAB|OSFABD  lemma:twosides
+				ORSSFBAD|OSFADB  lemma:twosides
+				cases DABFDBAD:SSFDAB|OSFABD
+					case 1:SSFDAB
+						cases DABFDBAD:SSFBAD|OSFADB
+							case 1:SSFBAD
+								ANCOAFH+BEBHD  lemma:insidecrossbar
+								COAFH
+								BEBHD
+								ICHJ  proposition:III.02
+								COBHD  defn:collinear
+								COBDH  lemma:collinearorder
+								OREQAF|EQAH|EQFH|BEFAH|BEAFH|BEAHF  defn:collinear
+								cases BEAFH:EQAF|EQAH|EQFH|BEFAH|BEAFH|BEAHF
+									case 1:EQAF
+										NOBEAFH  assumption
+											NEAF
+										BEAFH  reductio
+										qedcase
+									case 2:EQAH
+										NOBEAFH  assumption
+											EQHA  lemma:equalitysymmetric
+											COBDA  cn:equalitysub
+											NCBDA
+										BEAFH  reductio
+										qedcase
+									case 3:EQFH
+										NOBEAFH  assumption
+											EQHF  lemma:equalitysymmetric
+											COBDF  cn:equalitysub
+											NCBDF
+										BEAFH  reductio
+										qedcase
+									case 4:BEFAH
+										NOBEAFH  assumption
+											OREQHF|LTFHPQ  lemma:insidecircle
+											NEFH  lemma:betweennotequal
+											NEHF  lemma:inequalitysymmetric
+											cases LTFHPQ:EQHF|LTFHPQ
+												case 1:EQHF
+													NOLTFHPQ  assumption
+														NEHF
+													LTFHPQ  reductio
+													qedcase
+												case 2:LTFHPQ
+													qedcase
+											LTFHPQ  cases
+											EEFAFA  cn:congruencereflexive
+											LTFAFH  defn:lessthan
+											LTFAPQ  lemma:lessthantransitive
+											EEPQFA  lemma:congruencesymmetric
+											LTFAFA  lemma:lessthancongruence
+											NOLTFAFA  lemma:trichotomy2
+										BEAFH  reductio
+										qedcase
+									case 5:BEAFH
+										qedcase
+									case 6:BEAHF
+										NOBEAFH  assumption
+											OSABDF  defn:oppositeside
+											OSFBDA  lemma:oppositesidesymmetric
+											NOOSFBDA  lemma:samenotopposite
+										BEAFH  reductio
+										qedcase
+								BEAFH  cases
+								NCFAB  lemma:NCorder
+								NCFAD  lemma:NCorder
+								DABFDBAD  proposition:III.20A
+								qedcase
+							case 2:OSFADB
+								ANBEAWB+EEWAWB  proposition:10
+								BEAWB
+								SSBBAD  lemma:samesidereflexive
+								COAAD  defn:collinear
+								ORBEAWB|EQWB|BEABW
+								RAABW  lemma:ray4
+								SSBWAD  lemma:sameside2
+								SSWBAD  lemma:samesidesymmetric
+								OSBADF  lemma:oppositesidesymmetric
+								OSWADF  lemma:planeseparation
+								ANBEWUF+COADU+NCADW  defn:oppositeside
+								BEWUF
+								COADU
+								NCADW
+								SSDFAB  lemma:samesidesymmetric
+								COAWB  defn:collinear
+								NEWF  lemma:betweennotequal
+								ORBEWUF|EQFU|BEWFU
+								RAWFU  lemma:ray4
+								SSDUAB  lemma:sameside2
+								SSAADB  lemma:samesidereflexive
+								COBDB  defn:collinear
+								CODBB  lemma:collinearorder
+								BEBWA  axiom:betweennesssymmetry
+								ORBEBWA|EQAW|BEBAW
+								RABAW  lemma:ray4
+								SSAWDB  lemma:sameside2
+								ANCODBs+CODBt+BEAsr+BEWtr+NCDBA+NCDBW  defn:sameside
+								NCDBW
+								SSWADB  lemma:samesidesymmetric
+								SSAFDB  lemma:samesidesymmetric
+								SSWFDB  lemma:samesidetransitive
+								NOOSWDBF  lemma:samenotopposite
+								ANCOABg+COABh+BEDgk+BEUhk+NCABD+NCABU  defn:sameside
+								NCABU
+								NEAU  lemma:NCdistinct
+								OREQAD|EQAU|EQDU|BEDAU|BEADU|BEAUD  defn:collinear
+								cases BEAUD:EQAD|EQAU|EQDU|BEDAU|BEADU|BEAUD
+									case 1:EQAD
+										NOBEAUD  assumption
+											NEAD
+										BEAUD  reductio
+										qedcase
+									case 2:EQAU
+										NOBEAUD  assumption
+											NEAU
+										BEAUD  reductio
+										qedcase
+									case 3:EQDU
+										NOBEAUD  assumption
+											EQUD  lemma:equalitysymmetric
+											BEWDF  cn:equalitysub
+											CODBD  defn:collinear
+											OSWDBF  defn:oppositeside
+										BEAUD  reductio
+										qedcase
+									case 4:BEDAU
+										NOBEAUD  assumption
+											COABA  defn:collinear
+											OSDABU  defn:oppositeside
+											NOOSDABU  lemma:samenotopposite
+										BEAUD  reductio
+										qedcase
+									case 5:BEADU
+										NOBEAUD  assumption
+											CODBD  defn:collinear
+											OSADBU  defn:oppositeside
+											OSWDBU  lemma:planeseparation
+											ANBEWZU+CODBZ+NCDBW  defn:oppositeside
+											BEWZU
+											CODBZ
+											BEWZF  lemma:3.6b
+											OSWDBF  defn:oppositeside
+										BEAUD  reductio
+										qedcase
+									case 6:BEAUD
+										qedcase
+								BEAUD  cases
+								NEUF  lemma:betweennotequal
+								ANCOUFK+BEUFM+ONKJ+ONMJ+BEKFM  postulate:line-circle
+								COUFK
+								BEUFM
+								ONKJ
+								ONMJ
+								BEKFM
+								EEFKFM  lemma:radiiequal
+								BEFUW  axiom:betweennesssymmetry
+								COUFW  defn:collinear
+								EQUU  cn:equalityreflexive
+								COUFU  defn:collinear
+								COUFM  defn:collinear
+								COKMU  lemma:collinear5
+								COKMW  lemma:collinear5
+								NCFAB  lemma:NCorder
+								NCFAD  lemma:NCorder
+								DABFDBAD  proposition:III.20
+								qedcase
+						DABFDBAD  cases
+						qedcase
+					case 2:OSFABD
+						cases DABFDBAD:SSFBAD|OSFADB
+							case 1:SSFBAD
+								ANBEAWD+EEWAWD  proposition:10
+								BEAWD
+								SSDDAB  lemma:samesidereflexive
+								COAAB  defn:collinear
+								ORBEAWD|EQWD|BEADW
+								RAADW  lemma:ray4
+								SSDWAB  lemma:sameside2
+								SSWDAB  lemma:samesidesymmetric
+								OSDABF  lemma:oppositesidesymmetric
+								OSWABF  lemma:planeseparation
+								ANBEWUF+COABU+NCABW  defn:oppositeside
+								BEWUF
+								COABU
+								NCABW
+								SSBFAD  lemma:samesidesymmetric
+								COAWD  defn:collinear
+								NEWF  lemma:betweennotequal
+								ORBEWUF|EQFU|BEWFU
+								RAWFU  lemma:ray4
+								SSBUAD  lemma:sameside2
+								SSAABD  lemma:samesidereflexive
+								CODBD  defn:collinear
+								COBDD  lemma:collinearorder
+								BEDWA  axiom:betweennesssymmetry
+								ORBEDWA|EQAW|BEDAW
+								RADAW  lemma:ray4
+								SSAWBD  lemma:sameside2
+								ANCOBDs+COBDt+BEAsr+BEWtr+NCBDA+NCBDW  defn:sameside
+								NCBDW
+								SSWABD  lemma:samesidesymmetric
+								SSAFBD  lemma:samesidesymmetric
+								SSWFBD  lemma:samesidetransitive
+								NOOSWBDF  lemma:samenotopposite
+								ANCOADg+COADh+BEBgk+BEUhk+NCADB+NCADU  defn:sameside
+								NCADU
+								NEAU  lemma:NCdistinct
+								OREQAB|EQAU|EQBU|BEBAU|BEABU|BEAUB  defn:collinear
+								cases BEAUB:EQAB|EQAU|EQBU|BEBAU|BEABU|BEAUB
+									case 1:EQAB
+										NOBEAUB  assumption
+											NEAB
+										BEAUB  reductio
+										qedcase
+									case 2:EQAU
+										NOBEAUB  assumption
+											NEAU
+										BEAUB  reductio
+										qedcase
+									case 3:EQBU
+										NOBEAUB  assumption
+											EQUB  lemma:equalitysymmetric
+											BEWBF  cn:equalitysub
+											COBDB  defn:collinear
+											OSWBDF  defn:oppositeside
+										BEAUB  reductio
+										qedcase
+									case 4:BEBAU
+										NOBEAUB  assumption
+											COADA  defn:collinear
+											OSBADU  defn:oppositeside
+											NOOSBADU  lemma:samenotopposite
+										BEAUB  reductio
+										qedcase
+									case 5:BEABU
+										NOBEAUB  assumption
+											COBDB  defn:collinear
+											OSABDU  defn:oppositeside
+											OSWBDU  lemma:planeseparation
+											ANBEWZU+COBDZ+NCBDW  defn:oppositeside
+											BEWZU
+											COBDZ
+											BEWZF  lemma:3.6b
+											OSWBDF  defn:oppositeside
+										BEAUB  reductio
+										qedcase
+									case 6:BEAUB
+										qedcase
+								BEAUB  cases
+								NEUF  lemma:betweennotequal
+								ANCOUFK+BEUFM+ONKJ+ONMJ+BEKFM  postulate:line-circle
+								COUFK
+								BEUFM
+								ONKJ
+								ONMJ
+								BEKFM
+								EEFKFM  lemma:radiiequal
+								BEFUW  axiom:betweennesssymmetry
+								COUFW  defn:collinear
+								EQUU  cn:equalityreflexive
+								COUFU  defn:collinear
+								COUFM  defn:collinear
+								COKMU  lemma:collinear5
+								COKMW  lemma:collinear5
+								NCFAB  lemma:NCorder
+								NCFAD  lemma:NCorder
+								DABFDBAD  proposition:III.20
+								qedcase
+							case 2:OSFADB
+								NODABFDBAD  assumption
+									ANBEFXD+COABX+NCABF  defn:oppositeside
+									BEFXD
+									COABX
+									EEFXFX  cn:congruencereflexive
+									LTFXFD  defn:lessthan
+									LTFXPQ  lemma:lessthancongruence
+									OREQXF|LTFXPQ
+									ICXJ  defn:inside
+									BEAXB  lemma:III.02converse
+									BEDXF  axiom:betweennesssymmetry
+									NEDF  lemma:inequalitysymmetric
+									ORBEDXF|EQFX|BEDFX
+									RADFX  lemma:ray4
+									SSFFAD  lemma:samesidereflexive
+									COADD  defn:collinear
+									SSFXAD  lemma:sameside2
+									ORBEAXB|EQBX|BEABX
+									RAABX  lemma:ray4
+									SSBBAD  lemma:samesidereflexive
+									COAAD  defn:collinear
+									SSBXAD  lemma:sameside2
+									SSXBAD  lemma:samesidesymmetric
+									SSFBAD  lemma:samesidetransitive
+									NOOSFADB  lemma:samenotopposite
+									OSFADB
+								DABFDBAD  reductio
+								qedcase
+						DABFDBAD  cases
+						qedcase
+				DABFDBAD  cases
+				qedcase
+		DABFDBAD  cases
+		qedcase
+DABFDBAD  cases

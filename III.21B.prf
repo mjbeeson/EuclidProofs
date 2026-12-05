@@ -1,0 +1,216 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONDJ
+ONEJ
+SSAEBD
+NOSSFABD
+ANCOBDu+COBDv+BEAux+BEEvx+NCBDA+NCBDE  defn:sameside
+NCBDA
+NCBDE
+NCABD  lemma:NCorder
+NEAB  lemma:NCdistinct
+NEBD  lemma:NCdistinct
+NEAD  lemma:NCdistinct
+NEDB  lemma:inequalitysymmetric
+NCEBD  lemma:NCorder
+NEEB  lemma:NCdistinct
+NEED  lemma:NCdistinct
+NEFA  lemma:centernotoncircle
+NEAF  lemma:inequalitysymmetric
+NEFB  lemma:centernotoncircle
+NEBF  lemma:inequalitysymmetric
+NEFD  lemma:centernotoncircle
+NEDF  lemma:inequalitysymmetric
+NEFE  lemma:centernotoncircle
+NEEF  lemma:inequalitysymmetric
+EEFAPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+ANBEAFC+EEFCPQ  lemma:extension
+BEAFC
+EEFCPQ
+ONCJ  defn:on
+NEAC  lemma:betweennotequal
+NECA  lemma:inequalitysymmetric
+NEFC  lemma:betweennotequal
+NECF  lemma:inequalitysymmetric
+cases OSABDC:COBDF|NOCOBDF
+	case 1:COBDF
+		OSABDC  defn:oppositeside
+		qedcase
+	case 2:NOCOBDF
+		COBDF  assumption
+			NOCOBDF
+		NCBDF  reductio
+		ORSSFABD|OSFBDA  lemma:twosides
+		cases OSABDC:SSFABD|OSFBDA
+			case 1:SSFABD
+				NOOSABDC  assumption
+					NOSSFABD
+				OSABDC  reductio
+				qedcase
+			case 2:OSFBDA
+				OSABDF  lemma:oppositesidesymmetric
+				ANBEAZF+COBDZ+NCBDA  defn:oppositeside
+				BEAZF
+				COBDZ
+				BEAZC  lemma:3.6b
+				OSABDC  defn:oppositeside
+				qedcase
+		OSABDC  cases
+		qedcase
+OSABDC  cases
+ANBEAHC+COBDH+NCBDA  defn:oppositeside
+BEAHC
+COBDH
+ICHJ  proposition:III.02
+BEBHD  lemma:III.02converse
+SSEABD  lemma:samesidesymmetric
+OSEBDC  lemma:planeseparation
+ANBEEKC+COBDK+NCBDE  defn:oppositeside
+BEEKC
+COBDK
+ICKJ  proposition:III.02
+BEBKD  lemma:III.02converse
+NEEC  lemma:betweennotequal
+NECE  lemma:inequalitysymmetric
+NEBH  lemma:betweennotequal
+NEHD  lemma:betweennotequal
+NEAH  lemma:betweennotequal
+EQBC  assumption
+	EQCB  lemma:equalitysymmetric
+	BEAHB  cn:equalitysub
+	COAHB  defn:collinear
+	COBHA  lemma:collinearorder
+	COBHD  defn:collinear
+	COHAD  lemma:collinear4
+	COHAB  lemma:collinearorder
+	NEHA  lemma:inequalitysymmetric
+	COADB  lemma:collinear4
+	COABD  lemma:collinearorder
+	NCABD
+NEBC  reductio
+EQDC  assumption
+	EQCD  lemma:equalitysymmetric
+	BEAHD  cn:equalitysub
+	COAHD  defn:collinear
+	CODHA  lemma:collinearorder
+	BEDHB  axiom:betweennesssymmetry
+	CODHB  defn:collinear
+	NEDH  lemma:inequalitysymmetric
+	COHAB  lemma:collinear4
+	COHAD  lemma:collinearorder
+	NEHA  lemma:inequalitysymmetric
+	COABD  lemma:collinear4
+	NCABD
+NEDC  reductio
+NECB  lemma:inequalitysymmetric
+NECD  lemma:inequalitysymmetric
+EEFAFB  lemma:radiiequal
+EEFAFC  lemma:radiiequal
+EEFAFD  lemma:radiiequal
+EEFBFC  lemma:radiiequal
+EEFBFD  lemma:radiiequal
+EEFCFD  lemma:radiiequal
+EEFCFA  lemma:radiiequal
+EEFCFB  lemma:radiiequal
+EEFCFE  lemma:radiiequal
+EEFEFB  lemma:radiiequal
+EEFEFC  lemma:radiiequal
+EEFEFD  lemma:radiiequal
+EEFDFB  lemma:radiiequal
+EEFDFC  lemma:radiiequal
+NCABC  lemma:circleNC
+NCACD  lemma:circleNC
+NCBCD  lemma:circleNC
+NCEBC  lemma:circleNC
+NCECD  lemma:circleNC
+NCBCA  lemma:NCorder
+NCBAC  lemma:NCorder
+NCCAD  lemma:NCorder
+NCCDA  lemma:NCorder
+NCCDB  lemma:NCorder
+NCBEC  lemma:NCorder
+NCCED  lemma:NCorder
+NCBCE  lemma:NCorder
+NCCDE  lemma:NCorder
+EQBB  cn:equalityreflexive
+EQCC  cn:equalityreflexive
+EQDD  cn:equalityreflexive
+ORBEABB|EQBB|BEABB
+RAABB  lemma:ray4
+ORBEAHC|EQCH|BEACH
+RAACH  lemma:ray4
+ORBEADD|EQDD|BEADD
+RAADD  lemma:ray4
+EABACBAC  lemma:equalanglesreflexive
+EABACBAH  lemma:equalangleshelper
+EACADCAD  lemma:equalanglesreflexive
+EACADHAD  lemma:equalangleshelper
+ASBACCADBAD  defn:anglesum
+ORBEEBB|EQBB|BEEBB
+RAEBB  lemma:ray4
+ORBEEKC|EQCK|BEECK
+RAECK  lemma:ray4
+ORBEEDD|EQDD|BEEDD
+RAEDD  lemma:ray4
+EABECBEC  lemma:equalanglesreflexive
+EABECBEK  lemma:equalangleshelper
+EACEDCED  lemma:equalanglesreflexive
+EACEDKED  lemma:equalangleshelper
+ASBECCEDBED  defn:anglesum
+COBCC  defn:collinear
+SSAABC  lemma:samesidereflexive
+BECFA  axiom:betweennesssymmetry
+ORBECFA|EQAF|BECAF
+RACAF  lemma:ray4
+SSAFBC  lemma:sameside2
+SSFABC  lemma:samesidesymmetric
+BECHA  axiom:betweennesssymmetry
+ORBECHA|EQAH|BECAH
+RACAH  lemma:ray4
+SSAHBC  lemma:sameside2
+COBBC  defn:collinear
+SSDDBC  lemma:samesidereflexive
+ORBEBHD|EQDH|BEBDH
+RABDH  lemma:ray4
+SSDHBC  lemma:sameside2
+SSHDBC  lemma:samesidesymmetric
+SSEEBC  lemma:samesidereflexive
+BECKE  axiom:betweennesssymmetry
+ORBECKE|EQEK|BECEK
+RACEK  lemma:ray4
+SSEKBC  lemma:sameside2
+SSKEBC  lemma:samesidesymmetric
+ORBEBKD|EQDK|BEBDK
+RABDK  lemma:ray4
+SSDKBC  lemma:sameside2
+SSADBC  lemma:samesidetransitive
+SSAKBC  lemma:samesidetransitive
+SSAEBC  lemma:samesidetransitive
+EABACBEC  lemma:III.21A
+COCCD  defn:collinear
+SSAACD  lemma:samesidereflexive
+SSAFCD  lemma:sameside2
+SSFACD  lemma:samesidesymmetric
+SSAHCD  lemma:sameside2
+CODCD  defn:collinear
+COCDD  lemma:collinearorder
+SSBBCD  lemma:samesidereflexive
+BEDHB  axiom:betweennesssymmetry
+ORBEDHB|EQBH|BEDBH
+RADBH  lemma:ray4
+SSBHCD  lemma:sameside2
+SSHBCD  lemma:samesidesymmetric
+SSEECD  lemma:samesidereflexive
+SSEKCD  lemma:sameside2
+SSKECD  lemma:samesidesymmetric
+BEDKB  axiom:betweennesssymmetry
+ORBEDKB|EQBK|BEDBK
+RADBK  lemma:ray4
+SSBKCD  lemma:sameside2
+SSABCD  lemma:samesidetransitive
+SSAKCD  lemma:samesidetransitive
+SSAECD  lemma:samesidetransitive
+EACADCED  lemma:III.21A
+EABADBED  lemma:angleaddition

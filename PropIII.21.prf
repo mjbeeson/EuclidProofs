@@ -1,0 +1,14 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONDJ
+ONEJ
+SSAEBD
+cases EABADBED:SSFABD|NOSSFABD
+	case 1:SSFABD
+		EABADBED  lemma:III.21A
+		qedcase
+	case 2:NOSSFABD
+		EABADBED  lemma:III.21B
+		qedcase
+EABADBED  cases

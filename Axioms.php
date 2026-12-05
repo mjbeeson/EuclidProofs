@@ -3457,6 +3457,54 @@ new Theorem( "proposition", "III.20",  //  the general case; dropping hypothesis
 					 ),
 				array("DABECBDC")
 				),
+new Theorem("lemma", "III.20D",
+// Euclid's III.20 as he uses it in III.21: the angle BAD at the circumference, 
+// with the center F on the same side of BD as A, is half the angle BFD at the center.
+// Combines III.20A, III.20 and the case (omitted by Euclid) where the center is on a side of the angle.
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONDJ",
+					  "SSFABD"
+				 	),
+				array("DABFDBAD")
+				),
+new Theorem("lemma", "III.21A",
+// In a circle the angles in the same segment are equal: the case Euclid proves,
+// where the segment is greater than a semicircle (center F on the same side of BD as A)
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONDJ",
+					  "ONEJ",
+					  "SSAEBD",
+					  "SSFABD"
+				 	),
+				array("EABADBED")
+				),
+new Theorem("lemma", "III.21B",
+// the case Euclid omits: the segment is not greater than a semicircle (Simson's proof)
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONDJ",
+					  "ONEJ",
+					  "SSAEBD",
+					  "NOSSFABD"
+				 	),
+				array("EABADBED")
+				),
+new Theorem("proposition", "III.21",
+// In a circle the angles in the same segment are equal to one another
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONDJ",
+					  "ONEJ",
+					  "SSAEBD"
+				 	),
+					array("EABADBED")
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
