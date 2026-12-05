@@ -3505,6 +3505,19 @@ new Theorem("proposition", "III.21",
 				 	),
 					array("EABADBED")
 				),
+new Theorem("proposition", "III.22",
+// The opposite angles of quadrilaterals in circles are equal to two right angles
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONDJ",
+					  "CRACBD",  // the diagonals cross
+					  "NEAB",
+					  "NEBC"
+				 	),
+				array("RTABCADC")
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",

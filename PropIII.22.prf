@@ -1,0 +1,122 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONCJ
+ONDJ
+CRACBD
+NEAB
+NEBC
+ANBEAMC+BEBMD  defn:cross
+BEAMC
+BEBMD
+NEAC  lemma:betweennotequal
+NEBD  lemma:betweennotequal
+NEAM  lemma:betweennotequal
+NEMC  lemma:betweennotequal
+NEMA  lemma:inequalitysymmetric
+NEBA  lemma:inequalitysymmetric
+NECB  lemma:inequalitysymmetric
+NECA  lemma:inequalitysymmetric
+NEDB  lemma:inequalitysymmetric
+NEFA  lemma:centernotoncircle
+NEFB  lemma:centernotoncircle
+NEFC  lemma:centernotoncircle
+NEAF  lemma:inequalitysymmetric
+NECF  lemma:inequalitysymmetric
+EEFAFB  lemma:radiiequal
+EEFAFC  lemma:radiiequal
+EEFAFD  lemma:radiiequal
+EEFCFB  lemma:radiiequal
+EEFCFA  lemma:radiiequal
+EEFCFD  lemma:radiiequal
+NCABC  lemma:circleNC
+COAMC  defn:collinear
+EQCD  assumption
+	BEBMC  cn:equalitysub
+	COBMC  defn:collinear
+	COMCB  lemma:collinearorder
+	COMCA  lemma:collinearorder
+	COCBA  lemma:collinear4
+	COABC  lemma:collinearorder
+	NCABC
+NECD  reductio
+EQDA  assumption
+	EQAD  lemma:equalitysymmetric
+	BEBMA  cn:equalitysub
+	COBMA  defn:collinear
+	COMAB  lemma:collinearorder
+	COMAC  lemma:collinearorder
+	COABC  lemma:collinear4
+	NCABC
+NEDA  reductio
+NEAD  lemma:inequalitysymmetric
+NEDC  lemma:inequalitysymmetric
+NCCBD  lemma:circleNC
+NCCBA  lemma:circleNC
+NCABD  lemma:circleNC
+EQBB  cn:equalityreflexive
+COCBB  defn:collinear
+SSDDCB  lemma:samesidereflexive
+ORBEBMD|EQDM|BEBDM
+RABDM  lemma:ray4
+SSDMCB  lemma:sameside2
+EQCC  cn:equalityreflexive
+COCCB  defn:collinear
+SSAACB  lemma:samesidereflexive
+BECMA  axiom:betweennesssymmetry
+ORBECMA|EQAM|BECAM
+RACAM  lemma:ray4
+SSAMCB  lemma:sameside2
+SSMDCB  lemma:samesidesymmetric
+SSADCB  lemma:samesidetransitive
+EQAA  cn:equalityreflexive
+COAAB  defn:collinear
+SSCCAB  lemma:samesidereflexive
+ORBEAMC|EQCM|BEACM
+RAACM  lemma:ray4
+SSCMAB  lemma:sameside2
+COABB  defn:collinear
+SSDDAB  lemma:samesidereflexive
+SSDMAB  lemma:sameside2
+SSMDAB  lemma:samesidesymmetric
+SSCDAB  lemma:samesidetransitive
+EACABCDB  proposition:III.21
+EAACBADB  proposition:III.21
+NCADB  lemma:NCorder
+EAADBADB  lemma:equalanglesreflexive
+EQDD  cn:equalityreflexive
+ORBEDAA|EQAA|BEDAA
+RADAA  lemma:ray4
+BEDMB  axiom:betweennesssymmetry
+ORBEDMB|EQBM|BEDBM
+RADBM  lemma:ray4
+EAADBADM  lemma:equalangleshelper
+NCBDC  lemma:NCorder
+EABDCBDC  lemma:equalanglesreflexive
+ORBEDCC|EQCC|BEDCC
+RADCC  lemma:ray4
+EABDCMDC  lemma:equalangleshelper
+ASADBBDCADC  defn:anglesum
+EAADBACB  lemma:equalanglessymmetric
+EACDBCAB  lemma:equalanglessymmetric
+EABDCCDB  lemma:ABCequalsCBA
+EABDCCAB  lemma:equalanglestransitive
+ASACBCABADC  lemma:anglesumrespectscongruence
+ASCABACBADC  lemma:anglesumcommutative
+ANBECBG+EEBGCB  lemma:extension
+BECBG
+NCACB  lemma:NCorder
+TRACB  defn:triangle
+ASBACACBABG  proposition:32
+NCCAB  lemma:NCorder
+EACABBAC  lemma:ABCequalsCBA
+EABACCAB  lemma:equalanglessymmetric
+EAACBACB  lemma:equalanglesreflexive
+EAABGADC  lemma:angleaddition
+BEGBC  axiom:betweennesssymmetry
+RTCBAABG  proposition:13
+RTABGCBA  lemma:RTsymmetric
+RTADCCBA  lemma:RTcongruence
+RTCBAADC  lemma:RTsymmetric
+EACBAABC  lemma:ABCequalsCBA
+RTABCADC  lemma:RTcongruence
