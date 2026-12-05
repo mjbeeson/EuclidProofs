@@ -1,0 +1,91 @@
+CIJFPQ
+TADEJC
+ANCIJHRS+ONCJ+BEDCX+NOLCDXJ+CODEX+NEDE  defn:tangentline
+ONCJ
+BEDCX
+NOLCDXJ
+CODEX
+NEDE
+NEED  lemma:inequalitysymmetric
+NEFC  lemma:centernotoncircle
+EEFCPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+NEDX  lemma:betweennotequal
+NEXD  lemma:inequalitysymmetric
+CODCX  defn:collinear
+CODXC  lemma:collinearorder
+COXDC  lemma:collinearorder
+COXDE  lemma:collinearorder
+CODEC  lemma:collinear4
+COEDX  lemma:collinearorder
+cases PAFCDEC:CODEF|NOCODEF
+	case 1:CODEF
+		NOPAFCDEC  assumption
+			EQFF  cn:equalityreflexive
+			OREQFF|LTFFPQ
+			ICFJ  defn:inside
+			ANBEFCY+EECYFC  lemma:extension
+			BEFCY
+			OCYJ  lemma:insideoutside
+			CAFYJC  defn:segmentcutscircle
+			COEDF  lemma:collinearorder
+			CODFX  lemma:collinear4
+			CODXF  lemma:collinearorder
+			COXDF  lemma:collinearorder
+			CODFC  lemma:collinear4
+			COFCD  lemma:collinearorder
+			COXFC  lemma:collinear4
+			COFCX  lemma:collinearorder
+			COFCY  defn:collinear
+			CODXY  lemma:collinear5
+			LCDXJ  defn:linecutscircle
+			NOLCDXJ
+		PAFCDEC  reductio
+		qedcase
+	case 2:NOCODEF
+		CODEF  assumption
+			NOCODEF
+		NCDEF  reductio
+		PAFGDEG  proposition:12
+		ANCOFGG+CODEG+CODEU+RRUGF  defn:perpat
+		CODEG
+		CODEU
+		RRUGF
+		cases PAFCDEC:EQGC|NEGC
+			case 1:EQGC
+				EQCG  lemma:equalitysymmetric
+				PAFCDEC  cn:equalitysub
+				qedcase
+			case 2:NEGC
+				NOPAFCDEC  assumption
+					COUGC  lemma:collinear5
+					NECG  lemma:inequalitysymmetric
+					RRCGF  lemma:collinearright
+					LTGFCF  lemma:legsmallerhypotenuse
+					EECFPQ  lemma:congruenceflip
+					LTGFPQ  lemma:lessthancongruence
+					EEGFFG  cn:equalityreverse
+					LTFGPQ  lemma:lessthancongruence2
+					OREQGF|LTFGPQ
+					ICGJ  defn:inside
+					ANBEGCY+EECYGC  lemma:extension
+					BEGCY
+					OCYJ  lemma:insideoutside
+					CAGYJC  defn:segmentcutscircle
+					COEDG  lemma:collinearorder
+					CODGX  lemma:collinear4
+					CODXG  lemma:collinearorder
+					COXDG  lemma:collinearorder
+					CODGC  lemma:collinear4
+					COGCD  lemma:collinearorder
+					COXGC  lemma:collinear4
+					COGCX  lemma:collinearorder
+					COGCY  defn:collinear
+					CODXY  lemma:collinear5
+					LCDXJ  defn:linecutscircle
+					NOLCDXJ
+				PAFCDEC  reductio
+				qedcase
+		PAFCDEC  cases
+		qedcase
+PAFCDEC  cases

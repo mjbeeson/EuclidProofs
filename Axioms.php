@@ -103,7 +103,8 @@ function arity($f)
 	  "TT" => 8,   // AB + CD > EF + GH, used only in I.21  
 	  "IA" => 4,   // IABCD means D is in the interior of angle ABC
      "RT" => 6,   // ABC and DEF make together two right angles 
-     "AS" => 9,    // ABC+DEF=PQR
+     "AS" => 9,
+      "DA" => 6,    // ABC is double PQR    // ABC+DEF=PQR
 	  "PG" => 4,    // ABCD is a parallelogram
 	  "SQ" => 4,    // ABCD is a square
 	  "EF" => 8,    // ABCD and abcd are equal quadrilaterals; in particular they have equal area
@@ -115,7 +116,7 @@ function arity($f)
 	  "FE" => 8,    //  defined "equal quadrilaterals"
 	  "EC" => 2,    // circles J and K are equal
 	  "CA" => 4,    // segment AB cuts circle J at E
-	  "LC" => 4,    // line AB (produced) cuts circle J 
+	  "LC" => 3,    // line AB (produced) cuts circle J 
 	  "TA" => 4,    // line AB touches (is tangent to ) circle J at C	  
 	  "CT" => 3,    // circles J and K touch at A
 	  "CC" => 2,    // circle J cuts circle K
@@ -706,7 +707,7 @@ $definitions = array(
 				  ),
 	new Definition( "linecutscircle", "LCABJ",
 					"AB (produced) cuts circle J",
-					array("CICJCPQ",
+					array("CIJCPQ",
 						  "COABX", 
 						  "COABY",
 						  "COABZ",
@@ -714,14 +715,24 @@ $definitions = array(
 						 ),
 					     "CPQXYZ"
 					),
+	new Definition( "doubleangle", "DAABCPQR",
+					"angle ABC is double angle PQR",
+					array("EAABXXBC",
+						  "BEAXC",
+						  "EAABXPQR"
+						 ),
+					"X"
+					),
 	new Definition( "tangentline", "TAABJE",
 	                "line AB touches circle J at E",  
 	                array("CIJCPQ",
 						  "ONEJ",
-						  "BEAEB",
-						  "NOLCABJ"
+						  "BEAEX",
+						  "NOLCAXJ",
+						  "COABX",
+						  "NEAB"
 						 ),
-					     "CPQ"
+					     "CPQX"
 					),						  
 	// The following definitions will be used to define 
 	// "equal triangles" and "equal quadrilaterals"
@@ -3237,7 +3248,7 @@ new Theorem("lemma","III.16A",
 			array("NOONCJ")  // C is not on the circle
 	),	
 new Theorem("lemma","III.16B",
-// The straight line drawn at right angles to the diameter of a ircle from its extremity will fall outside the circle
+// The straight line drawn at right angles to the diameter of a circle from its extremity will fall outside the circle
 // Euclid actually just proves that line doesn't meet the cirle, not that every point of it is outside the circle
 			array("CIJDPQ",
 			"ONAJ", 
@@ -3249,6 +3260,203 @@ new Theorem("lemma","III.16B",
 			),
 			array("ICGJ")  // G is inside the circle
 	),	
+new Theorem("lemma","III.17",
+// From a given point [outside a given circle] to draw a straight line touching a given circle.
+			array("CIJEPQ",
+			"OCAJ",
+			),
+			array("TAAXJX"),  // line AX touches J at X
+			"X"	
+	),	
+new Theorem("lemma","III.18",
+// if a straight line touch a circle,
+// and a straight line be joined from the center to the point of contact,
+// the straight line so joined will be perpendicular to the tangent [at the point of contact]
+			array("CIJFPQ",  // J has center F
+				  "TADEJC"   // line DE touches J at C
+				 ),
+			array("PAFCDEC")
+	),	
+new Theorem("lemma","III.19",
+// if a straight line touch a circle,
+// and from the point of contact a straight line be drawn at right angles to the tangent,
+// the center of the circle will be on the straight line so drawn.
+			array("CIJFPQ",  // J has center F
+				  "TADEJC",   // line DE touches J at C
+				  "PAACDEC"
+				 ),
+			array("COFAC")
+	),		
+
+// ---- imported from EqualFigures/AxiomsEqualFigures.php for III.20 ----
+new Theorem( "lemma", "crossbar4",   
+				array("NCACa",
+				      "BEABC",
+				      "BEabC",
+				      "BEBqb"
+				     ),
+				array("BEAXa",
+				      "BECqX"
+				     ),
+				"X"
+			  ),
+new Theorem( "lemma", "sumofequalsisdouble",
+				// if angles 1 and 2 are equal then their sum is the double of angle 1
+				array("EAABCabc",
+					  "ASABCabcPQR"
+					 ),
+				array("DAPQRABC"
+			         )
+			    ),
+new Theorem( "lemma", "doublesum",
+				 array("ASABCABCPQR"),
+				 array("DAPQRABC")
+			   ),
+new Theorem( "lemma", "doublesum2",
+	 			 array("DAPQRABC"),
+				 array("ASABCABCPQR")
+			   ),
+new Theorem( "lemma", "angleaddition2",
+				 array("ASABCDEFPQR",
+				       "EAPQRpqr"
+				      ),
+				 array("ASABCDEFpqr")
+			   ),
+new Theorem( "lemma", "anglesumrespectscongruence",
+				 array("ASABCDEFPQR",
+					   "EAABCabc",
+					   "EADEFdef"
+					  ),
+				 array("ASabcdefPQR")
+			   ),
+new Theorem( "lemma", "anglesumNC",
+				 array("ASABCDEFPQR"),
+				 array("NCPQR")
+			   ),
+new Theorem( "lemma", "anglesumcommutative",
+				 array("ASABCDEFabe"),
+				 array("ASDEFABCeba",
+				       "ASDEFABCabe"
+				      )
+			   ),
+new Theorem( "lemma", "anglesumassociative",
+				 array("ASABCDEFPQR",
+					   "ASPQRTUVSYZ",
+					   "ASDEFTUVGHJ"
+					  ),
+				 array("ASABCGHJSYZ")
+			   ),
+new Theorem( "lemma", "anglesumassociative2",
+				 array("ASDEFGHJXYZ",     // 2 + 3 = XYZ
+					   "ASABCXYZRST",     // 1 + (2+3) = RST
+					   "ASABCDEFUVW",      // 1 + 2 = UVW
+					   "ASGHJABCLMN"       // 3+1 = LMN 
+					  ),              
+				 array("ASUVWGHJRST")     // (1+2) + 3 = RST
+			   ),
+new Theorem( "lemma", "anglesumassociative3",
+				 array("ASDEFGHJpqt",     // 2 + 3 = XYZ
+					   "ASABCpqtabd"     // 1 + (2+3) = RST
+					  ),              
+				 array("ASABCDEFUVW"),      // 1 + 2 = UVW,     // (1+2) + 3 = RST
+				 "UVW"
+			   ),
+new Theorem( "lemma", "anglebisectorunique",    // 2x = 2y implies x = y, for angles
+				 array("DAPQRABC",
+					   "DAPQRabc"
+					  ),
+				 array("EAABCabc")
+			   ),
+new Theorem( "lemma", "sumsofdoubles",  // 2(x+y) = 2x + 2y  
+				 array("DAFEBFAB",
+					   "DAFECFAC",
+					   "ASBEFFECBEC",
+					   "ASBAFFACBAC",
+					   "BEAEH",
+					   "BEBHC",
+					   "BEAEF"
+					  ),
+				 array("DABECBAC")
+				),
+new Theorem( "lemma", "insideisosceles",   // similar to III.02  but without circles
+	            array("TREGC",
+	                  "EEEGEC",
+	                  "BEGQC"
+	                 ),
+	            array("LTEQEC")
+	           ),
+new Theorem( "lemma", "outsideisosceles",  
+	            array("TREBD",
+	                  "EEEBED",
+	                  "BEPBD"
+	                 ),
+	            array("LTEDEP")
+	           ),
+new Theorem( "proposition", "III.20A",   // Euclid's first case, center in interior 
+				array("NEAE",
+					  "EEEAEC",
+					  "EEEAEB",
+					  "NECB",
+					  "NEAB",
+					  "NCABC",
+					  "NCEAB",
+					  "NCEAC",
+					  "BEAEH",
+					  "BEBHC"
+					 ),
+				array("DABECBAC")
+				),
+new Theorem( "lemma", "anglesubtraction",
+	            array("ASPQRABCpqr",
+	                  "ASPQRabcpqr",
+	                 ),
+	            array("EAABCabc")
+	           ),
+new Theorem( "proposition", "III.20B",   // Euclid's second case, center in exterior
+				array("EEEDEC",
+					  "EEEDEB",
+					  "NCDBC",
+					  "NCEDB",
+					  "NCEDC",
+					  "BEEPC",
+					  "BEBPD",
+					  "BECQG",
+					  "BEEQB",
+					  "BEGED"
+					 ),
+				array("DABECBDC")
+				),
+new Theorem( "proposition", "III.20C",  //  We fix Euclid's missing hypothesis with diameter KEM     
+				array("EEEDEC",
+					  "EEEDEB",
+					  "NCDBC",
+					  "NCEDB",
+					  "NCEDC",
+					  "EEEKEM",
+					  "BEKEM",       // KEM is a diameter  
+					  "BEDUB",       // B and C are on the opposite side of KEM  from D
+					  "BEDVC",       // which says angle BDC is contained in the large circumference BC
+					  "COKMU",
+					  "COKMV",
+					  "BEVUE"
+					 ),
+				array("DABECBDC")
+				),
+new Theorem( "proposition", "III.20",  //  the general case; dropping hypothesis BEVUE from III.20C   
+				array("EEEDEC",
+					  "EEEDEB",
+					  "NCDBC",
+					  "NCEDB",
+					  "NCEDC",
+					  "EEEKEM",
+					  "BEKEM",       // KEM is a diameter  
+					  "BEDUB",       // B and C are on the opposite side of KEM  from D
+					  "BEDVC",       // which says angle BDC is contained in the large circumference BC
+					  "COKMU",
+					  "COKMV"
+					 ),
+				array("DABECBDC")
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",

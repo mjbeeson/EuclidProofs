@@ -1,0 +1,114 @@
+CIJEPQ
+OCAJ
+ANCIJUVW+BEUDA+EEUDVW  defn:outside
+CIJUVW
+BEUDA
+EEUDVW
+EQEU  lemma:centerunique
+BEEDA  cn:equalitysub
+EEEDVW  cn:equalitysub
+CIJEVW  cn:equalitysub
+NEED  lemma:betweennotequal
+NEVW  axiom:nocollapse
+ONDJ  defn:on
+EEEDPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+NEEA  lemma:betweennotequal
+CIKEEA  postulate:Euclid3
+EEEAEA  cn:congruencereflexive
+ONAK  defn:on
+EEEDED  cn:congruencereflexive
+LTEDEA  defn:lessthan
+OREQDE|LTEDEA
+ICDK  defn:inside
+RREDG  proposition:11
+NCEDG  lemma:rightangleNC
+NEDG  lemma:NCdistinct
+NEGD  lemma:inequalitysymmetric
+ANCOGDH+BEGDF+ONHK+ONFK+BEHDF  postulate:line-circle
+BEGDF
+ONFK
+RRGDE  lemma:8.2
+COGDF  defn:collinear
+NEDF  lemma:betweennotequal
+NEFD  lemma:inequalitysymmetric
+RRFDE  lemma:collinearright
+RREDF  lemma:8.2
+EEEAEF  lemma:radiiequal
+NCEDF  lemma:rightangleNC
+NEEF  lemma:NCdistinct
+ANRAEFX+EEEXPQ  lemma:layoff
+RAEFX
+EEEXPQ
+ONXJ  defn:on
+EEPQED  lemma:congruencesymmetric
+EEEXED  lemma:congruencetransitive
+NCDEF  lemma:NCorder
+EADEFDEF  lemma:equalanglesreflexive
+ORBEEAD|EQAD|BEEDA
+RAEDA  lemma:ray4
+EADEFAEX  lemma:equalangleshelper
+EAAEXDEF  lemma:equalanglessymmetric
+EADEFFED  lemma:ABCequalsCBA
+EAAEXFED  lemma:equalanglestransitive
+EAEXAEDF  proposition:04
+RREXA  lemma:equaltorightisright
+NCEXA  lemma:rightangleNC
+NEXA  lemma:NCdistinct
+NEAX  lemma:inequalitysymmetric
+ANBEAXY+EEXYAX  lemma:extension
+BEAXY
+EEXYAX
+RRAXE  lemma:8.2
+COAXY  defn:collinear
+COAYX  lemma:collinearorder
+COYAX  lemma:collinearorder
+NEAY  lemma:betweennotequal
+NEYA  lemma:inequalitysymmetric
+LCAYJ  assumption
+	ANCIJcpq+COAYx+COAYy+COAYz+CAxyJz  defn:linecutscircle
+	COAYx
+	CAxyJz
+	ANCIJcpq+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
+	ICxJ
+	cases NOLCAYJ:EQxX|NExX
+		case 1:EQxX
+			LCAYJ  assumption
+				EQXx  lemma:equalitysymmetric
+				ICXJ  cn:equalitysub
+				NOONXJ  lemma:insidenoton
+				ONXJ
+			NOLCAYJ  reductio
+			qedcase
+		case 2:NExX
+			COYAx  lemma:collinearorder
+			COAXx  lemma:collinear4
+			RRxXE  lemma:collinearright
+			LTXExE  lemma:legsmallerhypotenuse
+			OREQxE|LTExPQ  lemma:insidecircle
+			cases NOLCAYJ:EQxE|LTExPQ
+				case 1:EQxE
+					LCAYJ  assumption
+						NCxXE  lemma:rightangleNC
+						NExE  lemma:NCdistinct
+						EQxE
+					NOLCAYJ  reductio
+					qedcase
+				case 2:LTExPQ
+					LCAYJ  assumption
+						EEXEEX  cn:equalityreverse
+						LTEXxE  lemma:lessthancongruence2
+						EExEEx  cn:equalityreverse
+						LTEXEx  lemma:lessthancongruence
+						LTEXPQ  lemma:lessthantransitive
+						EEPQEX  lemma:congruencesymmetric
+						LTEXEX  lemma:lessthancongruence
+						NOLTEXEX  lemma:trichotomy2
+					NOLCAYJ  reductio
+					qedcase
+			NOLCAYJ  cases
+			qedcase
+	NOLCAYJ  cases
+NOLCAYJ  reductio
+COAXY  defn:collinear
+TAAXJX  defn:tangentline
