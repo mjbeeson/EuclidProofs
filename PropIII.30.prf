@@ -1,0 +1,112 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONKJ
+NCABK
+NEAB  lemma:NCdistinct
+ANBEACB+EECACB  proposition:10
+BEACB
+EECACB
+ICCJ  proposition:III.02
+ANRRACT+OSTABK  proposition:11B
+RRACT
+OSTABK
+NCACT  lemma:rightangleNC
+NECT  lemma:NCdistinct
+NETC  lemma:inequalitysymmetric
+ANCOTCx+BETCX+ONxJ+ONXJ+BExCX  postulate:line-circle
+BETCX
+ONXJ
+ANBETvK+COABv+NCABT  defn:oppositeside
+BETvK
+COABv
+NCABT
+COACB  defn:collinear
+COABC  lemma:collinearorder
+OSTABX  defn:oppositeside
+OSXABT  lemma:oppositesidesymmetric
+ANBEXwT+COABw+NCABX  defn:oppositeside
+NCABX
+BEXCT  axiom:betweennesssymmetry
+BEKvT  axiom:betweennesssymmetry
+SSXKAB  defn:sameside
+NECB  lemma:betweennotequal
+NEBC  lemma:inequalitysymmetric
+RRBCT  lemma:collinearright
+RRTCA  lemma:8.2
+RRTCB  lemma:8.2
+COTCX  defn:collinear
+NEXC  lemma:betweennotequal
+RRXCA  lemma:collinearright
+RRXCB  lemma:collinearright
+RRACX  lemma:8.2
+RRBCX  lemma:8.2
+EAACXBCX  lemma:Euclid4
+EECXCX  cn:congruencereflexive
+EEAXBX  proposition:04
+EEXAXB  lemma:congruenceflip
+NCXAB  lemma:NCorder
+TRXAB  defn:triangle
+ISXAB  defn:isosceles
+EAXABXBA  proposition:05
+NEAX  lemma:NCdistinct
+ANBEANX+EENANX  proposition:10
+BEANX
+ICNJ  proposition:III.02
+NCAXB  lemma:NCorder
+EQAA  cn:equalityreflexive
+COAXA  defn:collinear
+COANX  defn:collinear
+COAXN  lemma:collinearorder
+NEAN  lemma:betweennotequal
+NCANB  lemma:NChelper
+NENB  lemma:NCdistinct
+NEBN  lemma:inequalitysymmetric
+ANCOBNy+BEBNU+ONyJ+ONUJ+BEyNU  postulate:line-circle
+BEBNU
+ONUJ
+OSBAXU  defn:oppositeside
+OSUAXB  lemma:oppositesidesymmetric
+ANBEUzB+COAXz+NCAXU  defn:oppositeside
+NCAXU
+NEAU  lemma:NCdistinct
+NEUX  lemma:NCdistinct
+BEUNB  axiom:betweennesssymmetry
+CRAXUB  defn:cross
+RTAUXABX  proposition:III.22
+NEXB  lemma:NCdistinct
+ANBEXOB+EEOXOB  proposition:10
+BEXOB
+ICOJ  proposition:III.02
+NCXBA  lemma:NCorder
+EQXX  cn:equalityreflexive
+COXBX  defn:collinear
+COXOB  defn:collinear
+COXBO  lemma:collinearorder
+NEXO  lemma:betweennotequal
+NCXOA  lemma:NChelper
+NEOA  lemma:NCdistinct
+NEAO  lemma:inequalitysymmetric
+ANCOAOr+BEAOV+ONrJ+ONVJ+BErOV  postulate:line-circle
+BEAOV
+ONVJ
+OSAXBV  defn:oppositeside
+OSVXBA  lemma:oppositesidesymmetric
+ANBEVsA+COXBs+NCXBV  defn:oppositeside
+NCXBV
+NEXV  lemma:NCdistinct
+NEVB  lemma:NCdistinct
+BEVOA  axiom:betweennesssymmetry
+CRXBVA  defn:cross
+RTXVBXAB  proposition:III.22
+NCABX  lemma:NCorder
+EAABXXBA  lemma:ABCequalsCBA
+EAXBAXAB  lemma:equalanglessymmetric
+EAABXXAB  lemma:equalanglestransitive
+RTABXAUX  lemma:RTsymmetric
+RTXABXVB  lemma:RTsymmetric
+EAAUXXVB  lemma:supplements2
+EEPQPQ  cn:congruencereflexive
+EEAXXB  lemma:congruenceflip
+ESAUXXVB  defn:equalsegments
+ANONXJ+SSXKAB+ONUJ+OSUAXB+ONVJ+OSVXBA+ESAUXXVB

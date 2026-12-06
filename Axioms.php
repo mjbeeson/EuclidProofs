@@ -3776,6 +3776,41 @@ new Theorem("lemma", "III.28C",
 					),
 				array("ESBKCELF")
 				),
+new Theorem("proposition", "III.29",
+// In equal circles equal circumferences are subtended by equal straight lines.
+// Immediate from the definition of equal segments (ES), which includes equal chords.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "ESBKCELF"     // equal circumferences
+					),
+				array("EEBCEF")
+				),
+new Theorem("proposition", "III.30",
+// To bisect a given circumference.
+// The given circumference is AKB.  X is on it (same side of AB as K), and the
+// circumferences AUX and XVB into which X divides it are equal.
+				array("CIJGPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONKJ",
+					  "NCABK"
+					),
+				array("ONXJ",
+					  "SSXKAB",
+					  "ONUJ",
+					  "OSUAXB",     // U is on circumference AX, not containing B
+					  "ONVJ",
+					  "OSVXBA",     // V is on circumference XB, not containing A
+					  "ESAUXXVB"
+					),
+				"XUV"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
