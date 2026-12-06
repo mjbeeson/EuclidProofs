@@ -1,0 +1,61 @@
+CIJGPQ
+CIMHPQ
+ONBJ
+ONCJ
+ONKJ
+ONEM
+ONFM
+ONLM
+EEBCEF
+COBCG
+NCBCK
+NCEFL
+NEBC  lemma:NCdistinct
+NEGB  lemma:centernotoncircle
+EEGBPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+EQGG  cn:equalityreflexive
+OREQGG|LTGGPQ
+ICGJ  defn:inside
+BEBGC  lemma:III.02converse
+NCBKC  lemma:NCorder
+NEKB  lemma:NCdistinct
+NEKC  lemma:NCdistinct
+RRBKC  lemma:III.31A
+EEGCPQ  axiom:circle-center-radius
+EEHEPQ  axiom:circle-center-radius
+EEHFPQ  axiom:circle-center-radius
+EEPQHE  lemma:congruencesymmetric
+EEGBHE  lemma:congruencetransitive
+EEPQHF  lemma:congruencesymmetric
+EEGCHF  lemma:congruencetransitive
+EEBGEH  lemma:congruenceflip
+NCEFH  assumption
+	NCHEF  lemma:NCorder
+	TRHEF  defn:triangle
+	TGEHHFEF  proposition:20
+	ANBEEHx+EEHxHF+LTEFEx  defn:togethergreater
+	BEEHx
+	EEHxHF
+	LTEFEx
+	EEHFHx  lemma:congruencesymmetric
+	EEGCHx  lemma:congruencetransitive
+	EEBCEx  cn:sumofparts
+	EEExBC  lemma:congruencesymmetric
+	LTEFBC  lemma:lessthancongruence
+	LTEFEF  lemma:lessthancongruence
+	NOLTEFEF  lemma:trichotomy2
+COEFH  reductio
+NEHE  lemma:centernotoncircle
+EQHH  cn:equalityreflexive
+OREQHH|LTHHPQ
+ICHM  defn:inside
+NEEF  lemma:NCdistinct
+BEEHF  lemma:III.02converse
+NCELF  lemma:NCorder
+NELE  lemma:NCdistinct
+NELF  lemma:NCdistinct
+RRELF  lemma:III.31A
+EABKCELF  lemma:Euclid4
+EEPQPQ  cn:congruencereflexive
+ESBKCELF  defn:equalsegments

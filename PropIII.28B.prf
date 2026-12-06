@@ -1,0 +1,53 @@
+CIJGPQ
+CIMHPQ
+ONBJ
+ONCJ
+ONKJ
+ONEM
+ONFM
+ONLM
+EEBCEF
+SSGKBC
+SSHLEF
+ANCOBCu+COBCv+BEGuw+BEKvw+NCBCG+NCBCK  defn:sameside
+NCBCG
+NEBC  lemma:NCdistinct
+ANBEBNC+EENBNC  proposition:10
+BEBNC
+ICNJ  proposition:III.02
+EQBB  cn:equalityreflexive
+COBCB  defn:collinear
+COBNC  defn:collinear
+COBCN  lemma:collinearorder
+NEBN  lemma:betweennotequal
+NCBNG  lemma:NChelper
+NENG  lemma:NCdistinct
+NEGN  lemma:inequalitysymmetric
+ANCOGNI+BEGNV+ONIJ+ONVJ+BEINV  postulate:line-circle
+BEGNV
+ONVJ
+OSGBCV  defn:oppositeside
+ANCOEFr+COEFs+BEHrt+BELst+NCEFH+NCEFL  defn:sameside
+NCEFH
+NEEF  lemma:NCdistinct
+ANBEESF+EESESF  proposition:10
+BEESF
+ICSM  proposition:III.02
+EQEE  cn:equalityreflexive
+COEFE  defn:collinear
+COESF  defn:collinear
+COEFS  lemma:collinearorder
+NEES  lemma:betweennotequal
+NCESH  lemma:NChelper
+NESH  lemma:NCdistinct
+NEHS  lemma:inequalitysymmetric
+ANCOHSU+BEHSW+ONUM+ONWM+BEUSW  postulate:line-circle
+BEHSW
+ONWM
+OSHEFW  defn:oppositeside
+ESBVCEWF  proposition:III.28A
+SSKGBC  lemma:samesidesymmetric
+OSKBCV  lemma:planeseparation
+SSLHEF  lemma:samesidesymmetric
+OSLEFW  lemma:planeseparation
+ESBKCELF  lemma:III.26C

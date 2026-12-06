@@ -1,0 +1,29 @@
+CIJGPQ
+CIMHPQ
+ONBJ
+ONCJ
+ONKJ
+ONEM
+ONFM
+ONLM
+EEBCEF
+OSGBCK
+OSHEFL
+ANBEGXK+COBCX+NCBCG  defn:oppositeside
+NCBCG
+NCGBC  lemma:NCorder
+TRGBC  defn:triangle
+ANBEHYL+COEFY+NCEFH  defn:oppositeside
+NCEFH
+NCHEF  lemma:NCorder
+TRHEF  defn:triangle
+EEGBPQ  axiom:circle-center-radius
+EEGCPQ  axiom:circle-center-radius
+EEHEPQ  axiom:circle-center-radius
+EEHFPQ  axiom:circle-center-radius
+EEPQHE  lemma:congruencesymmetric
+EEGBHE  lemma:congruencetransitive
+EEPQHF  lemma:congruencesymmetric
+EEGCHF  lemma:congruencetransitive
+EABGCEHF  proposition:08
+ESBKCELF  proposition:III.26A

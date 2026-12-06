@@ -3670,6 +3670,112 @@ new Theorem("proposition", "III.26B",
 					),
 				array("ESBKCELF")
 				),
+new Theorem("lemma", "III.26C",
+// Equal circumferences taken from equal circles leave equal circumferences.
+// Euclid uses this without proof at the end of III.26 ("the remaining circumferences are equal").
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONDM",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "OSABCK",
+					  "OSDEFL",
+					  "ESBKCELF"
+					),
+				array("ESBACEDF")
+				),
+new Theorem("proposition", "III.27A",
+// In equal circles, angles at the centers standing on equal circumferences are equal.
+// Only for circumferences less than a semicircle (G and K on opposite sides of BC);
+// on a greater circumference the angle at the center would exceed two right angles.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "OSGBCK",
+					  "OSHEFL",
+					  "ESBKCELF"     // equal circumferences
+					),
+				array("EABGCEHF")
+				),
+new Theorem("proposition", "III.27B",
+// In equal circles, angles at the circumferences standing on equal circumferences are equal.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONDM",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "OSABCK",
+					  "OSDEFL",
+					  "ESBKCELF"
+					),
+				array("EABACEDF")
+				),
+new Theorem("proposition", "III.28A",
+// In equal circles equal straight lines cut off equal circumferences, ... the less equal to the less.
+// K and L are on the lesser circumferences: the centers are on the other sides of the chords.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "EEBCEF",
+					  "OSGBCK",
+					  "OSHEFL"
+					),
+				array("ESBKCELF")
+				),
+new Theorem("proposition", "III.28B",
+// In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater.
+// K and L are on the greater circumferences: the centers are on the same sides of the chords as K and L.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "EEBCEF",
+					  "SSGKBC",
+					  "SSHLEF"
+					),
+				array("ESBKCELF")
+				),
+new Theorem("lemma", "III.28C",
+// The case Euclid omits: BC is a diameter, so the circumferences are semicircles.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "EEBCEF",
+					  "COBCG",
+					  "NCBCK",
+					  "NCEFL"
+					),
+				array("ESBKCELF")
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
