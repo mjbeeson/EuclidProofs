@@ -3597,9 +3597,9 @@ new Theorem("proposition", "III.24",
 // new Theorem("proposition", "III.25",    skipped because in our formalization it becomes trivial
 // as a segment can only be given by specifying its circle.
 
-new Theorem("proposition", "III.31",
-// In a circle the angle in the semicircle is right.  Only this part of III.31 is
-// formalized here; it is placed before III.26, whose proof needs it.
+new Theorem("lemma", "III.31A",
+// The first part of III.31: in a circle the angle in the semicircle is right.
+// Placed before III.26, whose proof needs it; III.31 is reserved for the whole proposition.
 // Euclid's proof uses only Book I (I.5, I.32, and the definition of right angle).
 				array("CIJGPQ",
 					  "ONAJ",

@@ -226,7 +226,7 @@ cases EEBCEF:DABGCBAC|DABGCBKC|BEBGC
 					AOBACstu
 					AOEDFstu  lemma:angleorderrespectscongruence2
 					ACEDF  defn:acute
-					RREDF  proposition:III.31
+					RREDF  lemma:III.31A
 					ANRRghi+AOEDFghi  defn:acute
 					RRghi
 					AOEDFghi
@@ -275,7 +275,7 @@ cases EEBCEF:DABGCBAC|DABGCBKC|BEBGC
 					AOBKCstu
 					AOELFstu  lemma:angleorderrespectscongruence2
 					ACELF  defn:acute
-					RRELF  proposition:III.31
+					RRELF  lemma:III.31A
 					ANRRghi+AOELFghi  defn:acute
 					RRghi
 					AOELFghi
@@ -298,7 +298,7 @@ cases EEBCEF:DABGCBAC|DABGCBKC|BEBGC
 					AOEDFstu
 					AOBACstu  lemma:angleorderrespectscongruence2
 					ACBAC  defn:acute
-					RRBAC  proposition:III.31
+					RRBAC  lemma:III.31A
 					ANRRghi+AOBACghi  defn:acute
 					RRghi
 					AOBACghi
@@ -317,7 +317,7 @@ cases EEBCEF:DABGCBAC|DABGCBKC|BEBGC
 					AOELFstu
 					AOBKCstu  lemma:angleorderrespectscongruence2
 					ACBKC  defn:acute
-					RRBKC  proposition:III.31
+					RRBKC  lemma:III.31A
 					ANRRghi+AOBKCghi  defn:acute
 					RRghi
 					AOBKCghi
