@@ -3840,6 +3840,19 @@ new Theorem("proposition", "III.32",
 					  "EAEBDBCD"
 					)
 				),
+new Theorem("proposition", "III.33",
+// On a given straight line AB to describe a segment of a circle admitting an angle
+// equal to a given rectilineal angle KLN.
+				array("NEAB",
+					  "NCKLN"
+					),
+				array("CIJXXA",     // circle J, center X, through A
+					  "ONBJ",
+					  "ONYJ",
+					  "EAAYBKLN"    // the segment AYB admits the angle KLN
+					),
+				"JXY"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
