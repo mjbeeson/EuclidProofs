@@ -1,0 +1,76 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONCJ
+CIKHRS
+ONDK
+ONEK
+ONFK
+EEACDF
+EAABCDEF
+OSGACB
+ANBEGTB+COACT+NCACG  defn:oppositeside
+NCACG
+NCDEF  lemma:equalanglesNC
+EADEFABC  lemma:equalanglessymmetric
+NCABC  lemma:equalanglesNC
+NEAB  lemma:NCdistinct
+NEBC  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+NEDE  lemma:NCdistinct
+NEEF  lemma:NCdistinct
+NEDF  lemma:NCdistinct
+NEGA  lemma:centernotoncircle
+EEGAPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+ANBEANC+EENANC  proposition:10
+BEANC
+ICNJ  proposition:III.02
+EQAA  cn:equalityreflexive
+COACA  defn:collinear
+COANC  defn:collinear
+COACN  lemma:collinearorder
+NEAN  lemma:betweennotequal
+NCANG  lemma:NChelper
+NENG  lemma:NCdistinct
+NEGN  lemma:inequalitysymmetric
+ANBEGNZ+EENZGN  lemma:extension
+BEGNZ
+NENZ  lemma:betweennotequal
+NEZN  lemma:inequalitysymmetric
+ANCOZNI+BEZNW+ONIJ+ONWJ+BEINW  postulate:line-circle
+BEZNW
+ONWJ
+BEZNG  axiom:betweennesssymmetry
+RANGW  defn:ray
+SSGGAC  lemma:samesidereflexive
+SSGWAC  lemma:sameside2
+SSWGAC  lemma:samesidesymmetric
+OSWACB  lemma:planeseparation
+ANBEWXB+COACX+NCACW  defn:oppositeside
+BEWXB
+COACX
+ICXJ  proposition:III.02
+BEAXC  lemma:III.02converse
+BEBXW  axiom:betweennesssymmetry
+CRACBW  defn:cross
+RTABCAWC  proposition:III.22
+ANBEDMF+EEMDMF  proposition:10
+BEDMF
+ICMK  proposition:III.02
+EQDD  cn:equalityreflexive
+CODFD  defn:collinear
+CODMF  defn:collinear
+CODFM  lemma:collinearorder
+NEDM  lemma:betweennotequal
+NCDFE  lemma:NCorder
+NCDME  lemma:NChelper
+NEME  lemma:NCdistinct
+NEEM  lemma:inequalitysymmetric
+ANCOEMy+BEEMV+ONyK+ONVK+BEyMV  postulate:line-circle
+BEEMV
+ONVK
+CRDFEV  defn:cross
+RTDEFDVF  proposition:III.22
+EAAWCDVF  lemma:supplements2
+EEPQRS  lemma:III.24A

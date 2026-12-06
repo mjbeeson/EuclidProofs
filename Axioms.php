@@ -69,7 +69,6 @@ function arity($f)
 { $arities = array(  
 	  "AC" => 3,  // ABC is acute, i.e., less than a right angle      
 	  "BE" => 3,  //  ABC are in order, that is, B is between A and C
-	  "TE" => 3,  // non-strict betweenness
 	  "EQ" => 2,  //  A and B are equal
 	  "NE" => 2,  //  A and B are unequal 
 	  "CO" => 3,  //  A, B, and C are collinear
@@ -115,6 +114,7 @@ function arity($f)
 	  "TE" => 6,    // defined "equal triangles"
 	  "FE" => 8,    //  defined "equal quadrilaterals"
 	  "EC" => 2,    // circles J and K are equal
+	  "ES" => 6,    // segments ABC and DEF are equal (chords AC and DF; B and E on the arcs)
 	  "CA" => 4,    // segment AB cuts circle J at E
 	  "LC" => 3,    // line AB (produced) cuts circle J 
 	  "TA" => 4,    // line AB touches (is tangent to ) circle J at C	  
@@ -723,6 +723,19 @@ $definitions = array(
 						 ),
 					"X"
 					),
+	new Definition( "equalsegments", "ESABCDEF",
+				"segment ABC is equal to segment DEF",
+				// segment ABC has chord AC and its arc passes through B.
+				// Equal segments are congruent: equal circles, equal chords, and similar
+				// (the angles in the segments are equal; Def. III.11)
+				array("CIJUVW", "ONAJ", "ONBJ", "ONCJ",
+					  "CIKuvw", "ONDK", "ONEK", "ONFK",
+					  "EEVWvw",      // equal circles (Def. III.1: equal radii)
+					  "EEACDF",      // equal chords
+					  "EAABCDEF"     // similar segments
+					 ),
+				"JUVWKuvw"
+				),
 	new Definition( "tangentline", "TAABJE",
 	                "line AB touches circle J at E",  
 	                array("CIJCPQ",
@@ -3517,6 +3530,69 @@ new Theorem("proposition", "III.22",
 					  "NEBC"
 				 	),
 				array("RTABCADC")
+				),
+new Theorem("proposition", "III.23",
+// On the same straight line there cannot be constructed
+// two similar and unequal segments of circles on the same side.
+// Segments ACB and ADB on chord AB, on the same side, are similar when angle ADB = angle ACB;
+// they are not unequal: D lies on the circle through A, C, B, so the segments coincide.
+				array("CIJFPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "SSCDAB",    // on the same side of AB
+					  "EAADBACB"   // similar
+				 	),
+				array("ONDJ")
+				),
+new Theorem("lemma", "III.24A",
+// III.24 when the center G is on the same side of AC as B: the circles have equal radii.
+// Euclid's superposition: copy triangle AGC onto DF; the copy of G is the center of K.
+				array("CIJGPQ",     // J has center G
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "CIKHRS",     // K has center H
+					  "ONDK",
+					  "ONEK",
+					  "ONFK",
+					  "EEACDF",     // on equal straight lines
+					  "EAABCDEF",   // similar segments
+					  "SSGBAC"
+				 	),
+				array("EEPQRS")     // equal radii
+				),
+new Theorem("lemma", "III.24B",
+// III.24 when the center G is on the other side of AC from B: reduced to III.24A by III.22.
+				array("CIJGPQ",     // J has center G
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "CIKHRS",     // K has center H
+					  "ONDK",
+					  "ONEK",
+					  "ONFK",
+					  "EEACDF",     // on equal straight lines
+					  "EAABCDEF",   // similar segments
+					  "OSGACB"
+				 	),
+				array("EEPQRS")     // equal radii
+				),
+new Theorem("proposition", "III.24",
+// Similar segments of circles on equal straight lines are equal to one another.
+// Segment ABC has chord AC and its arc passes through B; likewise DEF.
+				array("CIJGPQ",     // J has center G
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "CIKHRS",     // K has center H
+					  "ONDK",
+					  "ONEK",
+					  "ONFK",
+					  "EEACDF",     // on equal straight lines
+					  "EAABCDEF"    // similar segments
+				 	),
+				array("ESABCDEF")   // equal segments
 				),
 /*
 

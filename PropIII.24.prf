@@ -1,0 +1,145 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONCJ
+CIKHRS
+ONDK
+ONEK
+ONFK
+EEACDF
+EAABCDEF
+NCDEF  lemma:equalanglesNC
+EADEFABC  lemma:equalanglessymmetric
+NCABC  lemma:equalanglesNC
+NEAC  lemma:NCdistinct
+NEDF  lemma:NCdistinct
+NEGB  lemma:centernotoncircle
+NEHE  lemma:centernotoncircle
+EEDFAC  lemma:congruencesymmetric
+cases EEPQRS:COACG|NOCOACG
+	case 1:COACG
+		cases EEPQRS:CODFH|NOCODFH
+			case 1:CODFH
+				NEGA  lemma:centernotoncircle
+				NEAG  lemma:inequalitysymmetric
+				NEHD  lemma:centernotoncircle
+				NEDH  lemma:inequalitysymmetric
+				EEGAPQ  axiom:circle-center-radius
+				EEHDRS  axiom:circle-center-radius
+				NEPQ  axiom:nocollapse
+				NERS  axiom:nocollapse
+				EQGG  cn:equalityreflexive
+				OREQGG|LTGGPQ
+				ICGJ  defn:inside
+				EQHH  cn:equalityreflexive
+				OREQHH|LTHHRS
+				ICHK  defn:inside
+				BEAGC  lemma:III.02converse
+				BEDHF  lemma:III.02converse
+				EEGAGC  lemma:radiiequal
+				EEHDHF  lemma:radiiequal
+				LTGAHD  assumption
+					ANBEHXD+EEHXGA  defn:lessthan
+					BEHXD
+					EEHXGA
+					LTGCHD  lemma:lessthancongruence2
+					LTGCHF  lemma:lessthancongruence
+					ANBEHYF+EEHYGC  defn:lessthan
+					BEHYF
+					EEHYGC
+					BEDXH  axiom:betweennesssymmetry
+					BEXHF  lemma:3.6a
+					BEXHY  axiom:innertransitivity
+					EEXHAG  lemma:congruenceflip
+					EEXYAC  cn:sumofparts
+					BEDXY  lemma:3.7b
+					BEXYF  lemma:3.7a
+					BEDXF  lemma:3.6b
+					EEXYXY  cn:congruencereflexive
+					LTXYXF  defn:lessthan
+					BEFXD  axiom:betweennesssymmetry
+					EEFXFX  cn:congruencereflexive
+					LTFXFD  defn:lessthan
+					EEFXXF  cn:equalityreverse
+					LTXFFD  lemma:lessthancongruence2
+					EEFDDF  cn:equalityreverse
+					LTXFDF  lemma:lessthancongruence
+					LTXYDF  lemma:lessthantransitive
+					LTACDF  lemma:lessthancongruence2
+					EEDFAC  lemma:congruencesymmetric
+					LTACAC  lemma:lessthancongruence
+					NOLTACAC  lemma:trichotomy2
+				NOLTGAHD  reductio
+				LTHDGA  assumption
+					ANBEGUA+EEGUHD  defn:lessthan
+					BEGUA
+					EEGUHD
+					LTHFGA  lemma:lessthancongruence2
+					LTHFGC  lemma:lessthancongruence
+					ANBEGVC+EEGVHF  defn:lessthan
+					BEGVC
+					EEGVHF
+					BEAUG  axiom:betweennesssymmetry
+					BEUGC  lemma:3.6a
+					BEUGV  axiom:innertransitivity
+					EEUGDH  lemma:congruenceflip
+					EEUVDF  cn:sumofparts
+					BEAUV  lemma:3.7b
+					BEUVC  lemma:3.7a
+					BEAUC  lemma:3.6b
+					EEUVUV  cn:congruencereflexive
+					LTUVUC  defn:lessthan
+					BECUA  axiom:betweennesssymmetry
+					EECUCU  cn:congruencereflexive
+					LTCUCA  defn:lessthan
+					EECUUC  cn:equalityreverse
+					LTUCCA  lemma:lessthancongruence2
+					EECAAC  cn:equalityreverse
+					LTUCAC  lemma:lessthancongruence
+					LTUVAC  lemma:lessthantransitive
+					LTDFAC  lemma:lessthancongruence2
+					EEACDF  lemma:congruencesymmetric
+					LTDFDF  lemma:lessthancongruence
+					NOLTDFDF  lemma:trichotomy2
+				NOLTHDGA  reductio
+				EEGAHD  lemma:trichotomy1
+				EEPQGA  lemma:congruencesymmetric
+				EEPQHD  lemma:congruencetransitive
+				EEPQRS  lemma:congruencetransitive
+				qedcase
+			case 2:NOCODFH
+				CODFH  assumption
+					NOCODFH
+				NCDFH  reductio
+				NCDFE  lemma:NCorder
+				ORSSHEDF|OSHDFE  lemma:twosides
+				cases EEPQRS:SSHEDF|OSHDFE
+					case 1:SSHEDF
+						EERSPQ  lemma:III.24A
+						EEPQRS  lemma:congruencesymmetric
+						qedcase
+					case 2:OSHDFE
+						EERSPQ  lemma:III.24B
+						EEPQRS  lemma:congruencesymmetric
+						qedcase
+				EEPQRS  cases
+				qedcase
+		EEPQRS  cases
+		qedcase
+	case 2:NOCOACG
+		COACG  assumption
+			NOCOACG
+		NCACG  reductio
+		NCACB  lemma:NCorder
+		ORSSGBAC|OSGACB  lemma:twosides
+		cases EEPQRS:SSGBAC|OSGACB
+			case 1:SSGBAC
+				EEPQRS  lemma:III.24A
+				qedcase
+			case 2:OSGACB
+				EEPQRS  lemma:III.24B
+				qedcase
+		EEPQRS  cases
+		qedcase
+EEPQRS  cases
+ESABCDEF  defn:equalsegments

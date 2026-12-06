@@ -1,0 +1,113 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONCJ
+CIKHRS
+ONDK
+ONEK
+ONFK
+EEACDF
+EAABCDEF
+SSGBAC
+ANCOACa+COACb+BEGac+BEBbc+NCACG+NCACB  defn:sameside
+NCACG
+NCACB
+NCDEF  lemma:equalanglesNC
+NEDF  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+DAAGCABC  lemma:III.20D
+NCCAG  lemma:NCorder
+NCDFE  lemma:NCorder
+ANRADFU+EATDUCAG+SSTEDF  proposition:23C
+RADFU
+EATDUCAG
+SSTEDF
+NETD  lemma:angledistinct
+NEDT  lemma:inequalitysymmetric
+NEGA  lemma:centernotoncircle
+NEAG  lemma:inequalitysymmetric
+ANRADTV+EEDVAG  lemma:layoff
+RADTV
+EEDVAG
+EACAGTDU  lemma:equalanglessymmetric
+RADUF  lemma:ray5
+EACAGVDF  lemma:equalangleshelper
+NCVDF  lemma:equalanglesNC
+EAVDFFDV  lemma:ABCequalsCBA
+EACAGFDV  lemma:equalanglestransitive
+EEAGDV  lemma:congruencesymmetric
+EECGFV  proposition:04
+EAAGCDVF  proposition:04
+SSETDF  lemma:samesidesymmetric
+EQDD  cn:equalityreflexive
+CODDF  defn:collinear
+SSEVDF  lemma:sameside2
+NEDV  lemma:raystrict
+NEVD  lemma:inequalitysymmetric
+CILVVD  postulate:Euclid3
+EEVDVD  cn:congruencereflexive
+ONDL  defn:on
+EEGAGC  lemma:radiiequal
+EEGCGA  lemma:congruencesymmetric
+EEGCVF  lemma:congruenceflip
+EEVFGC  lemma:congruencesymmetric
+EEVFGA  lemma:congruencetransitive
+EEVDGA  lemma:congruenceflip
+EEGAVD  lemma:congruencesymmetric
+EEVFVD  lemma:congruencetransitive
+ONFL  defn:on
+ANBEDNF+EENDNF  proposition:10
+BEDNF
+ICNL  proposition:III.02
+ANCODFm+CODFn+BEEmo+BEVno+NCDFE+NCDFV  defn:sameside
+NCDFV
+COFDD  defn:collinear
+CODFD  lemma:collinearorder
+CODNF  defn:collinear
+CODFN  lemma:collinearorder
+NEDN  lemma:betweennotequal
+NCDNV  lemma:NChelper
+NENV  lemma:NCdistinct
+NEVN  lemma:inequalitysymmetric
+ANBEVNZ+EENZVN  lemma:extension
+BEVNZ
+NENZ  lemma:betweennotequal
+NEZN  lemma:inequalitysymmetric
+ANCOZNI+BEZNW+ONIL+ONWL+BEINW  postulate:line-circle
+BEZNW
+ONWL
+BEZNV  axiom:betweennesssymmetry
+RANVW  defn:ray
+SSVVDF  lemma:samesidereflexive
+SSVWDF  lemma:sameside2
+SSEWDF  lemma:samesidetransitive
+DADVFDWF  lemma:III.20D
+ASABCABCAGC  lemma:doublesum2
+ASABCABCDVF  lemma:angleaddition2
+DADVFABC  lemma:doublesum
+EADWFABC  lemma:anglebisectorunique
+EADWFDEF  lemma:equalanglestransitive
+ONWK  proposition:III.23
+NEHD  lemma:centernotoncircle
+CIMHHD  postulate:Euclid3
+EEHDHD  cn:congruencereflexive
+ONDM  defn:on
+EEHDHF  lemma:radiiequal
+EEHFHD  lemma:congruencesymmetric
+ONFM  defn:on
+EEHDHW  lemma:radiiequal
+EEHWHD  lemma:congruencesymmetric
+ONWM  defn:on
+SSWEDF  lemma:samesidesymmetric
+ANCODFs+CODFt+BEWsu+BEEtu+NCDFW+NCDFE  defn:sameside
+NCDFW
+NEDW  lemma:NCdistinct
+NEFW  lemma:NCdistinct
+EQVH  proposition:III.10
+EEHDRS  axiom:circle-center-radius
+EQHV  lemma:equalitysymmetric
+EEVDRS  cn:equalitysub
+EEGAPQ  axiom:circle-center-radius
+EEPQGA  lemma:congruencesymmetric
+EEPQVD  lemma:congruencetransitive
+EEPQRS  lemma:congruencetransitive

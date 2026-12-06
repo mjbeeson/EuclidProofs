@@ -1,0 +1,197 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONCJ
+SSCDAB
+EAADBACB
+ANCOABu+COABv+BECux+BEDvx+NCABC+NCABD  defn:sameside
+NCABC
+NCABD
+NEAB  lemma:NCdistinct
+NEAD  lemma:NCdistinct
+NEBD  lemma:NCdistinct
+NEDB  lemma:inequalitysymmetric
+ANBEAMB+EEMAMB  proposition:10
+BEAMB
+ICMJ  proposition:III.02
+NEAM  lemma:betweennotequal
+NEMA  lemma:inequalitysymmetric
+NEMB  lemma:betweennotequal
+EQAA  cn:equalityreflexive
+COABA  defn:collinear
+COABM  defn:collinear
+EQBB  cn:equalityreflexive
+COABB  defn:collinear
+NCAMD  lemma:NChelper
+NCMAD  lemma:NCorder
+NCMDA  lemma:NCorder
+NCDAB  lemma:NCorder
+NCMBD  lemma:NChelper
+NCMDB  lemma:NCorder
+NEMD  lemma:NCdistinct
+NEDM  lemma:inequalitysymmetric
+ANBEDMG+EEMGDM  lemma:extension
+BEDMG
+NEMG  lemma:betweennotequal
+NEGM  lemma:inequalitysymmetric
+ANCOGMH+BEGMK+ONHJ+ONKJ+BEHMK  postulate:line-circle
+BEGMK
+ONKJ
+BEGMD  axiom:betweennesssymmetry
+RAMDK  defn:ray
+SSDDAB  lemma:samesidereflexive
+COAMB  defn:collinear
+SSDKAB  lemma:sameside2
+SSCKAB  lemma:samesidetransitive
+EAACBAKB  proposition:III.21
+EAADBAKB  lemma:equalanglestransitive
+EAAKBADB  lemma:equalanglessymmetric
+ANCOABs+COABt+BEDsr+BEKtr+NCABD+NCABK  defn:sameside
+NCABK
+NEAK  lemma:NCdistinct
+NEBK  lemma:NCdistinct
+NEKB  lemma:inequalitysymmetric
+NCAMK  lemma:NChelper
+NCMAK  lemma:NCorder
+NCMKA  lemma:NCorder
+NCKAB  lemma:NCorder
+NCMBK  lemma:NChelper
+NCMKB  lemma:NCorder
+ORBEMKD|EQDK|BEMDK  lemma:ray1
+cases ONDJ:BEMKD|EQDK|BEMDK
+	case 1:BEMKD
+		NOONDJ  assumption
+			NEKD  lemma:betweennotequal
+			TRMAD  defn:triangle
+			EQDD  cn:equalityreflexive
+			ORBEADD|EQDD|BEADD
+			RAADD  lemma:ray4
+			ORBEAMB|EQBM|BEABM
+			RAAMB  lemma:ray4
+			ANRAAKE+BEBED  lemma:crossbar
+			RAAKE
+			BEBED
+			ORBEAEK|EQKE|BEAKE  lemma:ray1
+			COMKD  defn:collinear
+			cases BEAKE:BEAEK|EQKE|BEAKE
+				case 1:BEAEK
+					NOBEAKE  assumption
+						BEKEA  axiom:betweennesssymmetry
+						NEKA  lemma:inequalitysymmetric
+						ORBEKEA|EQAE|BEKAE
+						RAKAE  lemma:ray4
+						SSAAMD  lemma:samesidereflexive
+						SSAEMD  lemma:sameside2
+						BEDEB  axiom:betweennesssymmetry
+						ORBEDEB|EQBE|BEDBE
+						RADBE  lemma:ray4
+						SSBBMD  lemma:samesidereflexive
+						EQDD  cn:equalityreflexive
+						COMDD  defn:collinear
+						SSBEMD  lemma:sameside2
+						SSEBMD  lemma:samesidesymmetric
+						SSABMD  lemma:samesidetransitive
+						EQMM  cn:equalityreflexive
+						COMDM  defn:collinear
+						OSAMDB  defn:oppositeside
+						NOOSAMDB  lemma:samenotopposite
+					BEAKE  reductio
+					qedcase
+				case 2:EQKE
+					NOBEAKE  assumption
+						BEBKD  cn:equalitysub
+						COBKD  defn:collinear
+						COKDB  lemma:collinearorder
+						COKDM  lemma:collinearorder
+						CODBM  lemma:collinear4
+						COBMD  lemma:collinearorder
+						COBMA  lemma:collinearorder
+						NEBM  lemma:inequalitysymmetric
+						COMDA  lemma:collinear4
+						COMAD  lemma:collinearorder
+						COMAB  lemma:collinearorder
+						COADB  lemma:collinear4
+						COABD  lemma:collinearorder
+						NCABD
+					BEAKE  reductio
+					qedcase
+				case 3:BEAKE
+					qedcase
+			BEAKE  cases
+			TRDAB  defn:triangle
+			BEDEB  axiom:betweennesssymmetry
+			AOADBAKB  proposition:21
+			AOADBADB  lemma:angleorderrespectscongruence
+			NOAOADBADB  lemma:angletrichotomy
+		ONDJ  reductio
+		qedcase
+	case 2:EQDK
+		ONDJ  cn:equalitysub
+		qedcase
+	case 3:BEMDK
+		NOONDJ  assumption
+			NEDK  lemma:betweennotequal
+			TRMAK  defn:triangle
+			EQKK  cn:equalityreflexive
+			ORBEAKK|EQKK|BEAKK
+			RAAKK  lemma:ray4
+			ORBEAMB|EQBM|BEABM
+			RAAMB  lemma:ray4
+			ANRAADE+BEBEK  lemma:crossbar
+			RAADE
+			BEBEK
+			ORBEAED|EQDE|BEADE  lemma:ray1
+			COMDK  defn:collinear
+			cases BEADE:BEAED|EQDE|BEADE
+				case 1:BEAED
+					NOBEADE  assumption
+						BEDEA  axiom:betweennesssymmetry
+						NEDA  lemma:inequalitysymmetric
+						ORBEDEA|EQAE|BEDAE
+						RADAE  lemma:ray4
+						SSAAMK  lemma:samesidereflexive
+						SSAEMK  lemma:sameside2
+						BEKEB  axiom:betweennesssymmetry
+						ORBEKEB|EQBE|BEKBE
+						RAKBE  lemma:ray4
+						SSBBMK  lemma:samesidereflexive
+						EQKK  cn:equalityreflexive
+						COMKK  defn:collinear
+						SSBEMK  lemma:sameside2
+						SSEBMK  lemma:samesidesymmetric
+						SSABMK  lemma:samesidetransitive
+						EQMM  cn:equalityreflexive
+						COMKM  defn:collinear
+						OSAMKB  defn:oppositeside
+						NOOSAMKB  lemma:samenotopposite
+					BEADE  reductio
+					qedcase
+				case 2:EQDE
+					NOBEADE  assumption
+						BEBDK  cn:equalitysub
+						COBDK  defn:collinear
+						CODKB  lemma:collinearorder
+						CODKM  lemma:collinearorder
+						COKBM  lemma:collinear4
+						COBMK  lemma:collinearorder
+						COBMA  lemma:collinearorder
+						NEBM  lemma:inequalitysymmetric
+						COMKA  lemma:collinear4
+						COMAK  lemma:collinearorder
+						COMAB  lemma:collinearorder
+						COAKB  lemma:collinear4
+						COABK  lemma:collinearorder
+						NCABK
+					BEADE  reductio
+					qedcase
+				case 3:BEADE
+					qedcase
+			BEADE  cases
+			TRKAB  defn:triangle
+			BEKEB  axiom:betweennesssymmetry
+			AOAKBADB  proposition:21
+			AOAKBAKB  lemma:angleorderrespectscongruence
+			NOAOAKBAKB  lemma:angletrichotomy
+		ONDJ  reductio
+		qedcase
+ONDJ  cases
