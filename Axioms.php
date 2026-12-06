@@ -3611,6 +3611,31 @@ new Theorem("lemma", "III.31A",
 					),
 				array("RRBAC")
 				),
+new Theorem("lemma", "III.31B",
+// The second part of III.31: the angle in a greater segment is less than a right angle.
+// The segment BAC is greater than a semicircle when the center G is on the same side of BC as A.
+				array("CIJGPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "SSGABC"
+					),
+				array("ACBAC")
+				),
+new Theorem("lemma", "III.31C",
+// The third part of III.31: the angle in a lesser segment is greater than a right angle.
+// The segment BAC is less than a semicircle when the center G is on the other side of BC from A.
+				array("CIJGPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "OSGBCA"
+					),
+				array("RRXYZ",
+					  "AOXYZBAC"   // BAC is greater than the right angle XYZ
+					),
+				"XYZ"
+				),
 new Theorem("proposition", "III.26A",
 // In equal circles, equal angles at the centers stand on equal circumferences.
 				array("CIJGPQ",

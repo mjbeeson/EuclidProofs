@@ -1,0 +1,55 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONCJ
+OSGBCA
+ANBEGuA+COBCu+NCBCG  defn:oppositeside
+NCBCG
+NEBC  lemma:NCdistinct
+ANBEBNC+EENBNC  proposition:10
+BEBNC
+ICNJ  proposition:III.02
+EQBB  cn:equalityreflexive
+COBCB  defn:collinear
+COBNC  defn:collinear
+COBCN  lemma:collinearorder
+NEBN  lemma:betweennotequal
+NCBNG  lemma:NChelper
+NENG  lemma:NCdistinct
+NEGN  lemma:inequalitysymmetric
+ANBEGNT+EENTGN  lemma:extension
+BEGNT
+NENT  lemma:betweennotequal
+NETN  lemma:inequalitysymmetric
+ANCOTNI+BETNV+ONIJ+ONVJ+BEINV  postulate:line-circle
+BETNV
+ONVJ
+BETNG  axiom:betweennesssymmetry
+RANGV  defn:ray
+SSGGBC  lemma:samesidereflexive
+SSGVBC  lemma:sameside2
+SSVGBC  lemma:samesidesymmetric
+OSVBCA  lemma:planeseparation
+OSABCV  lemma:oppositesidesymmetric
+ANBEARV+COBCR+NCBCA  defn:oppositeside
+BEARV
+COBCR
+NCBCA
+ICRJ  proposition:III.02
+NEGB  lemma:centernotoncircle
+EEGBPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+BEBRC  lemma:III.02converse
+CRBCAV  defn:cross
+NCBAC  lemma:NCorder
+NEBA  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+RTBACBVC  proposition:III.22
+ACBVC  lemma:III.31B
+ANRRXYZ+AOBVCXYZ  defn:acute
+RRXYZ
+AOBVCXYZ
+ASBVCXYZefh  lemma:acuteplusright
+RTBVCBAC  lemma:RTsymmetric
+AOXYZBAC  lemma:fivehelper
+ANRRXYZ+AOXYZBAC
