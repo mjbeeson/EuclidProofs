@@ -1,0 +1,224 @@
+CIJGPQ
+ONBJ
+NCKLN
+NEGB  lemma:centernotoncircle
+EEGBPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+ANBEGBb+EEBbGB  lemma:extension
+BEGBb
+RRGBr  proposition:11
+NCGBr  lemma:rightangleNC
+cases ANONXJ+ONYJ+EABXYKLN:EAGBrKLN|NOEAGBrKLN
+	case 1:EAGBrKLN
+		EAGBrKLN
+		EAKLNGBr  lemma:equalanglessymmetric
+		RRKLN  lemma:equaltorightisright
+		EQGG  cn:equalityreflexive
+		OREQGG|LTGGPQ
+		ICGJ  defn:inside
+		NEBG  lemma:inequalitysymmetric
+		ANCOBGi+BEBGY+ONiJ+ONYJ+BEiGY  postulate:line-circle
+		BEBGY
+		ONYJ
+		RRBGt  proposition:11
+		RRtGB  lemma:8.2
+		NCBGt  lemma:rightangleNC
+		NEGt  lemma:NCdistinct
+		NEtG  lemma:inequalitysymmetric
+		ANCOtGj+BEtGX+ONjJ+ONXJ+BEjGX  postulate:line-circle
+		BEtGX
+		ONXJ
+		COtGX  defn:collinear
+		NEGX  lemma:betweennotequal
+		NEXG  lemma:inequalitysymmetric
+		RRXGB  lemma:collinearright
+		NCXGB  lemma:rightangleNC
+		NCBGX  lemma:NCorder
+		EQBB  cn:equalityreflexive
+		COBGB  defn:collinear
+		COBGY  defn:collinear
+		NEBY  lemma:betweennotequal
+		NCBYX  lemma:NChelper
+		NEXB  lemma:NCdistinct
+		NEXY  lemma:NCdistinct
+		RRBXY  lemma:III.31A
+		EABXYKLN  lemma:Euclid4
+		ANONXJ+ONYJ+EABXYKLN
+		qedcase
+	case 2:NOEAGBrKLN
+		cases ANONXJ+ONYJ+EABXYKLN:AOKLNGBr|NOAOKLNGBr
+			case 1:AOKLNGBr
+				AOKLNGBr
+				ACKLN  defn:acute
+				ASKLNKLNuvw  lemma:acuteplusacute
+				NCuvw  lemma:anglesumNC
+				ANRAGBy+EAcGyuvw  proposition:23
+				RAGBy
+				EAcGyuvw
+				EAuvwcGy  lemma:equalanglessymmetric
+				NCcGy  lemma:equalanglesNC
+				NEcG  lemma:NCdistinct
+				NEGc  lemma:inequalitysymmetric
+				RAGyB  lemma:ray5
+				EQcc  cn:equalityreflexive
+				ORBEGcc|EQcc|BEGcc
+				RAGcc  lemma:ray4
+				EAuvwcGB  lemma:equalangleshelper
+				ANRAGcY+EEGYPQ  lemma:layoff
+				RAGcY
+				EEGYPQ
+				ONYJ  defn:on
+				EQBB  cn:equalityreflexive
+				ORBEGBB|EQBB|BEGBB
+				RAGBB  lemma:ray4
+				EAuvwYGB  lemma:equalangleshelper
+				EAYGBuvw  lemma:equalanglessymmetric
+				NCYGB  lemma:equalanglesNC
+				EAYGBBGY  lemma:ABCequalsCBA
+				EABGYYGB  lemma:equalanglessymmetric
+				EAuvwBGY  lemma:equalanglestransitive
+				ASKLNKLNBGY  lemma:anglesumcongruence
+				DABGYKLN  lemma:doublesum
+				NCBGY  lemma:NCorder
+				NEBY  lemma:NCdistinct
+				ANBEBmY+EEmBmY  proposition:10
+				BEBmY
+				ICmJ  proposition:III.02
+				COBYB  defn:collinear
+				COBmY  defn:collinear
+				COBYm  lemma:collinearorder
+				NEBm  lemma:betweennotequal
+				NCBYG  lemma:NCorder
+				NCBmG  lemma:NChelper
+				NEmG  lemma:NCdistinct
+				NEGm  lemma:inequalitysymmetric
+				ANBEGmz+EEmzGm  lemma:extension
+				BEGmz
+				NEmz  lemma:betweennotequal
+				NEzm  lemma:inequalitysymmetric
+				ANCOzmi+BEzmX+ONiJ+ONXJ+BEimX  postulate:line-circle
+				BEzmX
+				ONXJ
+				BEzmG  axiom:betweennesssymmetry
+				RAmGX  defn:ray
+				SSGGBY  lemma:samesidereflexive
+				SSGXBY  lemma:sameside2
+				DABGYBXY  lemma:III.20D
+				EAKLNBXY  lemma:anglebisectorunique
+				EABXYKLN  lemma:equalanglessymmetric
+				ANONXJ+ONYJ+EABXYKLN
+				qedcase
+			case 2:NOAOKLNGBr
+				AOGBrKLN  lemma:angletrichotomy2
+				NEKL  lemma:NCdistinct
+				ANBEKLl+EELlKL  lemma:extension
+				BEKLl
+				EQNN  cn:equalityreflexive
+				NELN  lemma:NCdistinct
+				ORBELNN|EQNN|BELNN
+				RALNN  lemma:ray4
+				SUKLNNl  defn:supplement
+				EQrr  cn:equalityreflexive
+				NEBr  lemma:NCdistinct
+				ORBEBrr|EQrr|BEBrr
+				RABrr  lemma:ray4
+				SUGBrrb  defn:supplement
+				AONLlrBb  lemma:supplementinequality
+				COGBb  defn:collinear
+				NEBb  lemma:betweennotequal
+				NEbB  lemma:inequalitysymmetric
+				RRbBr  lemma:collinearright
+				RRrBb  lemma:8.2
+				ACNLl  defn:acute
+				ASNLlNLluvw  lemma:acuteplusacute
+				NCuvw  lemma:anglesumNC
+				ANRAGBy+EAcGyuvw  proposition:23
+				RAGBy
+				EAcGyuvw
+				EAuvwcGy  lemma:equalanglessymmetric
+				NCcGy  lemma:equalanglesNC
+				NEcG  lemma:NCdistinct
+				NEGc  lemma:inequalitysymmetric
+				RAGyB  lemma:ray5
+				EQcc  cn:equalityreflexive
+				ORBEGcc|EQcc|BEGcc
+				RAGcc  lemma:ray4
+				EAuvwcGB  lemma:equalangleshelper
+				ANRAGcY+EEGYPQ  lemma:layoff
+				RAGcY
+				EEGYPQ
+				ONYJ  defn:on
+				EQBB  cn:equalityreflexive
+				ORBEGBB|EQBB|BEGBB
+				RAGBB  lemma:ray4
+				EAuvwYGB  lemma:equalangleshelper
+				EAYGBuvw  lemma:equalanglessymmetric
+				NCYGB  lemma:equalanglesNC
+				EAYGBBGY  lemma:ABCequalsCBA
+				EABGYYGB  lemma:equalanglessymmetric
+				EAuvwBGY  lemma:equalanglestransitive
+				ASNLlNLlBGY  lemma:anglesumcongruence
+				DABGYNLl  lemma:doublesum
+				NCBGY  lemma:NCorder
+				NEBY  lemma:NCdistinct
+				ANBEBmY+EEmBmY  proposition:10
+				BEBmY
+				ICmJ  proposition:III.02
+				COBYB  defn:collinear
+				COBmY  defn:collinear
+				COBYm  lemma:collinearorder
+				NEBm  lemma:betweennotequal
+				NCBYG  lemma:NCorder
+				NCBmG  lemma:NChelper
+				NEmG  lemma:NCdistinct
+				NEGm  lemma:inequalitysymmetric
+				ANBEGmz+EEmzGm  lemma:extension
+				BEGmz
+				NEmz  lemma:betweennotequal
+				NEzm  lemma:inequalitysymmetric
+				ANCOzmi+BEzma+ONiJ+ONaJ+BEima  postulate:line-circle
+				BEzma
+				ONaJ
+				BEzmG  axiom:betweennesssymmetry
+				RAmGa  defn:ray
+				SSGGBY  lemma:samesidereflexive
+				SSGaBY  lemma:sameside2
+				DABGYBaY  lemma:III.20D
+				EANLlBaY  lemma:anglebisectorunique
+				EABaYNLl  lemma:equalanglessymmetric
+				EANLlBaY  lemma:equalanglessymmetric
+				NCBaY  lemma:equalanglesNC
+				NCBYa  lemma:NCorder
+				NCBma  lemma:NChelper
+				NEma  lemma:NCdistinct
+				NEam  lemma:inequalitysymmetric
+				ANCOamk+BEamX+ONkJ+ONXJ+BEkmX  postulate:line-circle
+				BEamX
+				ONXJ
+				CRBYaX  defn:cross
+				NEBa  lemma:NCdistinct
+				NEaY  lemma:NCdistinct
+				RTBaYBXY  proposition:III.22
+				COKLl  defn:collinear
+				COLKl  lemma:collinearorder
+				EQLL  cn:equalityreflexive
+				COLKL  defn:collinear
+				NELl  lemma:betweennotequal
+				NElL  lemma:inequalitysymmetric
+				NCLKN  lemma:NCorder
+				NClLN  lemma:NChelper
+				NCNLl  lemma:NCorder
+				RTlLNNLK  proposition:13
+				EAlLNNLl  lemma:ABCequalsCBA
+				RTNLlNLK  lemma:RTcongruence
+				RTNLKNLl  lemma:RTsymmetric
+				NCNLK  lemma:NCorder
+				EANLKKLN  lemma:ABCequalsCBA
+				RTKLNNLl  lemma:RTcongruence
+				RTNLlKLN  lemma:RTsymmetric
+				EABXYKLN  lemma:supplements2
+				ANONXJ+ONYJ+EABXYKLN
+				qedcase
+		ANONXJ+ONYJ+EABXYKLN  cases
+		qedcase
+ANONXJ+ONYJ+EABXYKLN  cases

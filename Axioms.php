@@ -3853,6 +3853,18 @@ new Theorem("proposition", "III.33",
 					),
 				"JXY"
 				),
+new Theorem("proposition", "III.34",
+// From a given circle to cut off a segment admitting an angle equal to a given rectilineal angle.
+				array("CIJGPQ",
+					  "ONBJ",
+					  "NCKLN"
+					),
+				array("ONXJ",
+					  "ONYJ",
+					  "EABXYKLN"    // the segment BXY admits the angle KLN
+					),
+				"XY"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
