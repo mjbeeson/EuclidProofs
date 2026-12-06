@@ -1,0 +1,331 @@
+CIJGPQ
+TAEFJB
+BEEBF
+ONDJ
+NEDB
+ONAJ
+OSABDF
+ONCJ
+OSCBDE
+ANCIJcpq+ONBJ+BEEBx+NOLCExJ+COEFx+NEEF  defn:tangentline
+ONBJ
+COEFx
+NEEF
+NEGB  lemma:centernotoncircle
+EEGBPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+NEBD  lemma:inequalitysymmetric
+EQEE  cn:equalityreflexive
+EQFF  cn:equalityreflexive
+COEFE  defn:collinear
+COEFF  defn:collinear
+COEBF  defn:collinear
+COEFB  lemma:collinearorder
+PAGBEFB  lemma:III.18
+ANCOGBB+COEFB+COEFy+RRyBG  defn:perpat
+COEFy
+RRyBG
+NCyBG  lemma:rightangleNC
+COyBE  lemma:collinear5
+COyBF  lemma:collinear5
+NCEFG  lemma:NChelper
+NEBF  lemma:betweennotequal
+NEFB  lemma:inequalitysymmetric
+NEEB  lemma:betweennotequal
+NEBE  lemma:inequalitysymmetric
+RRFBG  lemma:collinearright
+RREBG  lemma:collinearright
+EQGG  cn:equalityreflexive
+OREQGG|LTGGPQ
+ICGJ  defn:inside
+NEBG  lemma:inequalitysymmetric
+ANCOBGI+BEBGH+ONIJ+ONHJ+BEIGH  postulate:line-circle
+BEBGH
+ONHJ
+ORBEBHG|EQHG|BEBGH
+RABGH  lemma:ray4
+RRFBH  lemma:8.3
+RREBH  lemma:8.3
+SSGGEF  lemma:samesidereflexive
+SSGHEF  lemma:sameside2
+SSHGEF  lemma:samesidesymmetric
+SSDGEF  lemma:III.32A
+SSGDEF  lemma:samesidesymmetric
+SSHDEF  lemma:samesidetransitive
+SSDHEF  lemma:samesidesymmetric
+ANCOEFr+COEFs+BEDrt+BEGst+NCEFD+NCEFG  defn:sameside
+NCEFD
+NCEBD  lemma:NChelper
+NCBDE  lemma:NCorder
+EQBB  cn:equalityreflexive
+COBDB  defn:collinear
+OSEBDF  defn:oppositeside
+OSFBDE  lemma:oppositesidesymmetric
+ANBEFoE+COBDo+NCBDF  defn:oppositeside
+NCBDF
+ANBEAvF+COBDv+NCBDA  defn:oppositeside
+BEAvF
+COBDv
+NCBDA
+NEBA  lemma:NCdistinct
+NEAB  lemma:inequalitysymmetric
+NEAD  lemma:NCdistinct
+ANBECuE+COBDu+NCBDC  defn:oppositeside
+BECuE
+COBDu
+NCBDC
+NEBC  lemma:NCdistinct
+NECB  lemma:inequalitysymmetric
+NECD  lemma:NCdistinct
+NCFBD  lemma:NCorder
+NCEBD  lemma:NCorder
+cases ANEAFBDBAD+EAEBDBCD:EQDH|NEDH
+	case 1:EQDH
+		EQHD  lemma:equalitysymmetric
+		BEBGD  cn:equalitysub
+		RRFBD  cn:equalitysub
+		RREBD  cn:equalitysub
+		RRBAD  lemma:III.31A
+		RRBCD  lemma:III.31A
+		EAFBDBAD  lemma:Euclid4
+		EAEBDBCD  lemma:Euclid4
+		ANEAFBDBAD+EAEBDBCD
+		qedcase
+	case 2:NEDH
+		EEGBGD  lemma:radiiequal
+		EEGBGH  lemma:radiiequal
+		NEBH  lemma:betweennotequal
+		NCBDH  lemma:circleNC
+		ANCOEFa+COEFb+BEHad+BEGbd+NCEFH+NCEFG  defn:sameside
+		NCEFH
+		NEHF  lemma:NCdistinct
+		NEFH  lemma:inequalitysymmetric
+		NCFEH  lemma:NCorder
+		NEEH  lemma:NCdistinct
+		COFEB  lemma:collinearorder
+		COFEE  lemma:collinearorder
+		COFEF  lemma:collinearorder
+		NCFED  lemma:NCorder
+		SSDHFE  lemma:samesideflip
+		BEFBE  axiom:betweennesssymmetry
+		ORSSHFBD|OSHBDF  lemma:twosides
+		cases ANEAFBDBAD+EAEBDBCD:SSHFBD|OSHBDF
+			case 1:OSHBDF
+				ANBEHmF+COBDm+NCBDH  defn:oppositeside
+				BEHmF
+				COBDm
+				NCBDH
+				SSHABD  defn:sameside
+				RRBDH  lemma:III.31A
+				NEDH  lemma:NCdistinct
+				NEHD  lemma:inequalitysymmetric
+				ANBEHDw+EEDwHD  lemma:extension
+				BEHDw
+				NCBHD  lemma:NCorder
+				TRBHD  defn:triangle
+				ASDBHBHDBDw  proposition:32
+				RRHDB  lemma:8.2
+				COHDw  defn:collinear
+				NEDw  lemma:betweennotequal
+				NEwD  lemma:inequalitysymmetric
+				RRwDB  lemma:collinearright
+				RRBDw  lemma:8.2
+				BEFmH  axiom:betweennesssymmetry
+				ORBEFmH|EQmH|BEFHm
+				RAFHm  lemma:ray4
+				SSDmEF  lemma:sameside2
+				SSmDEF  lemma:samesidesymmetric
+				ANCOEFh+COEFi+BEmhj+BEDij+NCEFm+NCEFD  defn:sameside
+				NCEFm
+				OREQBD|EQBm|EQDm|BEDBm|BEBDm|BEBmD  defn:collinear
+				cases RABDm:EQBD|EQBm|EQDm|BEDBm|BEBDm|BEBmD
+					case 1:EQBD
+						NORABDm  assumption
+							NEBD
+						RABDm  reductio
+						qedcase
+					case 2:EQBm
+						NORABDm  assumption
+							COEFm  cn:equalitysub
+							NCEFm
+						RABDm  reductio
+						qedcase
+					case 3:EQDm
+						EQmD  lemma:equalitysymmetric
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+					case 4:BEDBm
+						NORABDm  assumption
+							OSDEFm  defn:oppositeside
+							OSmEFm  lemma:planeseparation
+							ANBEmkm+COEFk+NCEFm  defn:oppositeside
+							BEmkm
+							NEmm  lemma:betweennotequal
+							EQmm  cn:equalityreflexive
+						RABDm  reductio
+						qedcase
+					case 5:BEBDm
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+					case 6:BEBmD
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+				RABDm  cases
+				NCHBD  lemma:NCorder
+				EAHBDHBD  lemma:equalanglesreflexive
+				EQHH  cn:equalityreflexive
+				NEBH  lemma:NCdistinct
+				ORBEBHH|EQHH|BEBHH
+				RABHH  lemma:ray4
+				EAHBDHBm  lemma:equalangleshelper
+				NCDBF  lemma:NCorder
+				EADBFDBF  lemma:equalanglesreflexive
+				EQFF  cn:equalityreflexive
+				ORBEBFF|EQFF|BEBFF
+				RABFF  lemma:ray4
+				EADBFmBF  lemma:equalangleshelper
+				ASHBDDBFHBF  defn:anglesum
+				NCDBH  lemma:NCorder
+				EADBHHBD  lemma:ABCequalsCBA
+				NCBHD  lemma:NCorder
+				EABHDBHD  lemma:equalanglesreflexive
+				ASHBDBHDBDw  lemma:anglesumrespectscongruence
+				RRHBF  lemma:8.2
+				EABDwHBF  lemma:Euclid4
+				ASHBDBHDHBF  lemma:anglesumcongruence
+				EADBFBHD  lemma:anglesubtraction
+				EABHDBAD  proposition:III.21
+				EADBFBAD  lemma:equalanglestransitive
+				EAFBDDBF  lemma:ABCequalsCBA
+				EAFBDBAD  lemma:equalanglestransitive
+				SSAEBD  defn:sameside
+				OSEBDC  lemma:oppositesidesymmetric
+				OSABDC  lemma:planeseparation
+				ANBEAnC+COBDn+NCBDA  defn:oppositeside
+				BEAnC
+				COBDn
+				ICnJ  proposition:III.02
+				BEBnD  lemma:III.02converse
+				CRBDAC  defn:cross
+				RTBADBCD  proposition:III.22
+				RTFBDDBE  proposition:13
+				EADBEBCD  lemma:supplements2
+				EAEBDDBE  lemma:ABCequalsCBA
+				EAEBDBCD  lemma:equalanglestransitive
+				ANEAFBDBAD+EAEBDBCD
+				qedcase
+			case 2:SSHFBD
+				OSHBDE  lemma:planeseparation
+				ANBEHmE+COBDm+NCBDH  defn:oppositeside
+				BEHmE
+				COBDm
+				NCBDH
+				SSHCBD  defn:sameside
+				RRBDH  lemma:III.31A
+				NEDH  lemma:NCdistinct
+				NEHD  lemma:inequalitysymmetric
+				ANBEHDw+EEDwHD  lemma:extension
+				BEHDw
+				NCBHD  lemma:NCorder
+				TRBHD  defn:triangle
+				ASDBHBHDBDw  proposition:32
+				RRHDB  lemma:8.2
+				COHDw  defn:collinear
+				NEDw  lemma:betweennotequal
+				NEwD  lemma:inequalitysymmetric
+				RRwDB  lemma:collinearright
+				RRBDw  lemma:8.2
+				BEEmH  axiom:betweennesssymmetry
+				ORBEEmH|EQmH|BEEHm
+				RAEHm  lemma:ray4
+				SSDmFE  lemma:sameside2
+				SSmDFE  lemma:samesidesymmetric
+				ANCOFEh+COFEi+BEmhj+BEDij+NCFEm+NCFED  defn:sameside
+				NCFEm
+				OREQBD|EQBm|EQDm|BEDBm|BEBDm|BEBmD  defn:collinear
+				cases RABDm:EQBD|EQBm|EQDm|BEDBm|BEBDm|BEBmD
+					case 1:EQBD
+						NORABDm  assumption
+							NEBD
+						RABDm  reductio
+						qedcase
+					case 2:EQBm
+						NORABDm  assumption
+							COFEm  cn:equalitysub
+							NCFEm
+						RABDm  reductio
+						qedcase
+					case 3:EQDm
+						EQmD  lemma:equalitysymmetric
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+					case 4:BEDBm
+						NORABDm  assumption
+							OSDFEm  defn:oppositeside
+							OSmFEm  lemma:planeseparation
+							ANBEmkm+COFEk+NCFEm  defn:oppositeside
+							BEmkm
+							NEmm  lemma:betweennotequal
+							EQmm  cn:equalityreflexive
+						RABDm  reductio
+						qedcase
+					case 5:BEBDm
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+					case 6:BEBmD
+						ORBEBmD|EQmD|BEBDm
+						RABDm  lemma:ray4
+						qedcase
+				RABDm  cases
+				NCHBD  lemma:NCorder
+				EAHBDHBD  lemma:equalanglesreflexive
+				EQHH  cn:equalityreflexive
+				NEBH  lemma:NCdistinct
+				ORBEBHH|EQHH|BEBHH
+				RABHH  lemma:ray4
+				EAHBDHBm  lemma:equalangleshelper
+				NCDBE  lemma:NCorder
+				EADBEDBE  lemma:equalanglesreflexive
+				EQEE  cn:equalityreflexive
+				ORBEBEE|EQEE|BEBEE
+				RABEE  lemma:ray4
+				EADBEmBE  lemma:equalangleshelper
+				ASHBDDBEHBE  defn:anglesum
+				NCDBH  lemma:NCorder
+				EADBHHBD  lemma:ABCequalsCBA
+				NCBHD  lemma:NCorder
+				EABHDBHD  lemma:equalanglesreflexive
+				ASHBDBHDBDw  lemma:anglesumrespectscongruence
+				RRHBE  lemma:8.2
+				EABDwHBE  lemma:Euclid4
+				ASHBDBHDHBE  lemma:anglesumcongruence
+				EADBEBHD  lemma:anglesubtraction
+				EABHDBCD  proposition:III.21
+				EADBEBCD  lemma:equalanglestransitive
+				EAEBDDBE  lemma:ABCequalsCBA
+				EAEBDBCD  lemma:equalanglestransitive
+				SSCFBD  defn:sameside
+				OSFBDA  lemma:oppositesidesymmetric
+				OSCBDA  lemma:planeseparation
+				ANBECnA+COBDn+NCBDC  defn:oppositeside
+				BECnA
+				COBDn
+				ICnJ  proposition:III.02
+				BEBnD  lemma:III.02converse
+				CRBDCA  defn:cross
+				RTBCDBAD  proposition:III.22
+				RTEBDDBF  proposition:13
+				EADBFBAD  lemma:supplements2
+				EAFBDDBF  lemma:ABCequalsCBA
+				EAFBDBAD  lemma:equalanglestransitive
+				ANEAEBDBCD+EAFBDBAD
+				ANEAFBDBAD+EAEBDBCD
+				qedcase
+		ANEAFBDBAD+EAEBDBCD  cases
+		qedcase
+ANEAFBDBAD+EAEBDBCD  cases

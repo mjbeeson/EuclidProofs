@@ -3811,6 +3811,35 @@ new Theorem("proposition", "III.30",
 					),
 				"XUV"
 				),
+// III.31 itself is covered by lemmas III.31A, III.31B, III.31C (placed before III.26);
+// its remaining parts, about the angles of segments (mixed angles), are not formalized.
+new Theorem("lemma", "III.32A",
+// A circle lies on the same side of a tangent as its center (used by Euclid in III.32 without proof).
+				array("CIJGPQ",
+					  "TAEFJB",     // line EF touches J at B
+					  "ONDJ",
+					  "NEDB"
+					),
+				array("SSDGEF")
+				),
+new Theorem("proposition", "III.32",
+// If a straight line touch a circle, and from the point of contact a straight line be drawn
+// across, cutting the circle, the angles which it makes with the tangent will be equal to
+// the angles in the alternate segments of the circle.
+				array("CIJGPQ",
+					  "TAEFJB",     // line EF touches J at B
+					  "BEEBF",
+					  "ONDJ",
+					  "NEDB",       // BD is drawn across
+					  "ONAJ",
+					  "OSABDF",     // segment BAD is alternate to angle FBD
+					  "ONCJ",
+					  "OSCBDE"      // segment BCD is alternate to angle EBD
+					),
+				array("EAFBDBAD",
+					  "EAEBDBCD"
+					)
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
