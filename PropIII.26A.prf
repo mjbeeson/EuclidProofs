@@ -1,0 +1,109 @@
+CIJGPQ
+CIMHPQ
+ONBJ
+ONCJ
+ONKJ
+ONEM
+ONFM
+ONLM
+OSGBCK
+OSHEFL
+EABGCEHF
+NCEHF  lemma:equalanglesNC
+EAEHFBGC  lemma:equalanglessymmetric
+NCBGC  lemma:equalanglesNC
+NEBC  lemma:NCdistinct
+NEEF  lemma:NCdistinct
+EEGBPQ  axiom:circle-center-radius
+EEGCPQ  axiom:circle-center-radius
+EEHEPQ  axiom:circle-center-radius
+EEHFPQ  axiom:circle-center-radius
+EEPQHE  lemma:congruencesymmetric
+EEGBHE  lemma:congruencetransitive
+EEPQHF  lemma:congruencesymmetric
+EEGCHF  lemma:congruencetransitive
+EEBCEF  proposition:04
+ANBEBNC+EENBNC  proposition:10
+BEBNC
+ICNJ  proposition:III.02
+EQBB  cn:equalityreflexive
+COBCB  defn:collinear
+COBNC  defn:collinear
+COBCN  lemma:collinearorder
+NEBN  lemma:betweennotequal
+NCBCG  lemma:NCorder
+NCBNG  lemma:NChelper
+NENG  lemma:NCdistinct
+NEGN  lemma:inequalitysymmetric
+ANBEGNZ+EENZGN  lemma:extension
+BEGNZ
+NENZ  lemma:betweennotequal
+NEZN  lemma:inequalitysymmetric
+ANCOZNI+BEZNA+ONIJ+ONAJ+BEINA  postulate:line-circle
+BEZNA
+ONAJ
+BEZNG  axiom:betweennesssymmetry
+RANGA  defn:ray
+SSGGBC  lemma:samesidereflexive
+SSGABC  lemma:sameside2
+DABGCBAC  lemma:III.20D
+ANBEESF+EESESF  proposition:10
+BEESF
+ICSM  proposition:III.02
+EQEE  cn:equalityreflexive
+COEFE  defn:collinear
+COESF  defn:collinear
+COEFS  lemma:collinearorder
+NEES  lemma:betweennotequal
+NCEFH  lemma:NCorder
+NCESH  lemma:NChelper
+NESH  lemma:NCdistinct
+NEHS  lemma:inequalitysymmetric
+ANBEHSW+EESWHS  lemma:extension
+BEHSW
+NESW  lemma:betweennotequal
+NEWS  lemma:inequalitysymmetric
+ANCOWSU+BEWSD+ONUM+ONDM+BEUSD  postulate:line-circle
+BEWSD
+ONDM
+BEWSH  axiom:betweennesssymmetry
+RASHD  defn:ray
+SSHHEF  lemma:samesidereflexive
+SSHDEF  lemma:sameside2
+DAEHFEDF  lemma:III.20D
+ASBACBACBGC  lemma:doublesum2
+ASBACBACEHF  lemma:angleaddition2
+DAEHFBAC  lemma:doublesum
+EAEDFBAC  lemma:anglebisectorunique
+EABACEDF  lemma:equalanglessymmetric
+SSAGBC  lemma:samesidesymmetric
+OSABCK  lemma:planeseparation
+ANBEAXK+COBCX+NCBCA  defn:oppositeside
+BEAXK
+COBCX
+NCBCA
+ICXJ  proposition:III.02
+NEGB  lemma:centernotoncircle
+NEPQ  axiom:nocollapse
+BEBXC  lemma:III.02converse
+CRBCAK  defn:cross
+NCBAC  lemma:NCorder
+NEBA  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+RTBACBKC  proposition:III.22
+SSDHEF  lemma:samesidesymmetric
+OSDEFL  lemma:planeseparation
+ANBEDYL+COEFY+NCEFD  defn:oppositeside
+BEDYL
+COEFY
+NCEFD
+ICYM  proposition:III.02
+BEEYF  lemma:III.02converse
+CREFDL  defn:cross
+NCEDF  lemma:NCorder
+NEED  lemma:NCdistinct
+NEDF  lemma:NCdistinct
+RTEDFELF  proposition:III.22
+EABKCELF  lemma:supplements2
+EEPQPQ  cn:congruencereflexive
+ESBKCELF  defn:equalsegments

@@ -1,0 +1,84 @@
+CIJGPQ
+ONAJ
+ONBJ
+ONCJ
+BEBGC
+NEAB
+NEAC
+EEGBGA  lemma:radiiequal
+EEGCGA  lemma:radiiequal
+EEGBGC  lemma:radiiequal
+NEBG  lemma:betweennotequal
+NEBC  lemma:betweennotequal
+NEBA  lemma:inequalitysymmetric
+NECA  lemma:inequalitysymmetric
+NCBCA  lemma:circleNC
+EQBB  cn:equalityreflexive
+COBCB  defn:collinear
+COBGC  defn:collinear
+COBCG  lemma:collinearorder
+NCBGA  lemma:NChelper
+NCGBA  lemma:NCorder
+TRGBA  defn:triangle
+ISGBA  defn:isosceles
+EAGBAGAB  proposition:05
+EAGABGBA  lemma:equalanglessymmetric
+ORBEBCG|EQCG|BEBGC
+RABGC  lemma:ray4
+EQAA  cn:equalityreflexive
+ORBEBAA|EQAA|BEBAA
+RABAA  lemma:ray4
+EAGABCBA  lemma:equalangleshelper
+NCBAG  lemma:NCorder
+EABAGGAB  lemma:ABCequalsCBA
+EABAGCBA  lemma:equalanglestransitive
+EQCC  cn:equalityreflexive
+COCBC  defn:collinear
+COCBG  lemma:collinearorder
+NEGC  lemma:betweennotequal
+NECG  lemma:inequalitysymmetric
+NCCBA  lemma:NCorder
+NCCGA  lemma:NChelper
+NCGCA  lemma:NCorder
+TRGCA  defn:triangle
+ISGCA  defn:isosceles
+EAGCAGAC  proposition:05
+EAGACGCA  lemma:equalanglessymmetric
+BECGB  axiom:betweennesssymmetry
+ORBECBG|EQBG|BECGB
+RACGB  lemma:ray4
+ORBECAA|EQAA|BECAA
+RACAA  lemma:ray4
+EAGACBCA  lemma:equalangleshelper
+NCGAC  lemma:NCorder
+EABAGBAG  lemma:equalanglesreflexive
+EAGACGAC  lemma:equalanglesreflexive
+ASBAGGACBAC  defn:anglesum
+ASCBABCABAC  lemma:anglesumrespectscongruence
+EABCAACB  lemma:ABCequalsCBA
+EACBACBA  lemma:equalanglesreflexive
+ASCBAACBBAC  lemma:anglesumrespectscongruence
+ASACBCBABAC  lemma:anglesumcommutative
+ANBEBAF+EEAFBA  lemma:extension
+BEBAF
+EEAFBA
+TRCBA  defn:triangle
+ASACBCBACAF  proposition:32
+NCACB  lemma:NCorder
+EAACBACB  lemma:equalanglesreflexive
+EABACCAF  lemma:angleaddition
+COBAF  defn:collinear
+COBAA  defn:collinear
+NCBAC  lemma:NCorder
+NEAF  lemma:betweennotequal
+NCAFC  lemma:NChelper
+NCCAF  lemma:NCorder
+EACAFFAC  lemma:ABCequalsCBA
+EABACFAC  lemma:equalanglestransitive
+EEBAAF  lemma:congruencesymmetric
+EEABAF  lemma:congruenceflip
+EEFABA  lemma:congruenceflip
+EEBAFA  lemma:congruencesymmetric
+EEACAC  cn:congruencereflexive
+EEBCFC  proposition:04
+RRBAC  defn:rightangle

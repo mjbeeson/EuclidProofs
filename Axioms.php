@@ -3594,6 +3594,57 @@ new Theorem("proposition", "III.24",
 				 	),
 				array("ESABCDEF")   // equal segments
 				),
+// new Theorem("proposition", "III.25",    skipped because in our formalization it becomes trivial
+// as a segment can only be given by specifying its circle.
+
+new Theorem("proposition", "III.31",
+// In a circle the angle in the semicircle is right.  Only this part of III.31 is
+// formalized here; it is placed before III.26, whose proof needs it.
+// Euclid's proof uses only Book I (I.5, I.32, and the definition of right angle).
+				array("CIJGPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "BEBGC",    // BC is a diameter
+					  "NEAB",
+					  "NEAC"
+					),
+				array("RRBAC")
+				),
+new Theorem("proposition", "III.26A",
+// In equal circles, equal angles at the centers stand on equal circumferences.
+				array("CIJGPQ",
+					  "CIMHPQ",   // same radius as J
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "OSGBCK",   // arc BKC lies inside angle BGC
+					  "OSHEFL",
+					  "EABGCEHF"
+					),
+				array("ESBKCELF")
+				),
+new Theorem("proposition", "III.26B",
+// In equal circles, equal angles at the circumferences stand on equal circumferences.
+				array("CIJGPQ",
+					  "CIMHPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONKJ",
+					  "ONDM",
+					  "ONEM",
+					  "ONFM",
+					  "ONLM",
+					  "OSABCK",   // angle BAC stands on arc BKC
+					  "OSDEFL",
+					  "EABACEDF"
+					),
+				array("ESBKCELF")
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",

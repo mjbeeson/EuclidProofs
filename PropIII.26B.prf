@@ -1,0 +1,337 @@
+CIJGPQ
+CIMHPQ
+ONAJ
+ONBJ
+ONCJ
+ONKJ
+ONDM
+ONEM
+ONFM
+ONLM
+OSABCK
+OSDEFL
+EABACEDF
+NCEDF  lemma:equalanglesNC
+EAEDFBAC  lemma:equalanglessymmetric
+NCBAC  lemma:equalanglesNC
+NEBA  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+NEBC  lemma:NCdistinct
+NEED  lemma:NCdistinct
+NEDF  lemma:NCdistinct
+NEEF  lemma:NCdistinct
+NEGB  lemma:centernotoncircle
+NEHE  lemma:centernotoncircle
+EEGBPQ  axiom:circle-center-radius
+EEGCPQ  axiom:circle-center-radius
+EEHEPQ  axiom:circle-center-radius
+EEHFPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+EEPQHE  lemma:congruencesymmetric
+EEGBHE  lemma:congruencetransitive
+EEPQHF  lemma:congruencesymmetric
+EEGCHF  lemma:congruencetransitive
+NEAB  lemma:inequalitysymmetric
+NEDE  lemma:inequalitysymmetric
+OSKBCA  lemma:oppositesidesymmetric
+ANBEKqA+COBCq+NCBCK  defn:oppositeside
+NCBCK
+NEKB  lemma:NCdistinct
+NEKC  lemma:NCdistinct
+OSLEFD  lemma:oppositesidesymmetric
+ANBELpD+COEFp+NCEFL  defn:oppositeside
+NCEFL
+NELE  lemma:NCdistinct
+NELF  lemma:NCdistinct
+ANBEAXK+COBCX+NCBCA  defn:oppositeside
+BEAXK
+COBCX
+NCBCA
+ICXJ  proposition:III.02
+BEBXC  lemma:III.02converse
+CRBCAK  defn:cross
+RTBACBKC  proposition:III.22
+ANBEDYL+COEFY+NCEFD  defn:oppositeside
+BEDYL
+COEFY
+NCEFD
+ICYM  proposition:III.02
+BEEYF  lemma:III.02converse
+CREFDL  defn:cross
+RTEDFELF  proposition:III.22
+EABKCELF  lemma:supplements2
+NCELF  lemma:equalanglesNC
+EAELFBKC  lemma:equalanglessymmetric
+NCBKC  lemma:equalanglesNC
+cases ORDABGCBAC|DABGCBKC|BEBGC:COBCG|NOCOBCG
+	case 1:COBCG
+		EQGG  cn:equalityreflexive
+		OREQGG|LTGGPQ
+		ICGJ  defn:inside
+		BEBGC  lemma:III.02converse
+		ORDABGCBAC|DABGCBKC|BEBGC
+		qedcase
+	case 2:NOCOBCG
+		COBCG  assumption
+			NOCOBCG
+		NCBCG  reductio
+		NEGA  lemma:centernotoncircle
+		ORSSGABC|OSGBCA  lemma:twosides
+		cases ORDABGCBAC|DABGCBKC|BEBGC:SSGABC|OSGBCA
+			case 1:SSGABC
+				DABGCBAC  lemma:III.20D
+				ORDABGCBAC|DABGCBKC|BEBGC
+				qedcase
+			case 2:OSGBCA
+				ANBEBNC+EENBNC  proposition:10
+				BEBNC
+				ICNJ  proposition:III.02
+				EQBB  cn:equalityreflexive
+				COBCB  defn:collinear
+				COBNC  defn:collinear
+				COBCN  lemma:collinearorder
+				NEBN  lemma:betweennotequal
+				NCBNG  lemma:NChelper
+				NENG  lemma:NCdistinct
+				NEGN  lemma:inequalitysymmetric
+				ANBEGNZ+EENZGN  lemma:extension
+				BEGNZ
+				NENZ  lemma:betweennotequal
+				NEZN  lemma:inequalitysymmetric
+				ANCOZNI+BEZNV+ONIJ+ONVJ+BEINV  postulate:line-circle
+				BEZNV
+				ONVJ
+				BEZNG  axiom:betweennesssymmetry
+				RANGV  defn:ray
+				SSGGBC  lemma:samesidereflexive
+				SSGVBC  lemma:sameside2
+				DABGCBVC  lemma:III.20D
+				SSVGBC  lemma:samesidesymmetric
+				OSVBCA  lemma:planeseparation
+				OSABCV  lemma:oppositesidesymmetric
+				ANBEARV+COBCR+NCBCA  defn:oppositeside
+				BEARV
+				COBCR
+				ICRJ  proposition:III.02
+				BEBRC  lemma:III.02converse
+				CRBCAV  defn:cross
+				RTBACBVC  proposition:III.22
+				EABACBAC  lemma:equalanglesreflexive
+				EABVCBKC  lemma:supplements2
+				ASBVCBVCBGC  lemma:doublesum2
+				ASBKCBKCBGC  lemma:anglesumrespectscongruence
+				DABGCBKC  lemma:doublesum
+				ORDABGCBAC|DABGCBKC|BEBGC
+				qedcase
+		ORDABGCBAC|DABGCBKC|BEBGC  cases
+		qedcase
+ORDABGCBAC|DABGCBKC|BEBGC  cases
+cases ORDAEHFEDF|DAEHFELF|BEEHF:COEFH|NOCOEFH
+	case 1:COEFH
+		EQHH  cn:equalityreflexive
+		OREQHH|LTHHPQ
+		ICHM  defn:inside
+		BEEHF  lemma:III.02converse
+		ORDAEHFEDF|DAEHFELF|BEEHF
+		qedcase
+	case 2:NOCOEFH
+		COEFH  assumption
+			NOCOEFH
+		NCEFH  reductio
+		NEHD  lemma:centernotoncircle
+		ORSSHDEF|OSHEFD  lemma:twosides
+		cases ORDAEHFEDF|DAEHFELF|BEEHF:SSHDEF|OSHEFD
+			case 1:SSHDEF
+				DAEHFEDF  lemma:III.20D
+				ORDAEHFEDF|DAEHFELF|BEEHF
+				qedcase
+			case 2:OSHEFD
+				ANBEESF+EESESF  proposition:10
+				BEESF
+				ICSM  proposition:III.02
+				EQEE  cn:equalityreflexive
+				COEFE  defn:collinear
+				COESF  defn:collinear
+				COEFS  lemma:collinearorder
+				NEES  lemma:betweennotequal
+				NCESH  lemma:NChelper
+				NESH  lemma:NCdistinct
+				NEHS  lemma:inequalitysymmetric
+				ANBEHST+EESTHS  lemma:extension
+				BEHST
+				NEST  lemma:betweennotequal
+				NETS  lemma:inequalitysymmetric
+				ANCOTSU+BETSW+ONUM+ONWM+BEUSW  postulate:line-circle
+				BETSW
+				ONWM
+				BETSH  axiom:betweennesssymmetry
+				RASHW  defn:ray
+				SSHHEF  lemma:samesidereflexive
+				SSHWEF  lemma:sameside2
+				DAEHFEWF  lemma:III.20D
+				SSWHEF  lemma:samesidesymmetric
+				OSWEFD  lemma:planeseparation
+				OSDEFW  lemma:oppositesidesymmetric
+				ANBEDOW+COEFO+NCEFD  defn:oppositeside
+				BEDOW
+				COEFO
+				ICOM  proposition:III.02
+				BEEOF  lemma:III.02converse
+				CREFDW  defn:cross
+				RTEDFEWF  proposition:III.22
+				EAEDFEDF  lemma:equalanglesreflexive
+				EAEWFELF  lemma:supplements2
+				ASEWFEWFEHF  lemma:doublesum2
+				ASELFELFEHF  lemma:anglesumrespectscongruence
+				DAEHFELF  lemma:doublesum
+				ORDAEHFEDF|DAEHFELF|BEEHF
+				qedcase
+		ORDAEHFEDF|DAEHFELF|BEEHF  cases
+		qedcase
+ORDAEHFEDF|DAEHFELF|BEEHF  cases
+cases EEBCEF:DABGCBAC|DABGCBKC|BEBGC
+	case 1:DABGCBAC
+		cases EEBCEF:DAEHFEDF|DAEHFELF|BEEHF
+			case 1:DAEHFEDF
+				ASBACBACBGC  lemma:doublesum2
+				ASEDFEDFEHF  lemma:doublesum2
+				EABGCEHF  lemma:angleaddition
+				EEBCEF  proposition:04
+				qedcase
+			case 2:DAEHFELF
+				NOEEBCEF  assumption
+					ASBACBACBGC  lemma:doublesum2
+					EABACBAC  lemma:equalanglesreflexive
+					ACBAC  lemma:halfangleisacute
+					ANRRstu+AOBACstu  defn:acute
+					RRstu
+					AOBACstu
+					AOEDFstu  lemma:angleorderrespectscongruence2
+					ACEDF  defn:acute
+					ASELFELFEHF  lemma:doublesum2
+					EAELFELF  lemma:equalanglesreflexive
+					ACELF  lemma:halfangleisacute
+					ASEDFELFxyz  lemma:acuteplusacute
+					AOELFELF  lemma:fivehelper
+					NOAOELFELF  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+			case 3:BEEHF
+				NOEEBCEF  assumption
+					ASBACBACBGC  lemma:doublesum2
+					EABACBAC  lemma:equalanglesreflexive
+					ACBAC  lemma:halfangleisacute
+					ANRRstu+AOBACstu  defn:acute
+					RRstu
+					AOBACstu
+					AOEDFstu  lemma:angleorderrespectscongruence2
+					ACEDF  defn:acute
+					RREDF  proposition:III.31
+					ANRRghi+AOEDFghi  defn:acute
+					RRghi
+					AOEDFghi
+					EAEDFghi  lemma:Euclid4
+					AOEDFEDF  lemma:angleorderrespectscongruence
+					NOAOEDFEDF  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+		EEBCEF  cases
+		qedcase
+	case 2:DABGCBKC
+		cases EEBCEF:DAEHFEDF|DAEHFELF|BEEHF
+			case 1:DAEHFEDF
+				NOEEBCEF  assumption
+					ASBKCBKCBGC  lemma:doublesum2
+					EABKCBKC  lemma:equalanglesreflexive
+					ACBKC  lemma:halfangleisacute
+					EAELFBKC  lemma:equalanglessymmetric
+					ANRRstu+AOBKCstu  defn:acute
+					RRstu
+					AOBKCstu
+					AOELFstu  lemma:angleorderrespectscongruence2
+					ACELF  defn:acute
+					ASEDFEDFEHF  lemma:doublesum2
+					EAEDFEDF  lemma:equalanglesreflexive
+					ACEDF  lemma:halfangleisacute
+					ASEDFELFxyz  lemma:acuteplusacute
+					AOELFELF  lemma:fivehelper
+					NOAOELFELF  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+			case 2:DAEHFELF
+				ASBKCBKCBGC  lemma:doublesum2
+				ASELFELFEHF  lemma:doublesum2
+				EABGCEHF  lemma:angleaddition
+				EEBCEF  proposition:04
+				qedcase
+			case 3:BEEHF
+				NOEEBCEF  assumption
+					ASBKCBKCBGC  lemma:doublesum2
+					EABKCBKC  lemma:equalanglesreflexive
+					ACBKC  lemma:halfangleisacute
+					EAELFBKC  lemma:equalanglessymmetric
+					ANRRstu+AOBKCstu  defn:acute
+					RRstu
+					AOBKCstu
+					AOELFstu  lemma:angleorderrespectscongruence2
+					ACELF  defn:acute
+					RRELF  proposition:III.31
+					ANRRghi+AOELFghi  defn:acute
+					RRghi
+					AOELFghi
+					EAELFghi  lemma:Euclid4
+					AOELFELF  lemma:angleorderrespectscongruence
+					NOAOELFELF  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+		EEBCEF  cases
+		qedcase
+	case 3:BEBGC
+		cases EEBCEF:DAEHFEDF|DAEHFELF|BEEHF
+			case 1:DAEHFEDF
+				NOEEBCEF  assumption
+					ASEDFEDFEHF  lemma:doublesum2
+					EAEDFEDF  lemma:equalanglesreflexive
+					ACEDF  lemma:halfangleisacute
+					ANRRstu+AOEDFstu  defn:acute
+					RRstu
+					AOEDFstu
+					AOBACstu  lemma:angleorderrespectscongruence2
+					ACBAC  defn:acute
+					RRBAC  proposition:III.31
+					ANRRghi+AOBACghi  defn:acute
+					RRghi
+					AOBACghi
+					EABACghi  lemma:Euclid4
+					AOBACBAC  lemma:angleorderrespectscongruence
+					NOAOBACBAC  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+			case 2:DAEHFELF
+				NOEEBCEF  assumption
+					ASELFELFEHF  lemma:doublesum2
+					EAELFELF  lemma:equalanglesreflexive
+					ACELF  lemma:halfangleisacute
+					ANRRstu+AOELFstu  defn:acute
+					RRstu
+					AOELFstu
+					AOBKCstu  lemma:angleorderrespectscongruence2
+					ACBKC  defn:acute
+					RRBKC  proposition:III.31
+					ANRRghi+AOBKCghi  defn:acute
+					RRghi
+					AOBKCghi
+					EABKCghi  lemma:Euclid4
+					AOBKCBKC  lemma:angleorderrespectscongruence
+					NOAOBKCBKC  lemma:angletrichotomy
+				EEBCEF  reductio
+				qedcase
+			case 3:BEEHF
+				EEBGEH  lemma:congruenceflip
+				EEBCEF  cn:sumofparts
+				qedcase
+		EEBCEF  cases
+		qedcase
+EEBCEF  cases
+EEPQPQ  cn:congruencereflexive
+ESBKCELF  defn:equalsegments
