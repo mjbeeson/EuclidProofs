@@ -1,0 +1,60 @@
+CIJGPQ
+ONBJ
+BEEBF
+RREBG
+EEGBPQ  axiom:circle-center-radius
+NEGB  lemma:centernotoncircle
+NEPQ  axiom:nocollapse
+EEPQGB  lemma:congruencesymmetric
+COEBF  defn:collinear
+COEFB  lemma:collinearorder
+COFEB  lemma:collinearorder
+NEEF  lemma:betweennotequal
+NEFE  lemma:inequalitysymmetric
+LCEFJ  assumption
+	ANCIJcpq+COEFx+COEFy+COEFz+CAxyJz  defn:linecutscircle
+	COEFx
+	CAxyJz
+	ANCIJcpq+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
+	ICxJ
+	cases NOLCEFJ:EQxB|NExB
+		case 1:EQxB
+			LCEFJ  assumption
+				EQBx  lemma:equalitysymmetric
+				ICBJ  cn:equalitysub
+				NOONBJ  lemma:insidenoton
+				ONBJ
+			NOLCEFJ  reductio
+			qedcase
+		case 2:NExB
+			COFEx  lemma:collinearorder
+			COEBx  lemma:collinear4
+			RRxBG  lemma:collinearright
+			LTBGxG  lemma:legsmallerhypotenuse
+			OREQxG|LTGxPQ  lemma:insidecircle
+			cases NOLCEFJ:EQxG|LTGxPQ
+				case 1:EQxG
+					LCEFJ  assumption
+						NCxBG  lemma:rightangleNC
+						NExG  lemma:NCdistinct
+						EQxG
+					NOLCEFJ  reductio
+					qedcase
+				case 2:LTGxPQ
+					LCEFJ  assumption
+						EEBGGB  cn:equalityreverse
+						LTGBxG  lemma:lessthancongruence2
+						EExGGx  cn:equalityreverse
+						LTGBGx  lemma:lessthancongruence
+						LTGBPQ  lemma:lessthantransitive
+						LTGBGB  lemma:lessthancongruence
+						NOLTGBGB  lemma:trichotomy2
+					NOLCEFJ  reductio
+					qedcase
+			NOLCEFJ  cases
+			qedcase
+	NOLCEFJ  cases
+NOLCEFJ  reductio
+EQFF  cn:equalityreflexive
+COEFF  defn:collinear
+TAEFJB  defn:tangentline

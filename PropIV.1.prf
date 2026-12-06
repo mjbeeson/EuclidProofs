@@ -1,0 +1,56 @@
+CIJGPQ
+ONBJ
+ONCJ
+BEBGC
+NEKL
+NOLTBCKL
+NEBC  lemma:betweennotequal
+NECB  lemma:inequalitysymmetric
+cases ANONXJ+EECXKL:LTKLBC|NOLTKLBC
+	case 1:LTKLBC
+		EEBCCB  cn:equalityreverse
+		LTKLCB  lemma:lessthancongruence
+		ANBECEB+EECEKL  defn:lessthan
+		BECEB
+		EECEKL
+		NECE  lemma:betweennotequal
+		CIHCCE  postulate:Euclid3
+		EECECE  cn:congruencereflexive
+		ONEH  defn:on
+		ICEJ  proposition:III.02
+		ANBEBCF+EECFCE  lemma:extension
+		BEBCF
+		EECFCE
+		ONFH  defn:on
+		NEGB  lemma:centernotoncircle
+		EEGBPQ  axiom:circle-center-radius
+		NEPQ  axiom:nocollapse
+		EQGG  cn:equalityreflexive
+		OREQGG|LTGGPQ
+		ICGJ  defn:inside
+		BEGCF  lemma:3.6a
+		OCFJ  lemma:insideoutside
+		ANONXJ+ONXH  postulate:circle-circle
+		ONXJ
+		ONXH
+		EECXCE  axiom:circle-center-radius
+		EECXKL  lemma:congruencetransitive
+		ANONXJ+EECXKL
+		qedcase
+	case 2:NOLTKLBC
+		EEBCKL  lemma:trichotomy1
+		EECBKL  lemma:congruenceflip
+		ANRACBX+EECXCB  lemma:layoff
+		RACBX
+		EECXCB
+		EQBB  cn:equalityreflexive
+		ORBECBB|EQBB|BECBB
+		RACBB  lemma:ray4
+		EECBCB  cn:congruencereflexive
+		EQXB  lemma:layoffunique
+		EQBX  lemma:equalitysymmetric
+		ONXJ  cn:equalitysub
+		EECXKL  lemma:congruencetransitive
+		ANONXJ+EECXKL
+		qedcase
+ANONXJ+EECXKL  cases

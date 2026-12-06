@@ -3273,6 +3273,16 @@ new Theorem("lemma","III.16B",
 			),
 			array("ICGJ")  // G is inside the circle
 	),	
+new Theorem("lemma","III.16C",
+// Porism to III.16: the straight line drawn at right angles to the diameter of a circle
+// from its extremity touches the circle.
+			array("CIJGPQ",
+				  "ONBJ",
+				  "BEEBF",
+				  "RREBG"     // EF is at right angles to the radius GB at B
+				 ),
+			array("TAEFJB")  // line EF touches J at B
+	),
 new Theorem("lemma","III.17",
 // From a given point [outside a given circle] to draw a straight line touching a given circle.
 			array("CIJEPQ",
@@ -3864,6 +3874,21 @@ new Theorem("proposition", "III.34",
 					  "EABXYKLN"    // the segment BXY admits the angle KLN
 					),
 				"XY"
+				),
+new Theorem("proposition", "IV.1",
+// Into a given circle to fit a straight line equal to a given straight line
+// which is not greater than the diameter of the circle.
+				array("CIJGPQ",
+					  "ONBJ",
+					  "ONCJ",
+					  "BEBGC",      // BC is a diameter
+					  "NEKL",
+					  "NOLTBCKL"    // KL is not greater than the diameter
+					),
+				array("ONXJ",
+					  "EECXKL"      // the chord CX is equal to KL
+					),
+				"X"
 				),
 /*
 
