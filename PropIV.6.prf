@@ -1,0 +1,73 @@
+CIJEPQ
+ONAJ
+NEEA  lemma:centernotoncircle
+NEAE  lemma:inequalitysymmetric
+EEEAPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+EQEE  cn:equalityreflexive
+OREQEE|LTEEPQ
+ICEJ  defn:inside
+ANCOAEa+BEAEC+ONaJ+ONCJ+BEaEC  postulate:line-circle
+BEAEC
+ONCJ
+RRAEt  proposition:11
+NCAEt  lemma:rightangleNC
+NEEt  lemma:NCdistinct
+NEtE  lemma:inequalitysymmetric
+ANCOtEB+BEtED+ONBJ+ONDJ+BEBED  postulate:line-circle
+COtEB
+BEtED
+ONBJ
+ONDJ
+BEBED
+EEEBPQ  axiom:circle-center-radius
+NEEB  lemma:centernotoncircle
+NEBE  lemma:inequalitysymmetric
+RRtEA  lemma:8.2
+RRBEA  lemma:collinearright
+RRAEB  lemma:8.2
+COAEC  defn:collinear
+NEEC  lemma:betweennotequal
+NECE  lemma:inequalitysymmetric
+RRCEB  lemma:collinearright
+RRBEC  lemma:8.2
+COBED  defn:collinear
+NEED  lemma:betweennotequal
+NEDE  lemma:inequalitysymmetric
+RRDEC  lemma:collinearright
+RRCED  lemma:8.2
+RRDEA  lemma:collinearright
+EEEAEB  lemma:radiiequal
+EEEBEC  lemma:radiiequal
+EEECED  lemma:radiiequal
+EEEDEA  lemma:radiiequal
+EEEAEC  lemma:radiiequal
+EEEBED  lemma:radiiequal
+EAAEBBEC  lemma:Euclid4
+EEABBC  proposition:04
+EAAEBCED  lemma:Euclid4
+EEABCD  proposition:04
+EAAEBDEA  lemma:Euclid4
+EEEAED  lemma:radiiequal
+EEEBEA  lemma:radiiequal
+EEABDA  proposition:04
+NCAEB  lemma:rightangleNC
+NEAB  lemma:NCdistinct
+NEBA  lemma:inequalitysymmetric
+NCDEA  lemma:rightangleNC
+NEDA  lemma:NCdistinct
+NEAD  lemma:inequalitysymmetric
+RRBAD  lemma:III.31A
+RRDAB  lemma:8.2
+NCBEC  lemma:rightangleNC
+NEBC  lemma:NCdistinct
+RRABC  lemma:III.31A
+NCCED  lemma:rightangleNC
+NECD  lemma:NCdistinct
+NECB  lemma:inequalitysymmetric
+RRBCD  lemma:III.31A
+NEDC  lemma:inequalitysymmetric
+BECEA  axiom:betweennesssymmetry
+RRCDA  lemma:III.31A
+SQABCD  defn:square
+ANONBJ+ONCJ+ONDJ+SQABCD

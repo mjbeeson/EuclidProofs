@@ -3996,6 +3996,18 @@ new Theorem("proposition", "IV.4",
 					),
 				"JDEFG"
 				),
+new Theorem("proposition", "IV.6",
+// In a given circle to inscribe a square.
+				array("CIJEPQ",
+					  "ONAJ"
+					),
+				array("ONBJ",
+					  "ONCJ",
+					  "ONDJ",
+					  "SQABCD"
+					),
+				"BCD"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
