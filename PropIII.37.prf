@@ -1,0 +1,131 @@
+CIJFPQ
+ONAJ
+ONCJ
+ONBJ
+BEACD
+REabcd
+EEabAD
+EEbcDC
+SQefgh
+EEefDB
+EFabcdefgh
+EEFAPQ  axiom:circle-center-radius
+NEFA  lemma:centernotoncircle
+NEPQ  axiom:nocollapse
+EEFBPQ  axiom:circle-center-radius
+NEFB  lemma:centernotoncircle
+BEADC  assumption
+ BEDCD  lemma:3.6a
+ NOBEDCD  axiom:betweennessidentity
+NOBEADC  reductio
+NEAC  lemma:betweennotequal
+NECD  lemma:betweennotequal
+NEAD  lemma:betweennotequal
+NEDA  lemma:inequalitysymmetric
+NEDC  lemma:inequalitysymmetric
+COACD  defn:collinear
+LTPQFD  lemma:outsidesecant
+ANBEFxD+EEFxPQ  defn:lessthan
+BEFxD
+EEFxPQ
+OCDJ  defn:outside
+TADEJE  lemma:III.17
+ANCIJKLM+ONEJ+BEDEN+NOLCDNJ+CODEN+NEDE  defn:tangentline
+ONEJ
+NEDE
+EEFEPQ  axiom:circle-center-radius
+ANELDEz+TRDEz  proposition:01
+TRDEz
+NCDEz  defn:triangle
+ANSQDEkl+OSlDEz+PGDEkl  proposition:46
+SQDEkl
+EEDEDE  cn:congruencereflexive
+EFabcdDEkl  proposition:III.36
+EFDEklabcd  axiom:EFsymmetric
+EFDEklefgh  axiom:EFtransitive
+EEDEef  proposition:48A
+EEefDB
+EEDEDB  lemma:congruencetransitive
+PAFEDEE  lemma:III.18
+ANCOFEE+CODEE+CODER+RRREF  defn:perpat
+CODER
+RRREF
+COEDR  lemma:collinearorder
+CORED  lemma:collinearorder
+NCREF  lemma:rightangleNC
+NERE  lemma:NCdistinct
+NEED  lemma:inequalitysymmetric
+RRDEF  lemma:collinearright
+RRFED  lemma:8.2
+NCFED  lemma:rightangleNC
+NCEFD  lemma:NCorder
+TREFD  defn:triangle
+ANNEPQ+NEFD  lemma:lessthannotequal
+NEFD
+EQBD  assumption
+ EEFDPQ  cn:equalitysub
+ LTPQPQ  lemma:lessthancongruence
+ NOLTPQPQ  lemma:trichotomy2
+NOEQBD  reductio
+NEBD  defn:unequal
+BEFBD  assumption
+ TGFEEDFD  proposition:20
+ ANBEFEy+EEEyED+LTFDFy  defn:togethergreater
+ BEFEy
+ EEEyED
+ LTFDFy
+ EEPQFB  lemma:congruencesymmetric
+ EEFEFB  lemma:congruencetransitive
+ EEEDDB  lemma:congruenceflip
+ EEDBBD  cn:equalityreverse
+ EEEDBD  lemma:congruencetransitive
+ EEEyBD  lemma:congruencetransitive
+ EEFyFD  cn:sumofparts
+ LTFDFD  lemma:lessthancongruence
+ NOLTFDFD  lemma:trichotomy2
+NOBEFBD  reductio
+BEFDB  assumption
+ EEFDFD  cn:congruencereflexive
+ LTFDFB  defn:lessthan
+ EEPQFB  lemma:congruencesymmetric
+ LTFBFD  lemma:lessthancongruence2
+ LTFBFB  lemma:lessthantransitive
+ NOLTFBFB  lemma:trichotomy2
+NOBEFDB  reductio
+BEBFD  assumption
+ BEDFB  axiom:betweennesssymmetry
+ EEDFDF  cn:congruencereflexive
+ LTDFDB  defn:lessthan
+ ANLTFEFD+LTEDFD  lemma:legsmallerhypotenuse
+ LTEDFD
+ EEFDDF  cn:equalityreverse
+ LTEDDF  lemma:lessthancongruence
+ LTEDDB  lemma:lessthantransitive
+ EEEDDB  lemma:congruenceflip
+ LTDBDB  lemma:lessthancongruence2
+ NOLTDBDB  lemma:trichotomy2
+NOBEBFD  reductio
+NCFBD  defn:noncollinear
+NCBFD  lemma:NCorder
+TRBFD  defn:triangle
+EEPQFB  lemma:congruencesymmetric
+EEFEFB  lemma:congruencetransitive
+EEEFBF  lemma:congruenceflip
+EEEDDB  lemma:congruenceflip
+EEDBBD  cn:equalityreverse
+EEEDBD  lemma:congruencetransitive
+EEFDFD  cn:congruencereflexive
+ANEAFEDFBD+EADFEDFB+EAEDFBDF  proposition:08
+EAFEDFBD
+EAFBDFED  lemma:equalanglessymmetric
+RRFBD  lemma:equaltorightisright
+RRDBF  lemma:8.2
+NEDB  lemma:inequalitysymmetric
+ANBEDBZ+EEBZBD  lemma:extension
+BEDBZ
+TADZJB  lemma:III.16C
+ANCIJUVW+ONBJ+BEDBX+NOLCDXJ+CODZX+NEDZ  defn:tangentline
+BEDBX
+NOLCDXJ
+CODBX  defn:collinear
+TADBJB  defn:tangentline

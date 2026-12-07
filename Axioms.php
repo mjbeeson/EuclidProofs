@@ -4112,6 +4112,37 @@ new Theorem("proposition", "III.35",
 				),
 			array("EFabcdefgh")
 			),
+new Theorem("lemma", "III.36A",
+// Used for III.36: if C lies between A and D, and F is equidistant from A and C, then
+// the rectangle AD, DC together with the square on FC is equal to the square on FD.
+			array("BEACD", "EEFAFC",
+				  "REabcd", "EEabAD", "EEbcDC",
+				  "SQefgh", "EEefFC",
+				  "SQPQRS", "EEPQFD"
+				),
+			array("TWabcdefghPQRS")
+			),
+new Theorem("proposition", "III.36",
+// If a point D be taken outside a circle and from it two straight lines fall on the circle,
+// one cutting it (at A and C) and the other touching it (at B), the rectangle AD, DC
+// is equal to the square on the tangent DB.
+			array("CIJFPQ", "ONAJ", "ONCJ", "BEACD", "TADBJB",
+				  "REabcd", "EEabAD", "EEbcDC",   // rectangle AD, DC
+				  "SQefgh", "EEefDB"              // square on DB
+				),
+			array("EFabcdefgh")
+			),
+new Theorem("proposition", "III.37",
+// If a point D be taken outside a circle, and from it two straight lines fall on the circle,
+// one cutting it (at A and C) and the other falling on it (at B), and the rectangle AD, DC
+// be equal to the square on DB, then DB touches the circle.
+			array("CIJFPQ", "ONAJ", "ONCJ", "ONBJ", "BEACD",
+				  "REabcd", "EEabAD", "EEbcDC",   // rectangle AD, DC
+				  "SQefgh", "EEefDB",             // square on DB
+				  "EFabcdefgh"
+				),
+			array("TADBJB")
+			),
 new Theorem("lemma", "hypotenuseleg",
 // Right triangles with equal hypotenuses and one pair of equal legs have the other legs equal.
 // Not in Euclid; used in Book IV for the touching points of circles and triangles.

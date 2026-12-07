@@ -1,0 +1,89 @@
+CIJFPQ
+ONAJ
+ONCJ
+BEACD
+TADBJB
+REabcd
+EEabAD
+EEbcDC
+SQefgh
+EEefDB
+EEFAPQ  axiom:circle-center-radius
+EEFCPQ  axiom:circle-center-radius
+EEPQFC  lemma:congruencesymmetric
+EEFAFC  lemma:congruencetransitive
+ANCIJKLM+ONBJ+BEDBN+NOLCDNJ+CODBN+NEDB  defn:tangentline
+ONBJ
+NEDB
+EEFBPQ  axiom:circle-center-radius
+EEFBFC  lemma:congruencetransitive
+PAFBDBB  lemma:III.18
+ANCOFBB+CODBB+CODBR+RRRBF  defn:perpat
+CODBR
+RRRBF
+COBDR  lemma:collinearorder
+CORBD  lemma:collinearorder
+NCRBF  lemma:rightangleNC
+NERB  lemma:NCdistinct
+RRDBF  lemma:collinearright
+RRFBD  lemma:8.2
+NCFBD  lemma:rightangleNC
+NCBFD  lemma:NCorder
+NCBDF  lemma:NCorder
+NCFDB  lemma:NCorder
+NEFD  lemma:NCdistinct
+NEBD  lemma:NCdistinct
+NEBF  lemma:NCdistinct
+TRBFD  defn:triangle
+ANSQBFij+OSjBFD+PGBFij  proposition:46
+SQBFij
+PGBFij
+OSjBFD
+OSjFBD  lemma:oppositesideflip
+ANSQBDkl+OSlBDF+PGBDkl  proposition:46
+SQBDkl
+PGBDkl
+OSlBDF
+OSlDBF  lemma:oppositesideflip
+ANSQFDmn+OSnFDB+PGFDmn  proposition:46
+SQFDmn
+PGFDmn
+OSnFDB
+OSnDFB  lemma:oppositesideflip
+ANPGFopn+BEFoD+PGoDmp+BEnpm+EFBFijFopn+EFBDkloDmp  proposition:47
+PGFopn
+BEFoD
+PGoDmp
+BEnpm
+EFBFijFopn
+EFBDkloDmp
+EFFopnBFij  axiom:EFsymmetric
+EFoDmpBDkl  axiom:EFsymmetric
+REFDmn  lemma:squarerectangle
+ANRRnFD+RRFDm+RRDmn+RRmnF+CRFmDn  defn:rectangle
+CRFmDn
+ANBEFGm+BEDGn  defn:cross
+BEFGm
+BEDGn
+RRFDm
+NCFDm  lemma:rightangleNC
+EFFDmnFDmn  lemma:EFreflexive
+TWBFijBDklFDmn  defn:togetherwith
+EEBFFC  lemma:congruenceflip
+EEFDFD  cn:congruencereflexive
+TWabcdBFijFDmn  lemma:III.36A
+TWBFijabcdFDmn  lemma:TWcommutative
+REBFij  lemma:squarerectangle
+ANRRjBF+RRBFi+RRFij+RRijB+CRBiFj  defn:rectangle
+CRBiFj
+ANBEBHi+BEFHj  defn:cross
+BEBHi
+BEFHj
+RRBFi
+NCBFi  lemma:rightangleNC
+EFBFijBFij  lemma:EFreflexive
+EFabcdBDkl  lemma:TWcancel
+EEDBef  lemma:congruencesymmetric
+EEBDef  lemma:congruenceflip
+EFBDklefgh  lemma:squaresequal
+EFabcdefgh  axiom:EFtransitive
