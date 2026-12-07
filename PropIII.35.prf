@@ -1,0 +1,84 @@
+CIJFPQ
+ONAJ
+ONBJ
+ONCJ
+ONDJ
+BEAEC
+BEBED
+REabcd
+EEabAE
+EEbcEC
+REefgh
+EEefBE
+EEfgED
+EEFAPQ  axiom:circle-center-radius
+EEFBPQ  axiom:circle-center-radius
+EEFCPQ  axiom:circle-center-radius
+EEFDPQ  axiom:circle-center-radius
+EEPQFC  lemma:congruencesymmetric
+EEFAFC  lemma:congruencetransitive
+EEPQFD  lemma:congruencesymmetric
+EEFBFD  lemma:congruencetransitive
+EEFCFD  lemma:congruencetransitive
+NOEFabcdefgh  assumption
+ EQEF  assumption
+  EQFE  lemma:equalitysymmetric
+  EEEAPQ  cn:equalitysub
+  EEECPQ  cn:equalitysub
+  EEEBPQ  cn:equalitysub
+  EEEDPQ  cn:equalitysub
+  EEAEEA  cn:equalityreverse
+  EEabEA  lemma:congruencetransitive
+  EEabPQ  lemma:congruencetransitive
+  EEBEEB  cn:equalityreverse
+  EEefEB  lemma:congruencetransitive
+  EEefPQ  lemma:congruencetransitive
+  EEPQef  lemma:congruencesymmetric
+  EEabef  lemma:congruencetransitive
+  EEbcPQ  lemma:congruencetransitive
+  EEfgPQ  lemma:congruencetransitive
+  EEPQfg  lemma:congruencesymmetric
+  EEbcfg  lemma:congruencetransitive
+  EFabcdefgh  lemma:rectanglesequal
+  NOEFabcdefgh
+ NOEQEF  reductio
+ NEEF  defn:unequal
+ NEFE  lemma:inequalitysymmetric
+ ANELFEx+TRFEx  proposition:01
+ TRFEx
+ NCFEx  defn:triangle
+ ANSQFEij+OSjFEx+PGFEij  proposition:46
+ SQFEij
+ NEFC  lemma:centernotoncircle
+ ANELFCy+TRFCy  proposition:01
+ TRFCy
+ NCFCy  defn:triangle
+ ANSQFCkl+OSlFCy+PGFCkl  proposition:46
+ SQFCkl
+ EEFEFE  cn:congruencereflexive
+ EEFCFC  cn:congruencereflexive
+ TWabcdFEijFCkl  lemma:III.35C
+ TWefghFEijFCkl  lemma:III.35C
+ TWFEijabcdFCkl  lemma:TWcommutative
+ TWFEijefghFCkl  lemma:TWcommutative
+ REFEij  lemma:squarerectangle
+ ANRRjFE+RRFEi+RREij+RRijF+CRFiEj  defn:rectangle
+ CRFiEj
+ ANBEFGi+BEEGj  defn:cross
+ BEFGi
+ BEEGj
+ RRFEi
+ NCFEi  lemma:rightangleNC
+ EFFEijFEij  lemma:EFreflexive
+ REFCkl  lemma:squarerectangle
+ ANRRlFC+RRFCk+RRCkl+RRklF+CRFkCl  defn:rectangle
+ CRFkCl
+ ANBEFHk+BECHl  defn:cross
+ BEFHk
+ BECHl
+ RRFCk
+ NCFCk  lemma:rightangleNC
+ EFFCklFCkl  lemma:EFreflexive
+ EFabcdefgh  lemma:TWcancel
+ NOEFabcdefgh
+EFabcdefgh  reductio

@@ -1,0 +1,153 @@
+BEAGC
+EEGAGC
+BEGEC
+EEFAFC
+NEFE
+REabcd
+EEabAE
+EEbcEC
+SQefgh
+EEefFE
+SQPQRS
+EEPQFC
+NOTWabcdefghPQRS  assumption
+ EQFG  assumption
+  EEAGGC  lemma:congruenceflip
+  EEefGE  cn:equalitysub
+  EEPQGC  cn:equalitysub
+  TWabcdefghPQRS  proposition:II.5
+  NOTWabcdefghPQRS
+ NOEQFG  reductio
+ NEFG  defn:unequal
+ NEGF  lemma:inequalitysymmetric
+ EEAGCG  lemma:congruenceflip
+ EEAFCF  lemma:congruenceflip
+ RRAGF  defn:rightangle
+ COAGC  defn:collinear
+ NEGC  lemma:betweennotequal
+ NECG  lemma:inequalitysymmetric
+ RRCGF  lemma:collinearright
+ RRFGC  lemma:8.2
+ COGEC  defn:collinear
+ COCGE  lemma:collinearorder
+ NEGE  lemma:betweennotequal
+ NEEG  lemma:inequalitysymmetric
+ RREGF  lemma:collinearright
+ RRFGE  lemma:8.2
+ NCFGE  lemma:rightangleNC
+ NCFGC  lemma:rightangleNC
+ NCGFE  lemma:NCorder
+ NCGEF  lemma:NCorder
+ NCFEG  lemma:NCorder
+ NCGFC  lemma:NCorder
+ NCGCF  lemma:NCorder
+ NCFCG  lemma:NCorder
+ NEFC  lemma:NCdistinct
+ TRGFE  defn:triangle
+ TRGFC  defn:triangle
+ ANSQGFij+OSjGFE+PGGFij  proposition:46
+ SQGFij
+ PGGFij
+ OSjGFE
+ OSjFGE  lemma:oppositesideflip
+ ANSQGEkl+OSlGEF+PGGEkl  proposition:46
+ SQGEkl
+ PGGEkl
+ OSlGEF
+ OSlEGF  lemma:oppositesideflip
+ ANSQFEmn+OSnFEG+PGFEmn  proposition:46
+ SQFEmn
+ PGFEmn
+ OSnFEG
+ OSnEFG  lemma:oppositesideflip
+ ANPGFopn+BEFoE+PGoEmp+BEnpm+EFGFijFopn+EFGEkloEmp  proposition:47
+ PGFopn
+ BEFoE
+ PGoEmp
+ BEnpm
+ EFGFijFopn
+ EFGEkloEmp
+ EFFopnGFij  axiom:EFsymmetric
+ EFoEmpGEkl  axiom:EFsymmetric
+ REFEmn  lemma:squarerectangle
+ ANRRnFE+RRFEm+RREmn+RRmnF+CRFmEn  defn:rectangle
+ CRFmEn
+ ANBEFBm+BEEBn  defn:cross
+ BEFBm
+ BEEBn
+ RRFEm
+ NCFEm  lemma:rightangleNC
+ EFFEmnFEmn  lemma:EFreflexive
+ TWGFijGEklFEmn  defn:togetherwith
+ ANSQGFqr+OSrGFC+PGGFqr  proposition:46
+ SQGFqr
+ PGGFqr
+ OSrGFC
+ OSrFGC  lemma:oppositesideflip
+ ANSQGCst+OStGCF+PGGCst  proposition:46
+ SQGCst
+ PGGCst
+ OStGCF
+ OStCGF  lemma:oppositesideflip
+ ANSQFCuv+OSvFCG+PGFCuv  proposition:46
+ SQFCuv
+ PGFCuv
+ OSvFCG
+ OSvCFG  lemma:oppositesideflip
+ ANPGFwxv+BEFwC+PGwCux+BEvxu+EFGFqrFwxv+EFGCstwCux  proposition:47
+ PGFwxv
+ BEFwC
+ PGwCux
+ BEvxu
+ EFGFqrFwxv
+ EFGCstwCux
+ EFFwxvGFqr  axiom:EFsymmetric
+ EFwCuxGCst  axiom:EFsymmetric
+ REFCuv  lemma:squarerectangle
+ ANRRvFC+RRFCu+RRCuv+RRuvF+CRFuCv  defn:rectangle
+ CRFuCv
+ ANBEFDu+BECDv  defn:cross
+ BEFDu
+ BECDv
+ RRFCu
+ NCFCu  lemma:rightangleNC
+ EFFCuvFCuv  lemma:EFreflexive
+ TWGFqrGCstFCuv  defn:togetherwith
+ EEGEGE  cn:congruencereflexive
+ EEGCGC  cn:congruencereflexive
+ EEAGGC  lemma:congruenceflip
+ TWabcdGEklGCst  proposition:II.5
+ TWGEklGFijFEmn  lemma:TWcommutative
+ TWGCstGFqrFCuv  lemma:TWcommutative
+ EEGFGF  cn:congruencereflexive
+ EFGFqrGFij  lemma:squaresequal
+ REGCst  lemma:squarerectangle
+ ANRRtGC+RRGCs+RRCst+RRstG+CRGsCt  defn:rectangle
+ CRGsCt
+ ANBEGHs+BECHt  defn:cross
+ BEGHs
+ BECHt
+ RRGCs
+ NCGCs  lemma:rightangleNC
+ EFGCstGCst  lemma:EFreflexive
+ ANRRdab+RRabc+RRbcd+RRcda+CRacbd  defn:rectangle
+ CRacbd
+ ANBEaIc+BEbId  defn:cross
+ BEaIc
+ BEbId
+ RRabc
+ NCabc  lemma:rightangleNC
+ EFabcdabcd  lemma:EFreflexive
+ TWGCstGFijFCuv  lemma:TWsubstitution
+ ANTWGEklGFijUVWX+TWabcdUVWXFCuv  lemma:TWassociative
+ TWGEklGFijUVWX
+ TWabcdUVWXFCuv
+ EFUVWXFEmn  lemma:TWunique
+ TWabcdFEmnFCuv  lemma:TWsubstitution
+ EEFEef  lemma:congruencesymmetric
+ EFFEmnefgh  lemma:squaresequal
+ EEFCPQ  lemma:congruencesymmetric
+ EFFCuvPQRS  lemma:squaresequal
+ TWabcdefghPQRS  lemma:TWsubstitution
+ NOTWabcdefghPQRS
+TWabcdefghPQRS  reductio

@@ -1,0 +1,77 @@
+BEAEC
+EEFAFC
+NEFE
+REabcd
+EEabAE
+EEbcEC
+SQefgh
+EEefFE
+SQPQRS
+EEPQFC
+NEAC  lemma:betweennotequal
+ANBEAGC+EEGAGC  proposition:10
+BEAGC
+EEGAGC
+NOORBEAEG|EQEG|BEAGE  assumption
+  ANNOBEAEG+NEEG+NOBEAGE
+  NOBEAEG
+  NEEG
+  NOBEAGE
+  EQEG  axiom:connectivity
+ORBEAEG|EQEG|BEAGE  reductio
+cases TWabcdefghPQRS:BEAEG|EQEG|BEAGE
+ case 1:BEAEG
+  BECGA  axiom:betweennesssymmetry
+  EEGCGA  lemma:congruencesymmetric
+  BEGEA  axiom:betweennesssymmetry
+  EEFCFA  lemma:congruencesymmetric
+  REbcda  lemma:rectanglerotate
+  EEbcCE  lemma:congruenceflip
+  PGabcd  lemma:rectangleparallelogram
+  ANEEadbc+EEabdc+EAbaddcb+EAadccba+TCbaddcb  proposition:34
+  EEabdc
+  EEdcab  lemma:congruencesymmetric
+  EEdcAE  lemma:congruencetransitive
+  EEcdEA  lemma:congruenceflip
+  EEPQFA  lemma:congruencetransitive
+  TWbcdaefghPQRS  lemma:III.35A
+  ANRRdab+RRabc+RRbcd+RRcda+CRacbd  defn:rectangle
+  CRacbd
+  ANBEaBc+BEbBd  defn:cross
+  BEaBc
+  BEbBd
+  RRabc
+  NCabc  lemma:rightangleNC
+  EFabcdabcd  lemma:EFreflexive
+  REefgh  lemma:squarerectangle
+  ANRRhef+RRefg+RRfgh+RRghe+CRegfh  defn:rectangle
+  CRegfh
+  ANBEeDg+BEfDh  defn:cross
+  BEeDg
+  BEfDh
+  RRefg
+  NCefg  lemma:rightangleNC
+  EFefghefgh  lemma:EFreflexive
+  REPQRS  lemma:squarerectangle
+  ANRRSPQ+RRPQR+RRQRS+RRRSP+CRPRQS  defn:rectangle
+  CRPRQS
+  ANBEPHR+BEQHS  defn:cross
+  BEPHR
+  BEQHS
+  RRPQR
+  NCPQR  lemma:rightangleNC
+  EFPQRSPQRS  lemma:EFreflexive
+  EFabcdbcda  axiom:EFpermutation
+  EFbcdaabcd  axiom:EFsymmetric
+  TWabcdefghPQRS  lemma:TWsubstitution
+ qedcase
+ case 2:EQEG
+  EQGE  lemma:equalitysymmetric
+  EEEAEC  cn:equalitysub
+  TWabcdefghPQRS  lemma:III.35B
+ qedcase
+ case 3:BEAGE
+  BEGEC  lemma:3.6a
+  TWabcdefghPQRS  lemma:III.35A
+ qedcase
+TWabcdefghPQRS  cases

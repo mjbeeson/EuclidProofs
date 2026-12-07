@@ -4073,6 +4073,45 @@ new Theorem("proposition", "III.34",
 					),
 				"XY"
 				),
+new Theorem("lemma", "III.35A",
+// Used for III.35: if E lies on the chord AC between its midpoint G and C, and F is equidistant from A and C,
+// then the rectangle AE, EC together with the square on FE is equal to the square on FC.
+			array("BEAGC", "EEGAGC", "BEGEC", "EEFAFC", "NEFE",
+				  "REabcd", "EEabAE", "EEbcEC",
+				  "SQefgh", "EEefFE",
+				  "SQPQRS", "EEPQFC"
+				),
+			array("TWabcdefghPQRS")
+			),
+new Theorem("lemma", "III.35B",
+// The case of III.35A in which E is the midpoint of AC.
+			array("BEAEC", "EEEAEC", "EEFAFC", "NEFE",
+				  "REabcd", "EEabAE", "EEbcEC",
+				  "SQefgh", "EEefFE",
+				  "SQPQRS", "EEPQFC"
+				),
+			array("TWabcdefghPQRS")
+			),
+new Theorem("lemma", "III.35C",
+// For any point E of the chord AC (F equidistant from A and C, F not E):
+// the rectangle AE, EC together with the square on FE is equal to the square on FC.
+			array("BEAEC", "EEFAFC", "NEFE",
+				  "REabcd", "EEabAE", "EEbcEC",
+				  "SQefgh", "EEefFE",
+				  "SQPQRS", "EEPQFC"
+				),
+			array("TWabcdefghPQRS")
+			),
+new Theorem("proposition", "III.35",
+// If in a circle two straight lines cut one another, the rectangle contained by the segments
+// of the one is equal to the rectangle contained by the segments of the other.
+			array("CIJFPQ", "ONAJ", "ONBJ", "ONCJ", "ONDJ",
+				  "BEAEC", "BEBED",
+				  "REabcd", "EEabAE", "EEbcEC",   // rectangle AE, EC
+				  "REefgh", "EEefBE", "EEfgED"    // rectangle BE, ED
+				),
+			array("EFabcdefgh")
+			),
 new Theorem("lemma", "hypotenuseleg",
 // Right triangles with equal hypotenuses and one pair of equal legs have the other legs equal.
 // Not in Euclid; used in Book IV for the touching points of circles and triangles.

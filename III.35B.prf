@@ -1,0 +1,77 @@
+BEAEC
+EEEAEC
+EEFAFC
+NEFE
+REabcd
+EEabAE
+EEbcEC
+SQefgh
+EEefFE
+SQPQRS
+EEPQFC
+NEEF  lemma:inequalitysymmetric
+EEAECE  lemma:congruenceflip
+EEAFCF  lemma:congruenceflip
+RRAEF  defn:rightangle
+COAEC  defn:collinear
+NEEC  lemma:betweennotequal
+NECE  lemma:inequalitysymmetric
+RRCEF  lemma:collinearright
+RRFEC  lemma:8.2
+NCFEC  lemma:rightangleNC
+NCEFC  lemma:NCorder
+NCECF  lemma:NCorder
+NCFCE  lemma:NCorder
+NEFC  lemma:NCdistinct
+TREFC  defn:triangle
+ANSQEFij+OSjEFC+PGEFij  proposition:46
+SQEFij
+PGEFij
+OSjEFC
+OSjFEC  lemma:oppositesideflip
+ANSQECkl+OSlECF+PGECkl  proposition:46
+SQECkl
+PGECkl
+OSlECF
+OSlCEF  lemma:oppositesideflip
+ANSQFCmn+OSnFCE+PGFCmn  proposition:46
+SQFCmn
+PGFCmn
+OSnFCE
+OSnCFE  lemma:oppositesideflip
+ANPGFopn+BEFoC+PGoCmp+BEnpm+EFEFijFopn+EFECkloCmp  proposition:47
+PGFopn
+BEFoC
+PGoCmp
+BEnpm
+EFEFijFopn
+EFECkloCmp
+EFFopnEFij  axiom:EFsymmetric
+EFoCmpECkl  axiom:EFsymmetric
+REFCmn  lemma:squarerectangle
+ANRRnFC+RRFCm+RRCmn+RRmnF+CRFmCn  defn:rectangle
+CRFmCn
+ANBEFBm+BECBn  defn:cross
+BEFBm
+BECBn
+RRFCm
+NCFCm  lemma:rightangleNC
+EFFCmnFCmn  lemma:EFreflexive
+TWEFijECklFCmn  defn:togetherwith
+TWECklEFijFCmn  lemma:TWcommutative
+REECkl  lemma:squarerectangle
+EEAEEC  lemma:congruenceflip
+EEabEC  lemma:congruencetransitive
+EEECab  lemma:congruencesymmetric
+ANEEECkl+EEECCk+EEEClE+RRlEC+RRECk+RRCkl+RRklE  defn:square
+EEECCk
+EECkEC  lemma:congruencesymmetric
+EEECbc  lemma:congruencesymmetric
+EECkbc  lemma:congruencetransitive
+EFECklabcd  lemma:rectanglesequal
+EEFEef  lemma:congruencesymmetric
+EEEFef  lemma:congruenceflip
+EFEFijefgh  lemma:squaresequal
+EEFCPQ  lemma:congruencesymmetric
+EFFCmnPQRS  lemma:squaresequal
+TWabcdefghPQRS  lemma:TWsubstitution
