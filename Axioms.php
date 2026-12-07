@@ -122,7 +122,8 @@ function arity($f)
 	  "CC" => 2,    // circle J cuts circle K
 	  "TI" => 3,    // circle J touches circle K internally at A (J inside K)
 	  "TX" => 3,    // circles J and K touch externally at A
-	  "CL" => 5    // AB is nearer than CD to the center E
+	  "CL" => 5,    // AB is nearer than CD to the center E
+	  "TW" => 12    // ABCD together with abcd is equal to PQRS
 
 	);
   if(! key_exists($f,$arities))
@@ -870,6 +871,22 @@ $definitions = array(
 							), 
 					"XYZ"
             	),
+	// Euclid uses "together with" for figures without defining it.  We define it
+	// by application of areas (I.44-45): a parallelogram KLMN equal to PQRS is cut
+	// by HG into two parallelograms, equal to ABCD and abcd respectively.
+	new Definition("togetherwith", "TWABCDabcdPQRS",
+					"ABCD together with abcd is equal to PQRS",
+					array("PGKLMN",
+						  "BEKHL",
+						  "BENGM",
+						  "PGKHGN",
+						  "PGHLMG",
+						  "EFKHGNABCD",
+						  "EFHLMGabcd",
+						  "EFKLMNPQRS"
+						 ),
+					"KLMNHG"
+				  ),
 );
 
 
@@ -2559,6 +2576,36 @@ $results = array(
 					  "EFABCDABcd"
 					 ),
 				array("EQDd")
+				),
+	new Theorem( "lemma", "TWcommutative",
+				array("TWABCDabcdPQRS"),
+				array("TWabcdABCDPQRS")
+				),
+	new Theorem( "lemma", "TWsubstitution",
+	// equals added to equals are equal
+				array("TWABCDabcdPQRS",
+					  "EFABCDEFGH",
+					  "EFabcdefgh",
+					  "EFPQRSpqrs"
+					 ),
+				array("TWEFGHefghpqrs")
+				),
+	new Theorem( "lemma", "PGsubtract",
+	// equals subtracted from equals: parallelograms cut into two by a parallel
+				array("PGKLMN", "BEKHL", "BENGM", "PGKHGN", "PGHLMG",
+					  "PGklmn", "BEkhl", "BEngm", "PGkhgn", "PGhlmg",
+					  "EFKLMNklmn",
+					  "EFKHGNkhgn"
+					 ),
+				array("EFHLMGhlmg")
+				),
+	new Theorem( "lemma", "TWcancel",
+				array("TWABCDabcdPQRS",
+					  "TWEFGHefghpqrs",
+					  "EFABCDEFGH",
+					  "EFPQRSpqrs"
+					 ),
+				array("EFabcdefgh")
 				),
 	new Theorem( "proposition", "III.01",
 	/* D is the midpoint of chord AB, CE perpendicular to AB at D, 

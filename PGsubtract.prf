@@ -1,0 +1,88 @@
+PGKLMN
+BEKHL
+BENGM
+PGKHGN
+PGHLMG
+PGklmn
+BEkhl
+BEngm
+PGkhgn
+PGhlmg
+EFKLMNklmn
+EFKHGNkhgn
+PGHGNK  lemma:PGrotate
+TCGHKKNG  proposition:34
+ETGHKKNG  axiom:congruentequal
+ETGHKNGK  axiom:ETpermutation
+ETNGKGHK  axiom:ETsymmetric
+ETNGKHKG  axiom:ETpermutation
+ETHKGNGK  axiom:ETsymmetric
+ETHKGKGN  axiom:ETpermutation
+PRKHGN  defn:parallelogram
+NCKHG  lemma:parallelNC
+NCHKG  lemma:NCorder
+ANMIKXG+MIHXN  lemma:diagonalsbisect
+MIKXG
+MIHXN
+ANBEKXG+EEKXXG  defn:midpoint
+BEKXG
+ANBEHXN+EEHXXN  defn:midpoint
+BEHXN
+CRHNKG  defn:cross
+OSHKGN  lemma:crossimpliesopposite
+PGhgnk  lemma:PGrotate
+TCghkkng  proposition:34
+ETghkkng  axiom:congruentequal
+ETghkngk  axiom:ETpermutation
+ETngkghk  axiom:ETsymmetric
+ETngkhkg  axiom:ETpermutation
+EThkgngk  axiom:ETsymmetric
+EThkgkgn  axiom:ETpermutation
+PRkhgn  defn:parallelogram
+NCkhg  lemma:parallelNC
+NChkg  lemma:NCorder
+ANMIkxg+MIhxn  lemma:diagonalsbisect
+MIkxg
+MIhxn
+ANBEkxg+EEkxxg  defn:midpoint
+BEkxg
+ANBEhxn+EEhxxn  defn:midpoint
+BEhxn
+CRhnkg  defn:cross
+OShkgn  lemma:crossimpliesopposite
+OShkgn  lemma:crossimpliesopposite
+EFKHGNkhgn
+EFKHGNhgnk  axiom:EFpermutation
+EFhgnkKHGN  axiom:EFsymmetric
+EFhgnkHGNK  axiom:EFpermutation
+EFHGNKhgnk  axiom:EFsymmetric
+EFHGNKhkng  axiom:EFpermutation
+EFhkngHGNK  axiom:EFsymmetric
+EFhkngHKNG  axiom:EFpermutation
+EFHKNGhkng  axiom:EFsymmetric
+ETHKGhkg  axiom:halvesofequals
+ETKGNHKG  axiom:ETsymmetric
+ETKGNhkg  axiom:ETtransitive
+ETKGNkgn  axiom:ETtransitive
+ETKGNgnk  axiom:ETpermutation
+ETgnkKGN  axiom:ETsymmetric
+ETgnkGNK  axiom:ETpermutation
+ETGNKgnk  axiom:ETsymmetric
+EFKLMNlmnk  axiom:EFpermutation
+EFlmnkKLMN  axiom:EFsymmetric
+EFlmnkLMNK  axiom:EFpermutation
+EFLMNKlmnk  axiom:EFsymmetric
+BEMGN  axiom:betweennesssymmetry
+BEmgn  axiom:betweennesssymmetry
+EFLMGKlmgk  axiom:cutoff2
+EFLMGKmlkg  axiom:EFpermutation
+EFmlkgLMGK  axiom:EFsymmetric
+EFmlkgMLKG  axiom:EFpermutation
+EFMLKGmlkg  axiom:EFsymmetric
+BELHK  axiom:betweennesssymmetry
+BElhk  axiom:betweennesssymmetry
+EFMLHGmlhg  axiom:cutoff2
+EFMLHGhlmg  axiom:EFpermutation
+EFhlmgMLHG  axiom:EFsymmetric
+EFhlmgHLMG  axiom:EFpermutation
+EFHLMGhlmg  axiom:EFsymmetric

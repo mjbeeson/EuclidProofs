@@ -1,0 +1,25 @@
+TWABCDabcdPQRS
+ANPGKLMN+BEKHL+BENGM+PGKHGN+PGHLMG+EFKHGNABCD+EFHLMGabcd+EFKLMNPQRS  defn:togetherwith
+PGKLMN
+BEKHL
+BENGM
+PGKHGN
+PGHLMG
+EFKHGNABCD
+EFHLMGabcd
+EFKLMNPQRS
+PGLKNM  lemma:PGflip
+BELHK  axiom:betweennesssymmetry
+BEMGN  axiom:betweennesssymmetry
+PGLHGM  lemma:PGflip
+PGHKNG  lemma:PGflip
+EFabcdHLMG  axiom:EFsymmetric
+EFabcdLHGM  axiom:EFpermutation
+EFLHGMabcd  axiom:EFsymmetric
+EFABCDKHGN  axiom:EFsymmetric
+EFABCDHKNG  axiom:EFpermutation
+EFHKNGABCD  axiom:EFsymmetric
+EFPQRSKLMN  axiom:EFsymmetric
+EFPQRSLKNM  axiom:EFpermutation
+EFLKNMPQRS  axiom:EFsymmetric
+TWabcdABCDPQRS  defn:togetherwith

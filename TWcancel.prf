@@ -1,0 +1,32 @@
+TWABCDabcdPQRS
+TWEFGHefghpqrs
+EFABCDEFGH
+EFPQRSpqrs
+ANPGKLMN+BEKIL+BENJM+PGKIJN+PGILMJ+EFKIJNABCD+EFILMJabcd+EFKLMNPQRS  defn:togetherwith
+PGKLMN
+BEKIL
+BENJM
+PGKIJN
+PGILMJ
+EFKIJNABCD
+EFILMJabcd
+EFKLMNPQRS
+ANPGTUVW+BETXU+BEWYV+PGTXYW+PGXUVY+EFTXYWEFGH+EFXUVYefgh+EFTUVWpqrs  defn:togetherwith
+PGTUVW
+BETXU
+BEWYV
+PGTXYW
+PGXUVY
+EFTXYWEFGH
+EFXUVYefgh
+EFTUVWpqrs
+EFKLMNpqrs  axiom:EFtransitive
+EFpqrsTUVW  axiom:EFsymmetric
+EFKLMNTUVW  axiom:EFtransitive
+EFKIJNEFGH  axiom:EFtransitive
+EFEFGHTXYW  axiom:EFsymmetric
+EFKIJNTXYW  axiom:EFtransitive
+EFILMJXUVY  lemma:PGsubtract
+EFabcdILMJ  axiom:EFsymmetric
+EFabcdXUVY  axiom:EFtransitive
+EFabcdefgh  axiom:EFtransitive
