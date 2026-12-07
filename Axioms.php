@@ -4008,6 +4008,27 @@ new Theorem("proposition", "IV.6",
 					),
 				"BCD"
 				),
+new Theorem("proposition", "IV.7",
+// About a given circle to circumscribe a square.
+// Each side touches the circle at a point between its ends.
+				array("CIJEPQ",
+					  "ONAJ"
+					),
+				array("ONBJ",
+					  "ONCJ",
+					  "ONDJ",
+					  "TAFGJA",
+					  "TAGHJB",
+					  "TAHKJC",
+					  "TAKFJD",
+					  "BEFAG",
+					  "BEGBH",
+					  "BEHCK",
+					  "BEKDF",
+					  "SQFGHK"
+					),
+				"BCDFGHK"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
