@@ -3890,6 +3890,32 @@ new Theorem("proposition", "IV.1",
 					),
 				"X"
 				),
+new Theorem("lemma", "IV.2A",
+// A ray from the point of contact B, on the same side of the tangent EF as the center G,
+// meets the circle again (Euclid assumes this in IV.2).
+				array("CIJGPQ",
+					  "TAEFJB",
+					  "SScGEF"
+					),
+				array("ONXJ",
+					  "RABcX"
+					),
+				"X"
+				),
+new Theorem("proposition", "IV.2",
+// In a given circle to inscribe a triangle equiangular with a given triangle.
+				array("CIJGPQ",
+					  "ONAJ",
+					  "NCDEF"
+					),
+				array("ONXJ",
+					  "ONYJ",
+					  "EAAXYDEF",
+					  "EAAYXDFE",
+					  "EAXAYEDF"
+					),
+				"XY"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",

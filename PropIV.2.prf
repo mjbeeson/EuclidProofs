@@ -1,0 +1,293 @@
+CIJGPQ
+ONAJ
+NCDEF
+NEGA  lemma:centernotoncircle
+EEGAPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+ANBEGAa+EEAaGA  lemma:extension
+BEGAa
+RRGAh  proposition:11
+NCGAh  lemma:rightangleNC
+NEAh  lemma:NCdistinct
+NEhA  lemma:inequalitysymmetric
+ANBEhAg+EEAghA  lemma:extension
+BEhAg
+BEgAh  axiom:betweennesssymmetry
+RRhAG  lemma:8.2
+COhAg  defn:collinear
+NEAg  lemma:betweennotequal
+NEgA  lemma:inequalitysymmetric
+RRgAG  lemma:collinearright
+TAhgJA  lemma:III.16C
+TAghJA  lemma:III.16C
+NChAG  lemma:NCorder
+EQhh  cn:equalityreflexive
+COhAh  defn:collinear
+NEhg  lemma:betweennotequal
+NChgG  lemma:NChelper
+NCghG  lemma:NCorder
+NCAhG  lemma:NCorder
+NCgAG  lemma:rightangleNC
+NCAgG  lemma:NCorder
+COAhg  lemma:collinearorder
+COAgh  lemma:collinearorder
+ANRAAhk+EAcAkDEF+SScGAh  proposition:23C
+RAAhk
+EAcAkDEF
+SScGAh
+EADEFcAk  lemma:equalanglessymmetric
+NCcAk  lemma:equalanglesNC
+NEAc  lemma:NCdistinct
+EQcc  cn:equalityreflexive
+ORBEAcc|EQcc|BEAcc
+RAAcc  lemma:ray4
+RAAkh  lemma:ray5
+EADEFcAh  lemma:equalangleshelper
+SScGhA  lemma:samesideflip
+SScGhg  lemma:samesidecollinear
+ANONYJ+RAAcY  lemma:IV.2A
+ONYJ
+RAAcY
+NCDFE  lemma:NCorder
+ANRAAgl+EAbAlDFE+SSbGAg  proposition:23C
+RAAgl
+EAbAlDFE
+SSbGAg
+EADFEbAl  lemma:equalanglessymmetric
+NCbAl  lemma:equalanglesNC
+NEAb  lemma:NCdistinct
+EQbb  cn:equalityreflexive
+ORBEAbb|EQbb|BEAbb
+RAAbb  lemma:ray4
+RAAlg  lemma:ray5
+EADFEbAg  lemma:equalangleshelper
+SSbGgA  lemma:samesideflip
+COgAh  lemma:collinearorder
+NEgh  lemma:inequalitysymmetric
+SSbGgh  lemma:samesidecollinear
+ANONXJ+RAAbX  lemma:IV.2A
+ONXJ
+RAAbX
+SSbGhg  lemma:samesideflip
+SSGbhg  lemma:samesidesymmetric
+SScbhg  lemma:samesidetransitive
+EQhh  cn:equalityreflexive
+ORBEAhh|EQhh|BEAhh
+RAAhh  lemma:ray4
+SSGchg  lemma:samesidesymmetric
+SSGYhg  lemma:sameside2
+SSYGhg  lemma:samesidesymmetric
+EQgg  cn:equalityreflexive
+ORBEAgg|EQgg|BEAgg
+RAAgg  lemma:ray4
+SSGbgh  lemma:samesidesymmetric
+SSGXgh  lemma:sameside2
+SSGXhg  lemma:samesideflip
+SSXGhg  lemma:samesidesymmetric
+SSXYhg  lemma:samesidetransitive
+SSYXhg  lemma:samesidesymmetric
+SSYXgh  lemma:samesideflip
+EADEFYAh  lemma:equalangleshelper
+NCYAh  lemma:equalanglesNC
+EAYAhhAY  lemma:ABCequalsCBA
+EAhAYYAh  lemma:equalanglessymmetric
+EAYAhDEF  lemma:equalanglessymmetric
+EAhAYDEF  lemma:equalanglestransitive
+EADEFhAY  lemma:equalanglessymmetric
+EADFEXAg  lemma:equalangleshelper
+NCXAg  lemma:equalanglesNC
+EAXAggAX  lemma:ABCequalsCBA
+EAgAXXAg  lemma:equalanglessymmetric
+EAXAgDFE  lemma:equalanglessymmetric
+EAgAXDFE  lemma:equalanglestransitive
+EADFEgAX  lemma:equalanglessymmetric
+ANCOhgs+COhgt+BEYsu+BEXtu+NChgY+NChgX  defn:sameside
+NChgY
+COhgA  lemma:collinearorder
+EQgg  cn:equalityreflexive
+COhgg  defn:collinear
+NCAgY  lemma:NChelper
+NCYAg  lemma:NCorder
+RTgAYYAh  proposition:13
+RTYAhgAY  lemma:RTsymmetric
+RTDEFgAY  lemma:RTcongruence
+NEFD  lemma:NCdistinct
+ANBEFDq+EEDqFD  lemma:extension
+BEFDq
+NCEFD  lemma:NCorder
+TREFD  defn:triangle
+ASDEFEFDEDq  proposition:32
+AOEFDgAY  lemma:fivehelper
+NCDFE  lemma:NCorder
+EADFEEFD  lemma:ABCequalsCBA
+AODFEgAY  lemma:angleorderrespectscongruence2
+AOgAXgAY  lemma:angleorderrespectscongruence2
+SSXYgh  lemma:samesideflip
+COghA  lemma:collinearorder
+SSXYgA  lemma:samesidecollinear
+SSXYAg  lemma:samesideflip
+ORBEAgg|EQgg|BEAgg
+RAAgg  lemma:ray4
+EQYY  cn:equalityreflexive
+NEAY  lemma:NCdistinct
+ORBEAYY|EQYY|BEAYY
+RAAYY  lemma:ray4
+ANBEYwg+RAAXw  lemma:crossbar2
+BEYwg
+RAAXw
+NCAYg  lemma:NCorder
+SSggAY  lemma:samesidereflexive
+COAYY  defn:collinear
+NEYg  lemma:NCdistinct
+ORBEYwg|EQwg|BEYgw
+RAYgw  lemma:ray4
+SSgwAY  lemma:sameside2
+ANCOAYx+COAYy+BEgxz+BEwyz+NCAYg+NCAYw  defn:sameside
+NCAYw
+SSwwAY  lemma:samesidereflexive
+EQAA  cn:equalityreflexive
+COAAY  defn:collinear
+RAAwX  lemma:ray5
+SSwXAY  lemma:sameside2
+SSXwAY  lemma:samesidesymmetric
+SSwgAY  lemma:samesidesymmetric
+SSXgAY  lemma:samesidetransitive
+COAYA  defn:collinear
+OSgAYh  defn:oppositeside
+OSXAYh  lemma:planeseparation
+ANBEAmY+EEmAmY  proposition:10
+BEAmY
+ICmJ  proposition:III.02
+COAmY  defn:collinear
+COAYm  lemma:collinearorder
+NEAm  lemma:betweennotequal
+NCAmg  lemma:NChelper
+NEmg  lemma:NCdistinct
+NEgm  lemma:inequalitysymmetric
+ANCOgmi+BEgmZ+ONiJ+ONZJ+BEimZ  postulate:line-circle
+BEgmZ
+ONZJ
+OSgAYZ  defn:oppositeside
+OSZAYg  lemma:oppositesidesymmetric
+NEYA  lemma:inequalitysymmetric
+EAhAYAXY  proposition:III.32
+EAAXYhAY  lemma:equalanglessymmetric
+EAAXYDEF  lemma:equalanglestransitive
+ANCOgho+COghp+BEXoe+BEYpe+NCghX+NCghY  defn:sameside
+NCghX
+COghA  lemma:collinearorder
+EQhh  cn:equalityreflexive
+COghh  defn:collinear
+NCAhX  lemma:NChelper
+NCXAh  lemma:NCorder
+RThAXXAg  proposition:13
+RTXAghAX  lemma:RTsymmetric
+RTDFEhAX  lemma:RTcongruence
+NEED  lemma:NCdistinct
+ANBEEDr+EEDrED  lemma:extension
+BEEDr
+NCFED  lemma:NCorder
+TRFED  defn:triangle
+ASDFEFEDFDr  proposition:32
+AOFEDhAX  lemma:fivehelper
+NCDEF  lemma:NCorder
+EADEFFED  lemma:ABCequalsCBA
+AODEFhAX  lemma:angleorderrespectscongruence2
+AOhAYhAX  lemma:angleorderrespectscongruence2
+SSYXhg  lemma:samesideflip
+COhgA  lemma:collinearorder
+SSYXhA  lemma:samesidecollinear
+SSYXAh  lemma:samesideflip
+ORBEAhh|EQhh|BEAhh
+RAAhh  lemma:ray4
+EQXX  cn:equalityreflexive
+NEAX  lemma:NCdistinct
+ORBEAXX|EQXX|BEAXX
+RAAXX  lemma:ray4
+ANBEXvh+RAAYv  lemma:crossbar2
+BEXvh
+RAAYv
+NCAXh  lemma:NCorder
+SShhAX  lemma:samesidereflexive
+COAXX  defn:collinear
+NEXh  lemma:NCdistinct
+ORBEXvh|EQvh|BEXhv
+RAXhv  lemma:ray4
+SShvAX  lemma:sameside2
+ANCOAXB+COAXC+BEhBH+BEvCH+NCAXh+NCAXv  defn:sameside
+NCAXv
+SSvvAX  lemma:samesidereflexive
+EQAA  cn:equalityreflexive
+COAAX  defn:collinear
+RAAvY  lemma:ray5
+SSvYAX  lemma:sameside2
+SSYvAX  lemma:samesidesymmetric
+SSvhAX  lemma:samesidesymmetric
+SSYhAX  lemma:samesidetransitive
+COAXA  defn:collinear
+OShAXg  defn:oppositeside
+OSYAXg  lemma:planeseparation
+ANBEAnX+EEnAnX  proposition:10
+BEAnX
+ICnJ  proposition:III.02
+COAnX  defn:collinear
+COAXn  lemma:collinearorder
+NEAn  lemma:betweennotequal
+NCAnh  lemma:NChelper
+NEnh  lemma:NCdistinct
+NEhn  lemma:inequalitysymmetric
+ANCOhnj+BEhnW+ONjJ+ONWJ+BEjnW  postulate:line-circle
+BEhnW
+ONWJ
+OShAXW  defn:oppositeside
+OSWAXh  lemma:oppositesidesymmetric
+NEXA  lemma:inequalitysymmetric
+EAgAXAYX  proposition:III.32
+EAAYXgAX  lemma:equalanglessymmetric
+EAAYXDFE  lemma:equalanglestransitive
+EADEFAXY  lemma:equalanglessymmetric
+NCAXY  lemma:equalanglesNC
+NCXYA  lemma:NCorder
+TRXYA  defn:triangle
+ANBEYAd+EEAdYA  lemma:extension
+BEYAd
+ASAXYXYAXAd  proposition:32
+EAXYAAYX  lemma:ABCequalsCBA
+EAXYADFE  lemma:equalanglestransitive
+EAXYAEFD  lemma:equalanglestransitive
+EAEFDXYA  lemma:equalanglessymmetric
+EAEDqXAd  lemma:angleaddition
+COFDq  defn:collinear
+EQDD  cn:equalityreflexive
+COFDD  defn:collinear
+NEDq  lemma:betweennotequal
+NEqD  lemma:inequalitysymmetric
+NCFDE  lemma:NCorder
+NCqDE  lemma:NChelper
+NCEDq  lemma:NCorder
+EAqDEEDq  lemma:ABCequalsCBA
+COYAd  defn:collinear
+COYAA  defn:collinear
+NEAd  lemma:betweennotequal
+NEdA  lemma:inequalitysymmetric
+NCYAX  lemma:NCorder
+NCdAX  lemma:NChelper
+NCXAd  lemma:NCorder
+EAXAddAX  lemma:ABCequalsCBA
+EAqDEXAd  lemma:equalanglestransitive
+EAqDEdAX  lemma:equalanglestransitive
+NEDE  lemma:NCdistinct
+EQEE  cn:equalityreflexive
+ORBEDEE|EQEE|BEDEE
+RADEE  lemma:ray4
+BEqDF  axiom:betweennesssymmetry
+SUqDEEF  defn:supplement
+NEAX  lemma:NCdistinct
+EQXX  cn:equalityreflexive
+ORBEAXX|EQXX|BEAXX
+RAAXX  lemma:ray4
+BEdAY  axiom:betweennesssymmetry
+SUdAXXY  defn:supplement
+EAEDFXAY  lemma:supplements
+EAXAYEDF  lemma:equalanglessymmetric
+ANONXJ+ONYJ+EAAXYDEF+EAAYXDFE+EAXAYEDF

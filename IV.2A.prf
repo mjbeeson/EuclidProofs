@@ -1,0 +1,241 @@
+CIJGPQ
+TAEFJB
+SScGEF
+ANCIJkst+ONBJ+BEEBx+NOLCExJ+COEFx+NEEF  defn:tangentline
+ONBJ
+BEEBx
+NOLCExJ
+COEFx
+NEEF
+ANCOEFa+COEFb+BEcad+BEGbd+NCEFc+NCEFG  defn:sameside
+NCEFc
+NCEFG
+NEGB  lemma:centernotoncircle
+NEBG  lemma:inequalitysymmetric
+EEGBPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+EQGG  cn:equalityreflexive
+OREQGG|LTGGPQ
+ICGJ  defn:inside
+EQEE  cn:equalityreflexive
+COEFE  defn:collinear
+EQFF  cn:equalityreflexive
+COEFF  defn:collinear
+NEEB  lemma:betweennotequal
+NEBE  lemma:inequalitysymmetric
+COEBx  defn:collinear
+NEEx  lemma:betweennotequal
+COExB  lemma:collinearorder
+COExF  lemma:collinearorder
+COExE  defn:collinear
+COEFB  lemma:collinear5
+COEBF  lemma:collinearorder
+NCEBc  lemma:NChelper
+NEBc  lemma:NCdistinct
+SSGcEF  lemma:samesidesymmetric
+cases ANONXJ+RABcX:COBcG|NOCOBcG
+	case 1:COBcG
+		ANCOBGi+BEBGX+ONiJ+ONXJ+BEiGX  postulate:line-circle
+		BEBGX
+		ONXJ
+		OREQBc|EQBG|EQcG|BEcBG|BEBcG|BEBGc  defn:collinear
+		cases RABcG:EQBc|EQBG|EQcG|BEcBG|BEBcG|BEBGc
+			case 1:EQBc
+				NORABcG  assumption
+					NEBc
+				RABcG  reductio
+				qedcase
+			case 2:EQBG
+				NORABcG  assumption
+					NEBG
+				RABcG  reductio
+				qedcase
+			case 3:EQcG
+				EQGc  lemma:equalitysymmetric
+				ORBEBGc|EQGc|BEBcG
+				RABcG  lemma:ray4
+				qedcase
+			case 4:BEcBG
+				NORABcG  assumption
+					OScEFG  defn:oppositeside
+					SSGcEF  lemma:samesidesymmetric
+					OSGEFG  lemma:planeseparation
+					ANBEGeG+COEFe+NCEFG  defn:oppositeside
+					BEGeG
+					NEGG  lemma:betweennotequal
+					EQGG  cn:equalityreflexive
+				RABcG  reductio
+				qedcase
+			case 5:BEBcG
+				ORBEBGc|EQGc|BEBcG
+				RABcG  lemma:ray4
+				qedcase
+			case 6:BEBGc
+				ORBEBGc|EQGc|BEBcG
+				RABcG  lemma:ray4
+				qedcase
+		RABcG  cases
+		ORBEBXG|EQXG|BEBGX
+		RABGX  lemma:ray4
+		RABGc  lemma:ray5
+		RABcX  lemma:ray3
+		ANONXJ+RABcX
+		qedcase
+	case 2:NOCOBcG
+		COBcG  assumption
+			NOCOBcG
+		NCBcG  reductio
+		PAGMBcM  proposition:12
+		ANCOGMM+COBcM+COBcu+RRuMG  defn:perpat
+		COBcM
+		COBcu
+		RRuMG
+		NCuMG  lemma:rightangleNC
+		PAGBEFB  lemma:III.18
+		ANCOGBB+COEFB+COEFy+RRyBG  defn:perpat
+		COEFy
+		RRyBG
+		NCyBG  lemma:rightangleNC
+		NEyB  lemma:NCdistinct
+		COyBE  lemma:collinear5
+		COyBF  lemma:collinear5
+		RREBG  lemma:collinearright
+		RRGBE  lemma:8.2
+		EQMB  assumption
+			RRuBG  cn:equalitysub
+			RRGBu  lemma:8.2
+			COBEu  lemma:erectedperpendicularunique3
+			NCuBG  lemma:rightangleNC
+			NEuB  lemma:NCdistinct
+			NEBu  lemma:inequalitysymmetric
+			COBuc  lemma:collinearorder
+			COBuE  lemma:collinearorder
+			EQBB  cn:equalityreflexive
+			COBuB  defn:collinear
+			COcEB  lemma:collinear5
+			COEBc  lemma:collinearorder
+			COEBE  defn:collinear
+			COcFE  lemma:collinear5
+			COEFc  lemma:collinearorder
+			NCEFc
+		NEMB  reductio
+		NEBM  lemma:inequalitysymmetric
+		EQBB  cn:equalityreflexive
+		COBcB  defn:collinear
+		COuMB  lemma:collinear5
+		RRBMG  lemma:collinearright
+		LTMGBG  lemma:legsmallerhypotenuse
+		EEBGPQ  lemma:congruenceflip
+		LTMGPQ  lemma:lessthancongruence
+		EEMGGM  cn:equalityreverse
+		LTGMPQ  lemma:lessthancongruence2
+		OREQMG|LTGMPQ
+		ICMJ  defn:inside
+		NOONMJ  lemma:insidenoton
+		cases SSMGEF:COEFM|NOCOEFM
+			case 1:COEFM
+				NOSSMGEF  assumption
+					ANBEMBY+EEBYMB  lemma:extension
+					BEMBY
+					OCYJ  lemma:insideoutside
+					CAMYJB  defn:segmentcutscircle
+					COExM  lemma:collinear5
+					COMBE  lemma:collinear5
+					COMBx  lemma:collinear5
+					COMBY  defn:collinear
+					COExY  lemma:collinear5
+					LCExJ  defn:linecutscircle
+					NOLCExJ
+				SSMGEF  reductio
+				qedcase
+			case 2:NOCOEFM
+				COEFM  assumption
+					NOCOEFM
+				NCEFM  reductio
+				NEMG  lemma:NCdistinct
+				ORSSMGEF|OSMEFG  lemma:twosides
+				cases SSMGEF:SSMGEF|OSMEFG
+					case 1:SSMGEF
+						qedcase
+					case 2:OSMEFG
+						NOSSMGEF  assumption
+							ANBEMzG+COEFz+NCEFM  defn:oppositeside
+							BEMzG
+							COEFz
+							BEGzM  axiom:betweennesssymmetry
+							EEGzGz  cn:congruencereflexive
+							LTGzGM  defn:lessthan
+							LTGzPQ  lemma:lessthantransitive
+							OREQzG|LTGzPQ
+							ICzJ  defn:inside
+							NOONzJ  lemma:insidenoton
+							EQzB  assumption
+								EQBz  lemma:equalitysymmetric
+								ONzJ  cn:equalitysub
+								NOONzJ
+							NEzB  reductio
+							ANBEzBV+EEBVzB  lemma:extension
+							BEzBV
+							OCVJ  lemma:insideoutside
+							CAzVJB  defn:segmentcutscircle
+							COExz  lemma:collinear5
+							COzBE  lemma:collinear5
+							COzBx  lemma:collinear5
+							COzBV  defn:collinear
+							COExV  lemma:collinear5
+							LCExJ  defn:linecutscircle
+							NOLCExJ
+						SSMGEF  reductio
+						qedcase
+				SSMGEF  cases
+				qedcase
+		SSMGEF  cases
+		SSMcEF  lemma:samesidetransitive
+		SScMEF  lemma:samesidesymmetric
+		OREQBc|EQBM|EQcM|BEcBM|BEBcM|BEBMc  defn:collinear
+		cases RABcM:EQBc|EQBM|EQcM|BEcBM|BEBcM|BEBMc
+			case 1:EQBc
+				NORABcM  assumption
+					NEBc
+				RABcM  reductio
+				qedcase
+			case 2:EQBM
+				NORABcM  assumption
+					NEBM
+				RABcM  reductio
+				qedcase
+			case 3:EQcM
+				EQMc  lemma:equalitysymmetric
+				ORBEBMc|EQMc|BEBcM
+				RABcM  lemma:ray4
+				qedcase
+			case 4:BEcBM
+				NORABcM  assumption
+					OScEFM  defn:oppositeside
+					SSMcEF  lemma:samesidesymmetric
+					OSMEFM  lemma:planeseparation
+					ANBEMeM+COEFe+NCEFM  defn:oppositeside
+					BEMeM
+					NEMM  lemma:betweennotequal
+					EQMM  cn:equalityreflexive
+				RABcM  reductio
+				qedcase
+			case 5:BEBcM
+				ORBEBMc|EQMc|BEBcM
+				RABcM  lemma:ray4
+				qedcase
+			case 6:BEBMc
+				ORBEBMc|EQMc|BEBcM
+				RABcM  lemma:ray4
+				qedcase
+		RABcM  cases
+		ANCOBMi+BEBMX+ONiJ+ONXJ+BEiMX  postulate:line-circle
+		BEBMX
+		ONXJ
+		ORBEBXM|EQXM|BEBMX
+		RABMX  lemma:ray4
+		RABMc  lemma:ray5
+		RABcX  lemma:ray3
+		ANONXJ+RABcX
+		qedcase
+ANONXJ+RABcX  cases
