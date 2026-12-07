@@ -1,0 +1,173 @@
+TWABCDPQRSefgh
+TWabcdEFGHPQRS
+ANPGKLMN+BEKIL+BENJM+PGKIJN+PGILMJ+EFKIJNABCD+EFILMJPQRS+EFKLMNefgh  defn:togetherwith
+PGKLMN
+BEKIL
+BENJM
+PGKIJN
+PGILMJ
+EFKIJNABCD
+EFILMJPQRS
+EFKLMNefgh
+ANPGtuvw+BEtxu+BEwyv+PGtxyw+PGxuvy+EFtxywabcd+EFxuvyEFGH+EFtuvwPQRS  defn:togetherwith
+PGtuvw
+BEtxu
+BEwyv
+PGtxyw
+PGxuvy
+EFtxywabcd
+EFxuvyEFGH
+EFtuvwPQRS
+PRKIJN  defn:parallelogram
+NCKIJ  lemma:parallelNC
+PRtxyw  defn:parallelogram
+NCtxw  lemma:parallelNC
+NCxyw  lemma:parallelNC
+NCyxw  lemma:NCorder
+ANMItoy+MIxow  lemma:diagonalsbisect
+MItoy
+MIxow
+ANBEtoy+EEtooy  defn:midpoint
+BEtoy
+ANBExow+EExoow  defn:midpoint
+BExow
+NEKI  lemma:NCdistinct
+ANBEKIW+EEIWKI  lemma:extension
+BEKIW
+NCIKJ  lemma:NCorder
+EQII  cn:equalityreflexive
+COIKI  defn:collinear
+COKIW  defn:collinear
+COIKW  lemma:collinearorder
+NEIW  lemma:betweennotequal
+NCIWJ  lemma:NChelper
+NCJIW  lemma:NCorder
+NCJIK  lemma:NCorder
+ANPGJIOT+EAJIOJIW+EFJIOTtxyw+OSOJIK  proposition:45B
+PGJIOT
+EAJIOJIW
+EFJIOTtxyw
+OSOJIK
+RTWIJJIK  proposition:13
+RTJIKWIJ  lemma:RTsymmetric
+EAJIKKIJ  lemma:ABCequalsCBA
+RTKIJWIJ  lemma:RTcongruence
+RTWIJKIJ  lemma:RTsymmetric
+EAJIWJIO  lemma:equalanglessymmetric
+NCWIJ  lemma:NCorder
+EAWIJJIW  lemma:ABCequalsCBA
+EAWIJJIO  lemma:equalanglestransitive
+RTJIOKIJ  lemma:RTcongruence
+RTKIJJIO  lemma:RTsymmetric
+NEJI  lemma:NCdistinct
+NEIJ  lemma:inequalitysymmetric
+EQJJ  cn:equalityreflexive
+ORBEIJJ|EQJJ|BEIJJ
+RAIJJ  lemma:ray4
+ANSUKIJJO+BEKIO  proposition:14
+BEKIO
+PGIJNK  lemma:PGrotate
+PGJNKI  lemma:PGrotate
+PGNKIJ  lemma:PGrotate
+ANPGNKOT+BENJT  lemma:PGstack
+PGNKOT
+BENJT
+PGKOTN  lemma:PGrotate
+PRKOTN  defn:parallelogram
+NCKOT  lemma:parallelNC
+PRxuvy  defn:parallelogram
+NCxuy  lemma:parallelNC
+NCuvy  lemma:parallelNC
+NCvuy  lemma:NCorder
+ANMIxiv+MIuiy  lemma:diagonalsbisect
+MIxiv
+MIuiy
+ANBExiv+EExiiv  defn:midpoint
+BExiv
+ANBEuiy+EEuiiy  defn:midpoint
+BEuiy
+NEKO  lemma:NCdistinct
+ANBEKOV+EEOVKO  lemma:extension
+BEKOV
+NCOKT  lemma:NCorder
+EQOO  cn:equalityreflexive
+COOKO  defn:collinear
+COKOV  defn:collinear
+COOKV  lemma:collinearorder
+NEOV  lemma:betweennotequal
+NCOVT  lemma:NChelper
+NCTOV  lemma:NCorder
+NCTOK  lemma:NCorder
+ANPGTOkl+EATOkTOV+EFTOklxuvy+OSkTOK  proposition:45B
+PGTOkl
+EATOkTOV
+EFTOklxuvy
+OSkTOK
+RTVOTTOK  proposition:13
+RTTOKVOT  lemma:RTsymmetric
+EATOKKOT  lemma:ABCequalsCBA
+RTKOTVOT  lemma:RTcongruence
+RTVOTKOT  lemma:RTsymmetric
+EATOVTOk  lemma:equalanglessymmetric
+NCVOT  lemma:NCorder
+EAVOTTOV  lemma:ABCequalsCBA
+EAVOTTOk  lemma:equalanglestransitive
+RTTOkKOT  lemma:RTcongruence
+RTKOTTOk  lemma:RTsymmetric
+NETO  lemma:NCdistinct
+NEOT  lemma:inequalitysymmetric
+EQTT  cn:equalityreflexive
+ORBEOTT|EQTT|BEOTT
+RAOTT  lemma:ray4
+ANSUKOTTk+BEKOk  proposition:14
+BEKOk
+ANPGNKkl+BENTl  lemma:PGstack
+PGNKkl
+BENTl
+BEIOk  lemma:3.6a
+ANPGJIkl+BEJTl  lemma:PGstack
+PGJIkl
+BEJTl
+PGIklJ  lemma:PGrotate
+PGIOTJ  lemma:PGrotate
+PGOklT  lemma:PGrotate
+EFtxywJIOT  axiom:EFsymmetric
+EFtxywIOTJ  axiom:EFpermutation
+EFIOTJtxyw  axiom:EFsymmetric
+EFxuvyTOkl  axiom:EFsymmetric
+EFxuvyOklT  axiom:EFpermutation
+EFOklTxuvy  axiom:EFsymmetric
+EFIklJtuvw  lemma:PGadd
+EFIklJPQRS  axiom:EFtransitive
+EFPQRSILMJ  axiom:EFsymmetric
+EFIklJILMJ  axiom:EFtransitive
+PGKklN  lemma:PGrotate
+BEKIk  lemma:3.6b
+BENJl  lemma:3.6b
+ANMIKjJ+MIIjN  lemma:diagonalsbisect
+MIKjJ
+MIIjN
+ANBEKjJ+EEKjjJ  defn:midpoint
+BEKjJ
+ANBEIjN+EEIjjN  defn:midpoint
+BEIjN
+PRKIJN  defn:parallelogram
+NCKIJ  lemma:parallelNC
+EFKIJNKIJN  lemma:EFreflexive
+EFKklNKLMN  lemma:PGadd
+EFKklNefgh  axiom:EFtransitive
+EFIOTJabcd  axiom:EFtransitive
+ANMIKnT+MIOnN  lemma:diagonalsbisect
+MIKnT
+MIOnN
+ANBEKnT+EEKnnT  defn:midpoint
+BEKnT
+ANBEOnN+EEOnnN  defn:midpoint
+BEOnN
+PRKOTN  defn:parallelogram
+NCKOT  lemma:parallelNC
+EFKOTNKOTN  lemma:EFreflexive
+TWABCDabcdKOTN  defn:togetherwith
+EFOklTEFGH  axiom:EFtransitive
+TWKOTNEFGHefgh  defn:togetherwith
+ANTWABCDabcdKOTN+TWKOTNEFGHefgh

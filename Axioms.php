@@ -2469,6 +2469,39 @@ $results = array(
 				array("REABCD"),
 				array("REBCDA")
 			   ),
+	new Theorem( "lemma", "rectangleerect",
+	// equal perpendiculars on the same side of AB make a rectangle
+				array("RRDAB",
+					  "RRABC",
+					  "EEADBC",
+					  "SSDCAB"
+					 ),
+				array("REABCD")
+			   ),
+	new Theorem( "lemma", "rectangleexists",
+	// a rectangle on AB with side BX equal to PQ, on the side away from R
+				array("NEAB",
+					  "NEPQ",
+					  "NCABR"
+					 ),
+				array("REABXY",
+					  "EEBXPQ",
+					  "OSXABR"
+					 ),
+				"XY"
+			   ),
+	new Theorem( "lemma", "rectanglecut",
+	// a perpendicular from a point E of side AB cuts a rectangle into two rectangles
+				array("REABCD",
+					  "BEAEB"
+					 ),
+				array("BEDXC",
+					  "REAEXD",
+					  "REEBCX",
+					  "EEDXAE"
+					 ),
+				"X"
+			   ),
 	new Theorem( "lemma", "rectanglesequal",
 				array("REABCD",
 					  "REabcd",
@@ -2660,6 +2693,22 @@ $results = array(
 					 ),
 				"XYZU"
 				),
+	new Theorem( "lemma", "TWunique",
+				array("TWABCDabcdPQRS",
+					  "TWABCDabcdpqrs"
+					 ),
+				array("EFPQRSpqrs")
+				),
+	new Theorem( "lemma", "TWassociative2",
+	// X + (Y + Z) = W  implies  (X + Y) + Z = W
+				array("TWABCDPQRSefgh",
+					  "TWabcdEFGHPQRS"
+					 ),
+				array("TWABCDabcdXYZU",
+					  "TWXYZUEFGHefgh"
+					 ),
+				"XYZU"
+				),
 	new Theorem( "lemma", "TWcancel",
 				array("TWABCDabcdPQRS",
 					  "TWEFGHefghpqrs",
@@ -2667,6 +2716,16 @@ $results = array(
 					  "EFPQRSpqrs"
 					 ),
 				array("EFabcdefgh")
+				),
+	new Theorem( "proposition", "II.6",
+	// If a straight line AB be bisected at C and a straight line BD be added to it in a straight line,
+	// the rectangle contained by AD, DB together with the square on CB is equal to the square on CD.
+				array("BEACB", "EEACCB", "BEABD",
+					  "REpqrs", "EEpqAD", "EEqrDB",   // rectangle contained by AD, DB
+					  "SQabcd", "EEabCB",             // square on CB
+					  "SQefgh", "EEefCD"              // square on CD
+					 ),
+				array("TWpqrsabcdefgh")
 				),
 	new Theorem( "proposition", "III.01",
 	/* D is the midpoint of chord AB, CE perpendicular to AB at D, 

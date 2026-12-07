@@ -1,0 +1,14 @@
+RRDAB
+RRABC
+EEADBC
+SSDCAB
+PRDABC  lemma:twoperpsparallel
+PRDACB  lemma:parallelflip
+EEDACB  lemma:congruenceflip
+ANPRDCAB+EEDCAB  proposition:33B
+PRDCAB
+PRABDC  lemma:parallelsymmetric
+PRABCD  lemma:parallelflip
+PRADBC  lemma:parallelflip
+PGABCD  defn:parallelogram
+REABCD  lemma:PGrectangle

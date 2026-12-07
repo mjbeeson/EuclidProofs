@@ -1,0 +1,97 @@
+REABCD
+BEAEB
+ANRRDAB+RRABC+RRBCD+RRCDA+CRACBD  defn:rectangle
+RRDAB
+RRABC
+PGABCD  lemma:rectangleparallelogram
+ANEEADBC+EEABDC+EABADDCB+EAADCCBA+TCBADDCB  proposition:34
+EEABDC
+EEAEAE  cn:congruencereflexive
+LTAEAB  defn:lessthan
+LTAEDC  lemma:lessthancongruence
+ANBEDXC+EEDXAE  defn:lessthan
+BEDXC
+EEDXAE
+PRABCD  defn:parallelogram
+PRADBC  defn:parallelogram
+TPADBC  lemma:paralleldef2B
+ANNEAD+NEBC+NOMEADBC+SSBCAD  defn:tarski_parallel
+SSBCAD
+SSCBAD  lemma:samesidesymmetric
+EQAA  cn:equalityreflexive
+COAAD  defn:collinear
+NEAB  lemma:betweennotequal
+ORBEAEB|EQBE|BEABE
+RAABE  lemma:ray4
+SSCEAD  lemma:sameside2
+SSECAD  lemma:samesidesymmetric
+EQDD  cn:equalityreflexive
+COADD  defn:collinear
+NEDC  lemma:betweennotequal
+ORBEDXC|EQCX|BEDCX
+RADCX  lemma:ray4
+SSEXAD  lemma:sameside2
+COABE  defn:collinear
+COABA  defn:collinear
+EQBB  cn:equalityreflexive
+COABB  defn:collinear
+CODXC  defn:collinear
+COCDX  lemma:collinearorder
+COCDD  defn:collinear
+EQCC  cn:equalityreflexive
+COCDC  defn:collinear
+NEDX  lemma:betweennotequal
+NEXD  lemma:inequalitysymmetric
+NEXC  lemma:betweennotequal
+NEAE  lemma:betweennotequal
+NEEA  lemma:inequalitysymmetric
+NEEB  lemma:betweennotequal
+PRABXD  lemma:collinearparallel2
+PRXDAB  lemma:parallelsymmetric
+PRXDEA  lemma:collinearparallel2
+PREAXD  lemma:parallelsymmetric
+EEAEDX  lemma:congruencesymmetric
+EEEAXD  lemma:congruenceflip
+ANPREXAD+EEEXAD  proposition:33B
+PREXAD
+PRXDAE  lemma:collinearparallel2
+PRAEXD  lemma:parallelsymmetric
+PRADEX  lemma:parallelsymmetric
+PGAEXD  defn:parallelogram
+RRDAE  lemma:8.3
+REAEXD  lemma:PGrectangle
+PRABXC  lemma:collinearparallel2
+PRXCAB  lemma:parallelsymmetric
+PRXCEB  lemma:collinearparallel2
+PREBXC  lemma:parallelsymmetric
+EEEBXC  lemma:differenceofparts
+PRBCAD  lemma:parallelsymmetric
+TPBCAD  lemma:paralleldef2B
+ANNEBC+NEAD+NOMEBCAD+SSADBC  defn:tarski_parallel
+SSADBC
+SSDABC  lemma:samesidesymmetric
+COBBC  defn:collinear
+BEBEA  axiom:betweennesssymmetry
+NEBA  lemma:inequalitysymmetric
+ORBEBEA|EQAE|BEBAE
+RABAE  lemma:ray4
+SSDEBC  lemma:sameside2
+SSEDBC  lemma:samesidesymmetric
+COBCC  defn:collinear
+BECXD  axiom:betweennesssymmetry
+NECD  lemma:inequalitysymmetric
+ORBECXD|EQDX|BECDX
+RACDX  lemma:ray4
+SSEXBC  lemma:sameside2
+ANPREXBC+EEEXBC  proposition:33B
+PREXBC
+PREBCX  lemma:parallelflip
+PGEBCX  defn:parallelogram
+ANRRDAE+RRAEX+RREXD+RRXDA+CRAXED  defn:rectangle
+RRAEX
+NEBE  lemma:inequalitysymmetric
+COAEB  lemma:collinearorder
+RRBEX  lemma:collinearright
+RRXEB  lemma:8.2
+REEBCX  lemma:PGrectangle
+ANBEDXC+REAEXD+REEBCX+EEDXAE

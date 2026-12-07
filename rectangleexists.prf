@@ -1,0 +1,72 @@
+NEAB
+NEPQ
+NCABR
+ANBEABE+EEBEAB  lemma:extension
+BEABE
+NEBA  lemma:inequalitysymmetric
+ANBEBAF+EEAFAB  lemma:extension
+BEBAF
+EQAA  cn:equalityreflexive
+EQBB  cn:equalityreflexive
+COABA  defn:collinear
+COABE  defn:collinear
+NEAE  lemma:betweennotequal
+NCAER  lemma:NChelper
+ANRRABU+OSUAER  proposition:11B
+RRABU
+OSUAER
+NCABU  lemma:rightangleNC
+NEBU  lemma:NCdistinct
+ANRABUX+EEBXPQ  lemma:layoff
+RABUX
+EEBXPQ
+RRABX  lemma:8.3
+NCBAR  lemma:NCorder
+COBAB  defn:collinear
+COBAF  defn:collinear
+NEBF  lemma:betweennotequal
+NCBFR  lemma:NChelper
+ANRRBAV+OSVBFR  proposition:11B
+RRBAV
+OSVBFR
+NCBAV  lemma:rightangleNC
+NEAV  lemma:NCdistinct
+ANRAAVY+EEAYPQ  lemma:layoff
+RAAVY
+EEAYPQ
+RRBAY  lemma:8.3
+RRYAB  lemma:8.2
+EEPQBX  lemma:congruencesymmetric
+EEAYBX  lemma:congruencetransitive
+ANBEUsR+COAEs+NCAEU  defn:oppositeside
+BEUsR
+COAEs
+COAEA  defn:collinear
+COAEB  lemma:collinearorder
+COABs  lemma:collinear5
+OSUABR  defn:oppositeside
+RABXU  lemma:ray5
+COABB  defn:collinear
+OSXABR  lemma:9.5
+ANBEVtR+COBFt+NCBFV  defn:oppositeside
+BEVtR
+COBFt
+COBFB  defn:collinear
+COBFA  lemma:collinearorder
+COBAt  lemma:collinear5
+COABt  lemma:collinearorder
+NCABV  lemma:NCorder
+OSVABR  defn:oppositeside
+RAAYV  lemma:ray5
+OSYABR  lemma:9.5
+ANBEYyR+COABy+NCABY  defn:oppositeside
+BEYyR
+COABy
+NCABY
+ANBEXxR+COABx+NCABX  defn:oppositeside
+BEXxR
+COABx
+NCABX
+SSYXAB  defn:sameside
+REABXY  lemma:rectangleerect
+ANREABXY+EEBXPQ+OSXABR
