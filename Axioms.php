@@ -3885,6 +3885,14 @@ new Theorem("lemma", "hypotenuseleg",
 					),
 				array("EEBCbc")
 				),
+new Theorem("lemma", "footonray",
+// If the angle at M of triangle GML is acute, the foot A of the perpendicular from G to ML
+// lies on the ray ML.
+				array("PAGAMLA",
+					  "ACGML"
+					),
+				array("RAMLA")
+				),
 new Theorem("lemma", "footbetween",
 // If the angles at M and L of triangle GML are acute, the foot A of the perpendicular
 // from G to ML lies between M and L.  (Euclid assumes the points of contact lie on the sides.)
@@ -3973,6 +3981,20 @@ new Theorem("proposition", "IV.3",
 					  "EAMLNEDF"
 					),
 				"ACLMN"
+				),
+new Theorem("proposition", "IV.4",
+// In a given triangle to inscribe a circle.
+// The circle touches each side at a point between its ends (Def. IV.5 with Def. III.2).
+				array("NCABC"),
+				array("CIJDDE",
+					  "TAABJE",
+					  "TABCJF",
+					  "TACAJG",
+					  "BEAEB",
+					  "BEBFC",
+					  "BECGA"
+					),
+				"JDEFG"
 				),
 /*
 

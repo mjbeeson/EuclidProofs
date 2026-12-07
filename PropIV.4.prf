@@ -1,0 +1,650 @@
+NCABC
+NEAB  lemma:NCdistinct
+NEBC  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+NEBA  lemma:inequalitysymmetric
+NECB  lemma:inequalitysymmetric
+NECA  lemma:inequalitysymmetric
+ANEAABppBC+IAABCp  proposition:09
+EAABppBC
+IAABCp
+ANRABAx+RABCy+BExpy  defn:interior
+RABAx
+RABCy
+BExpy
+COBAx  lemma:rayimpliescollinear
+NEBx  lemma:raystrict
+EQBB  cn:equalityreflexive
+COBAB  defn:collinear
+NCBAC  lemma:NCorder
+NCBxC  lemma:NChelper
+NCBCx  lemma:NCorder
+COBCy  lemma:rayimpliescollinear
+NEBy  lemma:raystrict
+COBCB  defn:collinear
+NCByx  lemma:NChelper
+NCxBy  lemma:NCorder
+TRxBy  defn:triangle
+RABxA  lemma:ray5
+RAByC  lemma:ray5
+ANRABpb+BEAbC  lemma:crossbar
+RABpb
+BEAbC
+EApBCABp  lemma:equalanglessymmetric
+NCABp  lemma:equalanglesNC
+NEBp  lemma:NCdistinct
+EAABpABp  lemma:equalanglesreflexive
+EQAA  cn:equalityreflexive
+ORBEBAA|EQAA|BEBAA
+RABAA  lemma:ray4
+EAABpABb  lemma:equalangleshelper
+EAABbABp  lemma:equalanglessymmetric
+EAABbpBC  lemma:equalanglestransitive
+NCpBC  lemma:equalanglesNC
+EApBCpBC  lemma:equalanglesreflexive
+EQCC  cn:equalityreflexive
+ORBEBCC|EQCC|BEBCC
+RABCC  lemma:ray4
+EApBCbBC  lemma:equalangleshelper
+EAABbbBC  lemma:equalanglestransitive
+NCBCA  lemma:NCorder
+ANEABCqqCA+IABCAq  proposition:09
+EABCqqCA
+IABCAq
+ANRACBs+RACAt+BEsqt  defn:interior
+RACBs
+RACAt
+BEsqt
+COCBs  lemma:rayimpliescollinear
+NECs  lemma:raystrict
+COCBC  defn:collinear
+NCCBA  lemma:NCorder
+NCCsA  lemma:NChelper
+NCCAs  lemma:NCorder
+COCAt  lemma:rayimpliescollinear
+NECt  lemma:raystrict
+COCAC  defn:collinear
+NCCts  lemma:NChelper
+NCsCt  lemma:NCorder
+TRsCt  defn:triangle
+RACsB  lemma:ray5
+BECbA  axiom:betweennesssymmetry
+ORBECbA|EQbA|BECAb
+RACAb  lemma:ray4
+RACtb  lemma:ray3
+ANRACqD+BEBDb  lemma:crossbar
+RACqD
+BEBDb
+NEBb  lemma:betweennotequal
+ORBEBDb|EQDb|BEBbD
+RABbD  lemma:ray4
+NCABb  lemma:equalanglesNC
+EAABbABb  lemma:equalanglesreflexive
+EAABbABD  lemma:equalangleshelper
+EAABDABb  lemma:equalanglessymmetric
+EAABDbBC  lemma:equalanglestransitive
+NCbBC  lemma:equalanglesNC
+EAbBCbBC  lemma:equalanglesreflexive
+EAbBCDBC  lemma:equalangleshelper
+EAABDDBC  lemma:equalanglestransitive
+EAqCABCq  lemma:equalanglessymmetric
+NCBCq  lemma:equalanglesNC
+NECq  lemma:NCdistinct
+EABCqBCq  lemma:equalanglesreflexive
+ORBECBB|EQBB|BECBB
+RACBB  lemma:ray4
+EABCqBCD  lemma:equalangleshelper
+EABCDBCq  lemma:equalanglessymmetric
+EABCDqCA  lemma:equalanglestransitive
+NCqCA  lemma:equalanglesNC
+EAqCAqCA  lemma:equalanglesreflexive
+ORBECAA|EQAA|BECAA
+RACAA  lemma:ray4
+EAqCADCA  lemma:equalangleshelper
+EABCDDCA  lemma:equalanglestransitive
+EADBCABD  lemma:equalanglessymmetric
+NCABD  lemma:equalanglesNC
+EADCABCD  lemma:equalanglessymmetric
+NCBCD  lemma:equalanglesNC
+NCDBC  lemma:equalanglesNC
+NCDCA  lemma:equalanglesNC
+EAABbABb  lemma:equalanglesreflexive
+NCbBC  lemma:equalanglesNC
+EAbBCbBC  lemma:equalanglesreflexive
+ASABbbBCABC  defn:anglesum
+EAbBCABb  lemma:equalanglessymmetric
+ASbBCbBCABC  lemma:anglesumrespectscongruence
+ACbBC  lemma:halfangleisacute
+EADBCbBC  lemma:equalanglessymmetric
+ANRRfgh+AObBCfgh  defn:acute
+RRfgh
+AObBCfgh
+AODBCfgh  lemma:angleorderrespectscongruence2
+ACDBC  defn:acute
+NCDBA  lemma:NCorder
+EADBAABD  lemma:ABCequalsCBA
+EADBAbBC  lemma:equalanglestransitive
+ANRRijk+AObBCijk  defn:acute
+RRijk
+AObBCijk
+AODBAijk  lemma:angleorderrespectscongruence2
+ACDBA  defn:acute
+NCCBq  lemma:NCorder
+NCCsq  lemma:NChelper
+NCsCq  lemma:NCorder
+EAsCqsCq  lemma:equalanglesreflexive
+NCCAq  lemma:NCorder
+NCCtq  lemma:NChelper
+NCqCt  lemma:NCorder
+EAqCtqCt  lemma:equalanglesreflexive
+ASsCqqCtsCt  defn:anglesum
+EQqq  cn:equalityreflexive
+ORBECqq|EQqq|BECqq
+RACqq  lemma:ray4
+EABCqsCq  lemma:equalangleshelper
+EAsCqBCq  lemma:equalanglessymmetric
+EAsCqqCA  lemma:equalanglestransitive
+EAqCAqCt  lemma:equalangleshelper
+EAsCqqCt  lemma:equalanglestransitive
+EAqCtsCq  lemma:equalanglessymmetric
+ASqCtqCtsCt  lemma:anglesumrespectscongruence
+ACqCt  lemma:halfangleisacute
+EADCAqCA  lemma:equalanglessymmetric
+EADCAqCt  lemma:equalanglestransitive
+ANRRlmn+AOqCtlmn  defn:acute
+RRlmn
+AOqCtlmn
+AODCAlmn  lemma:angleorderrespectscongruence2
+ACDCA  defn:acute
+NCDCB  lemma:NCorder
+EADCBBCD  lemma:ABCequalsCBA
+EADCBDCA  lemma:equalanglestransitive
+EADCBqCt  lemma:equalanglestransitive
+ANRRdez+AOqCtdez  defn:acute
+RRdez
+AOqCtdez
+AODCBdez  lemma:angleorderrespectscongruence2
+ACDCB  defn:acute
+PADFBCF  proposition:12
+BEBFC  lemma:footbetween
+NCBAD  lemma:NCorder
+PADEBAE  proposition:12
+RABAE  lemma:footonray
+NCCAD  lemma:NCorder
+PADGCAG  proposition:12
+RACAG  lemma:footonray
+ANCODEE+COBAE+COBAu+RRuED  defn:perpat
+COBAE
+COBAu
+RRuED
+NEBE  lemma:raystrict
+COBAB  defn:collinear
+COuEB  lemma:collinear5
+RRBED  lemma:collinearright
+COBAA  defn:collinear
+COuEA  lemma:collinear5
+ANCODFF+COBCF+COBCv+RRvFD  defn:perpat
+COBCF
+COBCv
+RRvFD
+NEBF  lemma:betweennotequal
+NEFB  lemma:inequalitysymmetric
+COvFB  lemma:collinear5
+RRBFD  lemma:collinearright
+COBCC  defn:collinear
+NEFC  lemma:betweennotequal
+NECF  lemma:inequalitysymmetric
+COvFC  lemma:collinear5
+RRCFD  lemma:collinearright
+ANCODGG+COCAG+COCAw+RRwGD  defn:perpat
+COCAG
+COCAw
+RRwGD
+NECG  lemma:raystrict
+COCAC  defn:collinear
+COwGC  lemma:collinear5
+RRCGD  lemma:collinearright
+COCAA  defn:collinear
+COwGA  lemma:collinear5
+NEBD  lemma:NCdistinct
+EQDD  cn:equalityreflexive
+ORBEBDD|EQDD|BEBDD
+RABDD  lemma:ray4
+EADBADBA  lemma:equalanglesreflexive
+EADBADBE  lemma:equalangleshelper
+EADBEDBA  lemma:equalanglessymmetric
+EADBEABD  lemma:equalanglestransitive
+EADBEDBC  lemma:equalanglestransitive
+ORBEBFC|EQFC|BEBCF
+RABCF  lemma:ray4
+EADBCDBC  lemma:equalanglesreflexive
+EADBCDBF  lemma:equalangleshelper
+EADBEDBF  lemma:equalanglestransitive
+EABEDBFD  lemma:Euclid4
+NCBED  lemma:rightangleNC
+NCDBE  lemma:NCorder
+TRDBE  defn:triangle
+NCBFD  lemma:rightangleNC
+NCDBF  lemma:NCorder
+TRDBF  defn:triangle
+EEDBDB  cn:congruencereflexive
+ANEEBEBF+EEDEDF+EABDEBDF  proposition:26B
+EEDEDF
+NECD  lemma:NCdistinct
+ORBECDD|EQDD|BECDD
+RACDD  lemma:ray4
+BECFB  axiom:betweennesssymmetry
+ORBECFB|EQFB|BECBF
+RACBF  lemma:ray4
+EADCBDCB  lemma:equalanglesreflexive
+EADCBDCF  lemma:equalangleshelper
+EADCFDCB  lemma:equalanglessymmetric
+EADCFDCA  lemma:equalanglestransitive
+EADCADCA  lemma:equalanglesreflexive
+EADCADCG  lemma:equalangleshelper
+EADCFDCG  lemma:equalanglestransitive
+EACFDCGD  lemma:Euclid4
+NCCFD  lemma:rightangleNC
+NCDCF  lemma:NCorder
+TRDCF  defn:triangle
+NCCGD  lemma:rightangleNC
+NCDCG  lemma:NCorder
+TRDCG  defn:triangle
+EEDCDC  cn:congruencereflexive
+ANEECFCG+EEDFDG+EACDFCDG  proposition:26B
+EEDFDG
+EEDEDG  lemma:congruencetransitive
+EEDGDE  lemma:congruencesymmetric
+NCEDB  lemma:NCorder
+NEDE  lemma:NCdistinct
+CIJDDE  postulate:Euclid3
+EEDEDE  cn:congruencereflexive
+ONEJ  defn:on
+EEDFDE  lemma:congruencesymmetric
+ONFJ  defn:on
+ONGJ  defn:on
+NCDAB  lemma:NCorder
+EABADBAD  lemma:equalanglesreflexive
+COAbC  defn:collinear
+COCAb  lemma:collinearorder
+NEAb  lemma:betweennotequal
+NEbA  lemma:inequalitysymmetric
+NCbAD  lemma:NChelper
+NCDAb  lemma:NCorder
+EADAbDAb  lemma:equalanglesreflexive
+ASBADDAbBAb  defn:anglesum
+ORBEAbC|EQbC|BEACb
+RAACb  lemma:ray4
+RAAbC  lemma:ray5
+NCCAB  lemma:NCorder
+NCbAB  lemma:NChelper
+NCBAb  lemma:NCorder
+EABAbBAb  lemma:equalanglesreflexive
+ORBEABB|EQBB|BEABB
+RAABB  lemma:ray4
+EABAbBAC  lemma:equalangleshelper
+NEAD  lemma:NCdistinct
+ORBEADD|EQDD|BEADD
+RAADD  lemma:ray4
+EADAbDAC  lemma:equalangleshelper
+ASBADDACBAb  lemma:anglesumrespectscongruence
+ASBADDACBAC  lemma:anglesumcongruence
+NCDAC  lemma:NCorder
+ORBEBEA|EQAE|BEBAE  lemma:ray1
+cases BEBEA:BEBEA|EQAE|BEBAE
+	case 1:BEBEA
+		qedcase
+	case 2:EQAE
+		EQEA  lemma:equalitysymmetric
+		RRBAD  cn:equalitysub
+		EEDADG  cn:equalitysub
+		ORBECGA|EQAG|BECAG  lemma:ray1
+		cases BEBEA:BECGA|EQAG|BECAG
+			case 1:BECGA
+				NOBEBEA  assumption
+					NEGA  lemma:betweennotequal
+					NEAG  lemma:inequalitysymmetric
+					RRAGD  lemma:collinearright
+					ANLTAGAD+LTGDAD  lemma:legsmallerhypotenuse
+					LTGDAD
+					EEADGD  lemma:congruenceflip
+					LTGDGD  lemma:lessthancongruence
+					NOLTGDGD  lemma:trichotomy2
+				BEBEA  reductio
+				qedcase
+			case 2:EQAG
+				NOBEBEA  assumption
+					EQGA  lemma:equalitysymmetric
+					RRCAD  cn:equalitysub
+					ANBEBAa+EEAaBA  lemma:extension
+					BEBAa
+					COBAa  defn:collinear
+					NEAa  lemma:betweennotequal
+					NEaA  lemma:inequalitysymmetric
+					RRaAD  lemma:collinearright
+					NCaAD  lemma:rightangleNC
+					NCDAa  lemma:NCorder
+					RTaADDAB  proposition:13
+					RRDAC  lemma:8.2
+					EAaADDAC  lemma:Euclid4
+					RTDACDAB  lemma:RTcongruence
+					RTDABDAC  lemma:RTsymmetric
+					EADABBAD  lemma:ABCequalsCBA
+					RTBADDAC  lemma:RTcongruence
+					AODACDAC  lemma:fivehelper
+					NOAODACDAC  lemma:angletrichotomy
+				BEBEA  reductio
+				qedcase
+			case 3:BECAG
+				NOBEBEA  assumption
+					NEAG  lemma:betweennotequal
+					RRAGD  lemma:collinearright
+					ANLTAGAD+LTGDAD  lemma:legsmallerhypotenuse
+					LTGDAD
+					EEADGD  lemma:congruenceflip
+					LTGDGD  lemma:lessthancongruence
+					NOLTGDGD  lemma:trichotomy2
+				BEBEA  reductio
+				qedcase
+		BEBEA  cases
+		qedcase
+	case 3:BEBAE
+		NEAE  lemma:betweennotequal
+		RRAED  lemma:collinearright
+		ANLTAEAD+LTEDAD  lemma:legsmallerhypotenuse
+		LTEDAD
+		ORBECGA|EQAG|BECAG  lemma:ray1
+		cases BEBEA:BECGA|EQAG|BECAG
+			case 1:BECGA
+				NOBEBEA  assumption
+					NEGA  lemma:betweennotequal
+					NEAG  lemma:inequalitysymmetric
+					RRAGD  lemma:collinearright
+					RRDEA  lemma:8.2
+					RRDGA  lemma:8.2
+					EEDADA  cn:congruencereflexive
+					EEEAGA  lemma:hypotenuseleg
+					EEAEAG  lemma:congruenceflip
+					NCAED  lemma:rightangleNC
+					TRAED  defn:triangle
+					NCAGD  lemma:rightangleNC
+					TRAGD  defn:triangle
+					EEADAD  cn:congruencereflexive
+					EEEDGD  lemma:congruenceflip
+					EAEADGAD  proposition:08
+					NCDAE  lemma:NCorder
+					RTEADDAB  proposition:13
+					BEAGC  axiom:betweennesssymmetry
+					ORBEAGC|EQGC|BEACG
+					RAACG  lemma:ray4
+					EADACDAC  lemma:equalanglesreflexive
+					RAADD  lemma:ray4
+					EADACDAG  lemma:equalangleshelper
+					NCGAD  lemma:NCorder
+					EAGADDAG  lemma:ABCequalsCBA
+					EAEADDAG  lemma:equalanglestransitive
+					EADAGDAC  lemma:equalanglessymmetric
+					EAEADDAC  lemma:equalanglestransitive
+					RTDACDAB  lemma:RTcongruence
+					RTDABDAC  lemma:RTsymmetric
+					EADABBAD  lemma:ABCequalsCBA
+					RTBADDAC  lemma:RTcongruence
+					AODACDAC  lemma:fivehelper
+					NOAODACDAC  lemma:angletrichotomy
+				BEBEA  reductio
+				qedcase
+			case 2:EQAG
+				NOBEBEA  assumption
+					EQGA  lemma:equalitysymmetric
+					EEDEDA  cn:equalitysub
+					EEEDAD  lemma:congruenceflip
+					EEADED  lemma:congruencesymmetric
+					LTEDED  lemma:lessthancongruence
+					NOLTEDED  lemma:trichotomy2
+				BEBEA  reductio
+				qedcase
+			case 3:BECAG
+				NOBEBEA  assumption
+					NEAG  lemma:betweennotequal
+					RRAGD  lemma:collinearright
+					RRDEA  lemma:8.2
+					RRDGA  lemma:8.2
+					EEDADA  cn:congruencereflexive
+					EEEAGA  lemma:hypotenuseleg
+					EEAEAG  lemma:congruenceflip
+					NCAED  lemma:rightangleNC
+					TRAED  defn:triangle
+					NCAGD  lemma:rightangleNC
+					TRAGD  defn:triangle
+					EEADAD  cn:congruencereflexive
+					EEEDGD  lemma:congruenceflip
+					EAEADGAD  proposition:08
+					NCDAE  lemma:NCorder
+					RTEADDAB  proposition:13
+					NCDAG  lemma:NCorder
+					RTGADDAC  proposition:13
+					EADABDAC  lemma:supplements2
+					RTDABEAD  lemma:RTsymmetric
+					EADABBAD  lemma:ABCequalsCBA
+					RTBADEAD  lemma:RTcongruence
+					AODACEAD  lemma:fivehelper
+					AODABEAD  lemma:angleorderrespectscongruence2
+					ANACEAD+ACEDA+ACDAE+ACADE  lemma:anglesofrightareacute
+					ACEAD
+					ANRRHIK+AOEADHIK  defn:acute
+					RRHIK
+					AOEADHIK
+					NCHIK  lemma:rightangleNC
+					NEHI  lemma:NCdistinct
+					ANBEHIL+EEILHI  lemma:extension
+					BEHIL
+					NEIK  lemma:NCdistinct
+					EQKK  cn:equalityreflexive
+					ORBEIKK|EQKK|BEIKK
+					RAIKK  lemma:ray4
+					SUHIKKL  defn:supplement
+					BEEAB  axiom:betweennesssymmetry
+					SUEADDB  defn:supplement
+					AOKILDAB  lemma:supplementinequality
+					AOKILEAD  lemma:angleordertransitive
+					AOKILHIK  lemma:angleordertransitive
+					COHIL  defn:collinear
+					NEIL  lemma:betweennotequal
+					NELI  lemma:inequalitysymmetric
+					RRLIK  lemma:collinearright
+					RRKIL  lemma:8.2
+					EAHIKKIL  lemma:Euclid4
+					EAKILHIK  lemma:equalanglessymmetric
+					AOKILKIL  lemma:angleorderrespectscongruence
+					NOAOKILKIL  lemma:angletrichotomy
+				BEBEA  reductio
+				qedcase
+		BEBEA  cases
+		qedcase
+BEBEA  cases
+ASDACBADBAC  lemma:anglesumcommutative
+EABACCAB  lemma:ABCequalsCBA
+ASDACBADCAB  lemma:anglesumcongruence
+EADACCAD  lemma:ABCequalsCBA
+EABADDAB  lemma:ABCequalsCBA
+ASCADDABCAB  lemma:anglesumrespectscongruence
+ORBECGA|EQAG|BECAG  lemma:ray1
+cases BECGA:BECGA|EQAG|BECAG
+	case 1:BECGA
+		qedcase
+	case 2:EQAG
+		EQGA  lemma:equalitysymmetric
+		RRCAD  cn:equalitysub
+		EEDADE  cn:equalitysub
+		ORBEBEA|EQAE|BEBAE  lemma:ray1
+		cases BECGA:BEBEA|EQAE|BEBAE
+			case 1:BEBEA
+				NOBECGA  assumption
+					NEEA  lemma:betweennotequal
+					NEAE  lemma:inequalitysymmetric
+					RRAED  lemma:collinearright
+					ANLTAEAD+LTEDAD  lemma:legsmallerhypotenuse
+					LTEDAD
+					EEADED  lemma:congruenceflip
+					LTEDED  lemma:lessthancongruence
+					NOLTEDED  lemma:trichotomy2
+				BECGA  reductio
+				qedcase
+			case 2:EQAE
+				NOBECGA  assumption
+					EQEA  lemma:equalitysymmetric
+					RRBAD  cn:equalitysub
+					ANBECAc+EEAcCA  lemma:extension
+					BECAc
+					COCAc  defn:collinear
+					NEAc  lemma:betweennotequal
+					NEcA  lemma:inequalitysymmetric
+					RRcAD  lemma:collinearright
+					NCcAD  lemma:rightangleNC
+					NCDAc  lemma:NCorder
+					RTcADDAC  proposition:13
+					RRDAB  lemma:8.2
+					EAcADDAB  lemma:Euclid4
+					RTDABDAC  lemma:RTcongruence
+					RTDACDAB  lemma:RTsymmetric
+					EADACCAD  lemma:ABCequalsCBA
+					RTCADDAB  lemma:RTcongruence
+					AODABDAB  lemma:fivehelper
+					NOAODABDAB  lemma:angletrichotomy
+				BECGA  reductio
+				qedcase
+			case 3:BEBAE
+				NOBECGA  assumption
+					NEAE  lemma:betweennotequal
+					RRAED  lemma:collinearright
+					ANLTAEAD+LTEDAD  lemma:legsmallerhypotenuse
+					LTEDAD
+					EEADED  lemma:congruenceflip
+					LTEDED  lemma:lessthancongruence
+					NOLTEDED  lemma:trichotomy2
+				BECGA  reductio
+				qedcase
+		BECGA  cases
+		qedcase
+	case 3:BECAG
+		NEAG  lemma:betweennotequal
+		RRAGD  lemma:collinearright
+		ANLTAGAD+LTGDAD  lemma:legsmallerhypotenuse
+		LTGDAD
+		ORBEBEA|EQAE|BEBAE  lemma:ray1
+		cases BECGA:BEBEA|EQAE|BEBAE
+			case 1:BEBEA
+				NOBECGA  assumption
+					NEEA  lemma:betweennotequal
+					NEAE  lemma:inequalitysymmetric
+					RRAED  lemma:collinearright
+					RRDGA  lemma:8.2
+					RRDEA  lemma:8.2
+					EEDADA  cn:congruencereflexive
+					EEGAEA  lemma:hypotenuseleg
+					EEAGAE  lemma:congruenceflip
+					NCAGD  lemma:rightangleNC
+					TRAGD  defn:triangle
+					NCAED  lemma:rightangleNC
+					TRAED  defn:triangle
+					EEADAD  cn:congruencereflexive
+					EEGDED  lemma:congruenceflip
+					EAGADEAD  proposition:08
+					NCDAG  lemma:NCorder
+					RTGADDAC  proposition:13
+					BEAEB  axiom:betweennesssymmetry
+					ORBEAEB|EQEB|BEABE
+					RAABE  lemma:ray4
+					EADABDAB  lemma:equalanglesreflexive
+					RAADD  lemma:ray4
+					EADABDAE  lemma:equalangleshelper
+					NCEAD  lemma:NCorder
+					EAEADDAE  lemma:ABCequalsCBA
+					EAGADDAE  lemma:equalanglestransitive
+					EADAEDAB  lemma:equalanglessymmetric
+					EAGADDAB  lemma:equalanglestransitive
+					RTDABDAC  lemma:RTcongruence
+					RTDACDAB  lemma:RTsymmetric
+					EADACCAD  lemma:ABCequalsCBA
+					RTCADDAB  lemma:RTcongruence
+					AODABDAB  lemma:fivehelper
+					NOAODABDAB  lemma:angletrichotomy
+				BECGA  reductio
+				qedcase
+			case 2:EQAE
+				NOBECGA  assumption
+					EQEA  lemma:equalitysymmetric
+					EEDGDA  cn:equalitysub
+					EEGDAD  lemma:congruenceflip
+					EEADGD  lemma:congruencesymmetric
+					LTGDGD  lemma:lessthancongruence
+					NOLTGDGD  lemma:trichotomy2
+				BECGA  reductio
+				qedcase
+			case 3:BEBAE
+				NOBECGA  assumption
+					NEAE  lemma:betweennotequal
+					RRAED  lemma:collinearright
+					RRDGA  lemma:8.2
+					RRDEA  lemma:8.2
+					EEDADA  cn:congruencereflexive
+					EEGAEA  lemma:hypotenuseleg
+					EEAGAE  lemma:congruenceflip
+					NCAGD  lemma:rightangleNC
+					TRAGD  defn:triangle
+					NCAED  lemma:rightangleNC
+					TRAED  defn:triangle
+					EEADAD  cn:congruencereflexive
+					EEGDED  lemma:congruenceflip
+					EAGADEAD  proposition:08
+					NCDAG  lemma:NCorder
+					RTGADDAC  proposition:13
+					NCDAE  lemma:NCorder
+					RTEADDAB  proposition:13
+					EADACDAB  lemma:supplements2
+					RTDACGAD  lemma:RTsymmetric
+					EADACCAD  lemma:ABCequalsCBA
+					RTCADGAD  lemma:RTcongruence
+					AODABGAD  lemma:fivehelper
+					AODACGAD  lemma:angleorderrespectscongruence2
+					ANACGAD+ACGDA+ACDAG+ACADG  lemma:anglesofrightareacute
+					ACGAD
+					ANRRMNO+AOGADMNO  defn:acute
+					RRMNO
+					AOGADMNO
+					NCMNO  lemma:rightangleNC
+					NEMN  lemma:NCdistinct
+					ANBEMNP+EENPMN  lemma:extension
+					BEMNP
+					NENO  lemma:NCdistinct
+					EQOO  cn:equalityreflexive
+					ORBENOO|EQOO|BENOO
+					RANOO  lemma:ray4
+					SUMNOOP  defn:supplement
+					BEGAC  axiom:betweennesssymmetry
+					SUGADDC  defn:supplement
+					AOONPDAC  lemma:supplementinequality
+					AOONPGAD  lemma:angleordertransitive
+					AOONPMNO  lemma:angleordertransitive
+					COMNP  defn:collinear
+					NENP  lemma:betweennotequal
+					NEPN  lemma:inequalitysymmetric
+					RRPNO  lemma:collinearright
+					RRONP  lemma:8.2
+					EAMNOONP  lemma:Euclid4
+					EAONPMNO  lemma:equalanglessymmetric
+					AOONPONP  lemma:angleorderrespectscongruence
+					NOAOONPONP  lemma:angletrichotomy
+				BECGA  reductio
+				qedcase
+		BECGA  cases
+		qedcase
+BECGA  cases
+BEAEB  axiom:betweennesssymmetry
+NEEA  lemma:betweennotequal
+NEAE  lemma:inequalitysymmetric
+RRAED  lemma:collinearright
+TAABJE  lemma:III.16C
+TABCJF  lemma:III.16C
+TACAJG  lemma:III.16C
+ANCIJDDE+TAABJE+TABCJF+TACAJG+BEAEB+BEBFC+BECGA

@@ -1,0 +1,72 @@
+PAGAMLA
+ACGML
+ANCOGAA+COMLA+COMLx+RRxAG  defn:perpat
+COMLA
+COMLx
+RRxAG
+NCxAG  lemma:rightangleNC
+NExA  lemma:NCdistinct
+ANRRstu+AOGMLstu  defn:acute
+RRstu
+AOGMLstu
+NCGML  lemma:angleorderNC
+NEML  lemma:NCdistinct
+COLMx  lemma:collinearorder
+COLMA  lemma:collinearorder
+EQMM  cn:equalityreflexive
+COMLM  defn:collinear
+EQLL  cn:equalityreflexive
+COMLL  defn:collinear
+COxAM  lemma:collinear5
+COxAL  lemma:collinear5
+OREQML|EQMA|EQLA|BELMA|BEMLA|BEMAL  defn:collinear
+cases RAMLA:EQML|EQMA|EQLA|BELMA|BEMLA|BEMAL
+	case 1:EQML
+		NORAMLA  assumption
+			NEML
+		RAMLA  reductio
+		qedcase
+	case 2:EQMA
+		NORAMLA  assumption
+			EQAM  lemma:equalitysymmetric
+			RRxMG  cn:equalitysub
+			COxML  cn:equalitysub
+			NELM  lemma:inequalitysymmetric
+			RRLMG  lemma:collinearright
+			RRGML  lemma:8.2
+			ANRRghi+AOGMLghi  defn:acute
+			RRghi
+			AOGMLghi
+			EAGMLghi  lemma:Euclid4
+			AOGMLGML  lemma:angleorderrespectscongruence
+			NOAOGMLGML  lemma:angletrichotomy
+		RAMLA  reductio
+		qedcase
+	case 3:EQLA
+		EQAL  lemma:equalitysymmetric
+		ORBEMAL|EQAL|BEMLA
+		RAMLA  lemma:ray4
+		qedcase
+	case 4:BELMA
+		NORAMLA  assumption
+			NEMA  lemma:betweennotequal
+			NEAM  lemma:inequalitysymmetric
+			RRMAG  lemma:collinearright
+			ACAMG  lemma:anglesofrightareacute
+			NCMAG  lemma:rightangleNC
+			NCGMA  lemma:NCorder
+			RTAMGGML  proposition:13
+			ASAMGGMLghi  lemma:acuteplusacute
+			AOGMLGML  lemma:fivehelper
+			NOAOGMLGML  lemma:angletrichotomy
+		RAMLA  reductio
+		qedcase
+	case 5:BEMLA
+		ORBEMAL|EQAL|BEMLA
+		RAMLA  lemma:ray4
+		qedcase
+	case 6:BEMAL
+		ORBEMAL|EQAL|BEMLA
+		RAMLA  lemma:ray4
+		qedcase
+RAMLA  cases
