@@ -4353,6 +4353,27 @@ new Theorem("proposition", "IV.11",
 					),
 				"BCDE"
 				),
+new Theorem("lemma", "IV.12A",
+// If B is on a circle with center K and BA = BC for points A, C of the circle not in line with B,
+// then A and C lie on opposite sides of the radius KB, and AB is not a diameter.
+// (Euclid reads this off the figure in IV.12.)
+				array("CIJKPQ", "ONAJ", "ONBJ", "ONCJ",
+					  "EEBABC", "NCABC"
+					),
+				array("OSAKBC", "NCAKB")
+				),
+new Theorem("proposition", "IV.12",
+// About a given circle to circumscribe an equilateral and equiangular pentagon.
+// Each side touches the circle at a point between its ends.
+				array("CIJKPQ", "ONAJ"),
+				array("ONBJ", "ONCJ", "ONDJ", "ONEJ",
+					  "TANGJA", "TAGHJB", "TAHLJC", "TALMJD", "TAMNJE",
+					  "BENAG", "BEGBH", "BEHCL", "BELDM", "BEMEN",
+					  "EENGGH", "EEGHHL", "EEHLLM", "EELMMN",
+					  "EANGHGHL", "EAGHLHLM", "EAHLMLMN", "EALMNMNG"
+					),
+				"BCDEGHLMN"
+				),
 new Theorem("proposition", "IV.15",
 // In a given circle to inscribe an equilateral and equiangular hexagon.
 // AD, BE, CF are diameters, as in Euclid's construction.

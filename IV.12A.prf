@@ -1,0 +1,77 @@
+CIJKPQ
+ONAJ
+ONBJ
+ONCJ
+EEBABC
+NCABC
+EEKAPQ  axiom:circle-center-radius
+EEKBPQ  axiom:circle-center-radius
+EEKCPQ  axiom:circle-center-radius
+NEKA  lemma:centernotoncircle
+NEKB  lemma:centernotoncircle
+NEPQ  axiom:nocollapse
+EEPQKB  lemma:congruencesymmetric
+EEKAKB  lemma:congruencetransitive
+EEPQKC  lemma:congruencesymmetric
+EEKAKC  lemma:congruencetransitive
+EEKBKA  lemma:congruencesymmetric
+NEAC  lemma:NCdistinct
+ANBEAMC+EEMAMC  proposition:10
+BEAMC
+EEMAMC
+ICMJ  proposition:III.02
+NOONMJ  lemma:insidenoton
+EQMB  assumption
+ EQBM  lemma:equalitysymmetric
+ ONMJ  cn:equalitysub
+ NOONMJ
+NOEQMB  reductio
+NEMB  defn:unequal
+EEAMCM  lemma:congruenceflip
+EEABCB  lemma:congruenceflip
+RRAMB  defn:rightangle
+EEAKCK  lemma:congruenceflip
+NOCOKBM  assumption
+ EQMK  assumption
+  EQKM  lemma:equalitysymmetric
+  COKBM  defn:collinear
+  NOCOKBM
+ NOEQMK  reductio
+ NEMK  defn:unequal
+ RRAMK  defn:rightangle
+ COMBK  lemma:erectedperpendicularunique3
+ COKBM  lemma:collinearorder
+ NOCOKBM
+COKBM  reductio
+NEAK  lemma:inequalitysymmetric
+NEAB  lemma:NCdistinct
+BEABK  assumption
+ BEKBA  axiom:betweennesssymmetry
+ EEKBKB  cn:congruencereflexive
+ LTKBKA  defn:lessthan
+ LTKBKB  lemma:lessthancongruence
+ NOLTKBKB  lemma:trichotomy2
+NOBEABK  reductio
+BEKAB  assumption
+ EEKAKA  cn:congruencereflexive
+ LTKAKB  defn:lessthan
+ LTKAKA  lemma:lessthancongruence
+ NOLTKAKA  lemma:trichotomy2
+NOBEKAB  reductio
+BEAKB  assumption
+ NECA  lemma:inequalitysymmetric
+ NECB  lemma:NCdistinct
+ RRACB  lemma:III.31A
+ RRBCA  lemma:8.2
+ NCBAC  lemma:NCorder
+ TRBAC  defn:triangle
+ ISBAC  defn:isosceles
+ EABACBCA  proposition:05
+ RRBAC  lemma:equaltorightisright
+ RRCAB  lemma:8.2
+ NORRBCA  lemma:8.7
+NOBEAKB  reductio
+NCAKB  defn:noncollinear
+NCKBA  lemma:NCorder
+OSAKBC  defn:oppositeside
+ANOSAKBC+NCAKB
