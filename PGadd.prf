@@ -1,0 +1,114 @@
+PGKLMN
+BEKHL
+BENGM
+PGKHGN
+PGHLMG
+PGklmn
+BEkhl
+BEngm
+PGkhgn
+PGhlmg
+EFKHGNkhgn
+EFHLMGhlmg
+PGLMGH  lemma:PGrotate
+TCMLHHGM  proposition:34
+ETMLHHGM  axiom:congruentequal
+ETMLHGMH  axiom:ETpermutation
+ETGMHMLH  axiom:ETsymmetric
+ETGMHLHM  axiom:ETpermutation
+ETLHMGMH  axiom:ETsymmetric
+ETLHMHMG  axiom:ETpermutation
+PRHLMG  defn:parallelogram
+NCHLM  lemma:parallelNC
+NCLHM  lemma:NCorder
+ANMIHZM+MILZG  lemma:diagonalsbisect
+MIHZM
+MILZG
+ANBEHZM+EEHZZM  defn:midpoint
+BEHZM
+ANBELZG+EELZZG  defn:midpoint
+BELZG
+CRLGHM  defn:cross
+OSLHMG  lemma:crossimpliesopposite
+PGLMNK  lemma:PGrotate
+BELHK  axiom:betweennesssymmetry
+ANBEMXK+BENXH  lemma:trapezoiddiagonals
+BEMXK
+BENXH
+BEKXM  axiom:betweennesssymmetry
+ANMIKYM+MILYN  lemma:diagonalsbisect
+MIKYM
+MILYN
+ANBEKYM+EEKYYM  defn:midpoint
+BEKYM
+ANBELYN+EELYYN  defn:midpoint
+BELYN
+BENYL  axiom:betweennesssymmetry
+PGlmgh  lemma:PGrotate
+TCmlhhgm  proposition:34
+ETmlhhgm  axiom:congruentequal
+ETmlhgmh  axiom:ETpermutation
+ETgmhmlh  axiom:ETsymmetric
+ETgmhlhm  axiom:ETpermutation
+ETlhmgmh  axiom:ETsymmetric
+ETlhmhmg  axiom:ETpermutation
+PRhlmg  defn:parallelogram
+NChlm  lemma:parallelNC
+NClhm  lemma:NCorder
+ANMIhzm+MIlzg  lemma:diagonalsbisect
+MIhzm
+MIlzg
+ANBEhzm+EEhzzm  defn:midpoint
+BEhzm
+ANBElzg+EElzzg  defn:midpoint
+BElzg
+CRlghm  defn:cross
+OSlhmg  lemma:crossimpliesopposite
+PGlmnk  lemma:PGrotate
+BElhk  axiom:betweennesssymmetry
+ANBEmxk+BEnxh  lemma:trapezoiddiagonals
+BEmxk
+BEnxh
+BEkxm  axiom:betweennesssymmetry
+ANMIkym+MIlyn  lemma:diagonalsbisect
+MIkym
+MIlyn
+ANBEkym+EEkyym  defn:midpoint
+BEkym
+ANBElyn+EElyyn  defn:midpoint
+BElyn
+BEnyl  axiom:betweennesssymmetry
+EFHLMGlmgh  axiom:EFpermutation
+EFlmghHLMG  axiom:EFsymmetric
+EFlmghLMGH  axiom:EFpermutation
+EFLMGHlmgh  axiom:EFsymmetric
+EFLMGHlhgm  axiom:EFpermutation
+EFlhgmLMGH  axiom:EFsymmetric
+EFlhgmLHGM  axiom:EFpermutation
+EFLHGMlhgm  axiom:EFsymmetric
+ETLHMlhm  axiom:halvesofequals
+ETHMGLHM  axiom:ETsymmetric
+ETHMGlhm  axiom:ETtransitive
+ETHMGhmg  axiom:ETtransitive
+ETHMGgmh  axiom:ETpermutation
+ETgmhHMG  axiom:ETsymmetric
+ETgmhGMH  axiom:ETpermutation
+ETGMHgmh  axiom:ETsymmetric
+ETLHMhlm  axiom:ETpermutation
+EThlmLHM  axiom:ETsymmetric
+EThlmHLM  axiom:ETpermutation
+ETHLMhlm  axiom:ETsymmetric
+EFKHGNkngh  axiom:EFpermutation
+EFknghKHGN  axiom:EFsymmetric
+EFknghKNGH  axiom:EFpermutation
+EFKNGHkngh  axiom:EFsymmetric
+EFKNMHknmh  axiom:paste2
+EFKNMHnkhm  axiom:EFpermutation
+EFnkhmKNMH  axiom:EFsymmetric
+EFnkhmNKHM  axiom:EFpermutation
+EFNKHMnkhm  axiom:EFsymmetric
+EFNKLMnklm  axiom:paste2
+EFNKLMklmn  axiom:EFpermutation
+EFklmnNKLM  axiom:EFsymmetric
+EFklmnKLMN  axiom:EFpermutation
+EFKLMNklmn  axiom:EFsymmetric

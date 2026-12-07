@@ -1,0 +1,72 @@
+NCABD
+NCCBD
+BEAOC
+BEBOD
+NCabd
+NCcbd
+BEaoc
+BEbod
+ANPGABHG+EAABHABD+EFABHGABCD+OSHABD  proposition:45B
+PGABHG
+EFABHGABCD
+PRABHG  defn:parallelogram
+NCABH  lemma:parallelNC
+NCBHG  lemma:parallelNC
+NEBH  lemma:NCdistinct
+ANBEBHE+EEHEBH  lemma:extension
+BEBHE
+NCHBG  lemma:NCorder
+EQHH  cn:equalityreflexive
+COHBH  defn:collinear
+COBHE  defn:collinear
+COHBE  lemma:collinearorder
+NEHE  lemma:betweennotequal
+NCHEG  lemma:NChelper
+NCGHE  lemma:NCorder
+NCGHB  lemma:NCorder
+ANPGGHLM+EAGHLGHE+EFGHLMabcd+OSLGHB  proposition:45B
+PGGHLM
+EAGHLGHE
+EFGHLMabcd
+OSLGHB
+NCGHB
+RTEHGGHB  proposition:13
+RTGHBEHG  lemma:RTsymmetric
+EAGHBBHG  lemma:ABCequalsCBA
+RTBHGEHG  lemma:RTcongruence
+RTEHGBHG  lemma:RTsymmetric
+EAGHEGHL  lemma:equalanglessymmetric
+NCEHG  lemma:NCorder
+EAEHGGHE  lemma:ABCequalsCBA
+EAEHGGHL  lemma:equalanglestransitive
+RTGHLBHG  lemma:RTcongruence
+RTBHGGHL  lemma:RTsymmetric
+NEHG  lemma:NCdistinct
+EQGG  cn:equalityreflexive
+ORBEHGG|EQGG|BEHGG
+RAHGG  lemma:ray4
+ANSUBHGGL+BEBHL  proposition:14
+BEBHL
+ANPGABLM+BEAGM  lemma:PGstack
+PGABLM
+BEAGM
+PGBLMA  lemma:PGrotate
+PGBHGA  lemma:PGrotate
+PGHLMG  lemma:PGrotate
+EFABCDABHG  axiom:EFsymmetric
+EFABCDBHGA  axiom:EFpermutation
+EFBHGAABCD  axiom:EFsymmetric
+EFabcdGHLM  axiom:EFsymmetric
+EFabcdHLMG  axiom:EFpermutation
+EFHLMGabcd  axiom:EFsymmetric
+ANMIBpM+MILpA  lemma:diagonalsbisect
+MIBpM
+MILpA
+ANBEBpM+EEBppM  defn:midpoint
+BEBpM
+ANBELpA+EELppA  defn:midpoint
+BELpA
+PRBLMA  defn:parallelogram
+NCBLM  lemma:parallelNC
+EFBLMABLMA  lemma:EFreflexive
+TWABCDabcdBLMA  defn:togetherwith

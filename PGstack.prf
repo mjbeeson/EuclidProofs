@@ -1,0 +1,92 @@
+PGFKHG
+PGGHML
+BEKHM
+PRFKHG  defn:parallelogram
+NCFKH  lemma:parallelNC
+NCKHG  lemma:parallelNC
+NCHKF  lemma:NCorder
+%next to show PRFKLM  using I.30
+
+NEFK  lemma:NCdistinct
+PRGHML  defn:parallelogram
+NCGHM  lemma:parallelNC
+NEGH  lemma:NCdistinct
+PRGHML  defn:parallelogram
+NCHML  lemma:parallelNC
+NELM  lemma:NCdistinct
+EQKK  cn:equalityreflexive
+EQHH  cn:equalityreflexive
+EQMM  cn:equalityreflexive
+COFKK  defn:collinear
+COGHH  defn:collinear
+COLMM  defn:collinear
+BEKHM
+PRFKGH  lemma:parallelflip
+PRMLGH  lemma:parallelsymmetric
+PRLMGH   lemma:parallelflip
+PRFKLM  proposition:30
+PRFKML  lemma:parallelflip
+
+% Next show FG and LF both parallel KM and apply Playfair
+% Euclid essentially gives a proof of Playfair here instead
+
+PGFKHG
+PGGHML
+PRFGKH  defn:parallelogram
+PRGLHM  defn:parallelogram
+PRFGHK  lemma:parallelflip
+COKHM  defn:collinear
+COHKM  lemma:collinearorder
+NEKM  lemma:betweennotequal
+NEMK  lemma:inequalitysymmetric
+PRFGMK  lemma:collinearparallel
+COHMK  lemma:collinearorder
+PRGLKM  lemma:collinearparallel
+PRGLMK  lemma:parallelflip
+PRMKGL  lemma:parallelsymmetric
+PRMKFG  lemma:parallelsymmetric
+PRMKGF  lemma:parallelflip
+COGLF   lemma:Playfair
+COGFL   lemma:collinearorder
+NCFLM  lemma:parallelNC
+NELF   lemma:NCdistinct
+PRMKLF  lemma:collinearparallel
+PRLFMK  lemma:parallelsymmetric
+PRFLKM  lemma:parallelflip
+PGFKML  defn:parallelogram
+NCFKH  lemma:parallelNC
+NEKH  lemma:betweennotequal
+BEKHM
+% Next prove BEFGL
+PRGHLM lemma:parallelflip
+TPGHLM  lemma:paralleldef2B
+SSLMGH  defn:tarski_parallel
+PRFKGH lemma:parallelflip
+PRGHFK  lemma:parallelsymmetric
+TPGHFK  lemma:paralleldef2B
+SSFKGH  defn:tarski_parallel
+EQHH   cn:equalityreflexive
+COGHH  defn:collinear
+NCGHK  lemma:NCorder
+OSKGHM  defn:oppositeside
+OSFGHM  lemma:planeseparation
+OSMGHF  lemma:oppositesidesymmetric
+OSLGHF  lemma:planeseparation
+ANBELtF+COGHt+NCGHL  defn:oppositeside
+BELtF
+COGHt
+COFLG lemma:collinearorder
+COLtF  defn:collinear
+COFLt  lemma:collinearorder
+NEFL  lemma:NCdistinct
+COLGt lemma:collinear4
+COtGL  lemma:collinearorder
+COtGH  lemma:collinearorder
+NEtG  assumption
+ COGLH   lemma:collinear4
+ COGHL   lemma:collinearorder
+ NCGHL
+EQtG  reductio
+BELGF  cn:equalitysub
+BEFGL  axiom:betweennesssymmetry
+ANPGFKML+BEFGL

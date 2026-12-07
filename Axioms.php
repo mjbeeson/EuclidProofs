@@ -2599,6 +2599,49 @@ $results = array(
 					 ),
 				array("EFHLMGhlmg")
 				),
+	new Theorem( "proposition", "45B",
+	// I.45 applied to a given segment FK, on the side away from R (Euclid's own construction)
+				array("NCJEN",
+					  "NCABD",
+					  "NCCBD",
+					  "BEAOC",
+					  "BEBOD",
+					  "NCFKR"
+					 ),
+				array("PGFKXY",
+					  "EAFKXJEN",
+					  "EFFKXYABCD",
+					  "OSXFKR"
+					 ),
+				"XY"
+				),
+	new Theorem( "lemma", "PGstack",
+	// two parallelograms on a common side, with bases in a line, make a parallelogram (from the proof of I.45)
+				array("PGFKHG",
+					  "PGGHML",
+					  "BEKHM"
+					 ),
+				array("PGFKML",
+					  "BEFGL"
+					 )
+				),
+	new Theorem( "lemma", "PGadd",
+	// equals added to equals: parallelograms cut into two by a parallel
+				array("PGKLMN", "BEKHL", "BENGM", "PGKHGN", "PGHLMG",
+					  "PGklmn", "BEkhl", "BEngm", "PGkhgn", "PGhlmg",
+					  "EFKHGNkhgn",
+					  "EFHLMGhlmg"
+					 ),
+				array("EFKLMNklmn")
+				),
+	new Theorem( "lemma", "TWexists",
+	// any two (convex) quadrilaterals have a sum
+				array("NCABD", "NCCBD", "BEAOC", "BEBOD",
+					  "NCabd", "NCcbd", "BEaoc", "BEbod"
+					 ),
+				array("TWABCDabcdXYZU"),
+				"XYZU"
+				),
 	new Theorem( "lemma", "TWcancel",
 				array("TWABCDabcdPQRS",
 					  "TWEFGHefghpqrs",
