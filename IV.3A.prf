@@ -1,0 +1,128 @@
+CIJKPQ
+ONAJ
+ONBJ
+NCAKB
+NEAK  lemma:NCdistinct
+NEKA  lemma:inequalitysymmetric
+NEKB  lemma:NCdistinct
+NEAB  lemma:NCdistinct
+NEBA  lemma:inequalitysymmetric
+EEKAKB  lemma:radiiequal
+EEAKBK  lemma:congruenceflip
+ANBEAXB+EEXAXB  proposition:10
+BEAXB
+EEXAXB
+EEAXBX  lemma:congruenceflip
+NCABK  lemma:NCorder
+EQAA  cn:equalityreflexive
+COABA  defn:collinear
+COAXB  defn:collinear
+COABX  lemma:collinearorder
+NEAX  lemma:betweennotequal
+NCAXK  lemma:NChelper
+NEXK  lemma:NCdistinct
+RRAXK  defn:rightangle
+ANACXAK+ACXKA+ACKAX+ACAKX  lemma:anglesofrightareacute
+ACAKX
+ANBEKAa+EEAaKA  lemma:extension
+BEKAa
+ANBEBAb+EEAbBA  lemma:extension
+BEBAb
+COKAA  defn:collinear
+NCKAB  lemma:NCorder
+OSBKAb  defn:oppositeside
+OSbKAB  lemma:oppositesidesymmetric
+ANBEbcB+COKAc+NCKAb  defn:oppositeside
+NCKAb
+EQKK  cn:equalityreflexive
+COKAK  defn:collinear
+COKAa  defn:collinear
+NEKa  lemma:betweennotequal
+NCKab  lemma:NChelper
+ANRRKAt+OStKab  proposition:11B
+RRKAt
+OStKab
+ANBEtub+COKau+NCKat  defn:oppositeside
+BEtub
+COKau
+NCKat
+COKaA  lemma:collinearorder
+NCKaB  lemma:NChelper
+SStBKa  defn:sameside
+ORBEAXB|EQXB|BEABX
+RAABX  lemma:ray4
+SStXKa  lemma:sameside2
+NCKAt  lemma:rightangleNC
+NEAt  lemma:NCdistinct
+NEtA  lemma:inequalitysymmetric
+ANBEtAs+EEAstA  lemma:extension
+BEtAs
+BEsAt  axiom:betweennesssymmetry
+OStKas  defn:oppositeside
+SSXtKa  lemma:samesidesymmetric
+OSXKas  lemma:planeseparation
+OSsKaX  lemma:oppositesidesymmetric
+ANBEszX+COKaz+NCKas  defn:oppositeside
+BEszX
+COKaz
+NCKas
+COKaK  defn:collinear
+COAzK  lemma:collinear5
+COAKz  lemma:collinearorder
+NCAKs  lemma:NChelper
+OSsAKX  defn:oppositeside
+ANBEXKk+EEKkXK  lemma:extension
+BEXKk
+BEkKX  axiom:betweennesssymmetry
+RRtAK  lemma:8.2
+ASAKXtAKfgh  lemma:acuteplusright
+AStAKAKXfgh  lemma:anglesumcommutative
+ANBEsAM+BEkKM  lemma:EuclidOriginal
+BEsAM
+BEkKM
+RAAtM  defn:ray
+RRKAM  lemma:8.3
+RAKXM  defn:ray
+ANLTAXAK+LTXKAK  lemma:legsmallerhypotenuse
+LTXKAK
+ANLTKAKM+LTAMKM  lemma:legsmallerhypotenuse
+LTKAKM
+EEAKKA  cn:equalityreverse
+LTXKKA  lemma:lessthancongruence
+LTXKKM  lemma:lessthantransitive
+EEXKKX  cn:equalityreverse
+LTKXKM  lemma:lessthancongruence2
+BEKXM  lemma:lessthanbetween
+NCKAX  lemma:NCorder
+TRKAX  defn:triangle
+EQBB  cn:equalityreflexive
+COABB  defn:collinear
+NEXB  lemma:betweennotequal
+NCXBK  lemma:NChelper
+NCKBX  lemma:NCorder
+TRKBX  defn:triangle
+EEKXKX  cn:congruencereflexive
+EAAKXBKX  proposition:08
+EABKXAKX  lemma:equalanglessymmetric
+ORBEKAA|EQAA|BEKAA
+RAKAA  lemma:ray4
+ORBEKBB|EQBB|BEKBB
+RAKBB  lemma:ray4
+EABKXAKM  lemma:equalangleshelper
+EAAKMBKX  lemma:equalanglessymmetric
+EAAKMBKM  lemma:equalangleshelper
+EEKMKM  cn:congruencereflexive
+EEAMBM  proposition:04
+EAKAMKBM  proposition:04
+EAKMAKMB  proposition:04
+EAKBMKAM  lemma:equalanglessymmetric
+RRKBM  lemma:equaltorightisright
+NCKAM  lemma:rightangleNC
+NCAMK  lemma:NCorder
+EAAMKKMA  lemma:ABCequalsCBA
+NCKBM  lemma:rightangleNC
+NCKMB  lemma:NCorder
+EAKMBBMK  lemma:ABCequalsCBA
+EAAMKKMB  lemma:equalanglestransitive
+EAAMKBMK  lemma:equalanglestransitive
+ANRRKAM+RRKBM+BEAXB+BEKXM+EAAMKBMK+RRAXK

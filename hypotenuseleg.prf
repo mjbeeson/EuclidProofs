@@ -1,0 +1,27 @@
+RRABC
+RRabc
+EEACac
+EEABab
+NCABC  lemma:rightangleNC
+NCabc  lemma:rightangleNC
+NECB  lemma:NCdistinct
+NEbc  lemma:NCdistinct
+ANBECBH+EEBHbc  lemma:extension
+BECBH
+EEBHbc
+RRCBA  lemma:8.2
+COCBH  defn:collinear
+NEBH  lemma:betweennotequal
+NEHB  lemma:inequalitysymmetric
+RRHBA  lemma:collinearright
+RRABH  lemma:8.2
+EAABHabc  lemma:Euclid4
+EEBAba  lemma:congruenceflip
+EEAHac  proposition:04
+EEacAH  lemma:congruencesymmetric
+EEACAH  lemma:congruencetransitive
+EECAHA  lemma:congruenceflip
+MICBH  lemma:altitudebisectsbase
+EECBBH  defn:midpoint
+EEBCBH  lemma:congruenceflip
+EEBCbc  lemma:congruencetransitive

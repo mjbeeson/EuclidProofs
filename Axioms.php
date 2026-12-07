@@ -3875,6 +3875,25 @@ new Theorem("proposition", "III.34",
 					),
 				"XY"
 				),
+new Theorem("lemma", "hypotenuseleg",
+// Right triangles with equal hypotenuses and one pair of equal legs have the other legs equal.
+// Not in Euclid; used in Book IV for the touching points of circles and triangles.
+				array("RRABC",
+					  "RRabc",
+					  "EEACac",     // equal hypotenuses
+					  "EEABab"      // equal legs
+					),
+				array("EEBCbc")
+				),
+new Theorem("lemma", "footbetween",
+// If the angles at M and L of triangle GML are acute, the foot A of the perpendicular
+// from G to ML lies between M and L.  (Euclid assumes the points of contact lie on the sides.)
+				array("PAGAMLA",    // GA perpendicular to ML at A
+					  "ACGML",
+					  "ACGLM"
+					),
+				array("BEMAL")
+				),
 new Theorem("proposition", "IV.1",
 // Into a given circle to fit a straight line equal to a given straight line
 // which is not greater than the diameter of the circle.
@@ -3915,6 +3934,45 @@ new Theorem("proposition", "IV.2",
 					  "EAXAYEDF"
 					),
 				"XY"
+				),
+new Theorem("lemma", "IV.3A",
+// The tangents at two points A, B of a circle (not the ends of a diameter) meet at a point M;
+// the midpoint X of AB lies between the center K and M, and KM bisects angle AMB.
+// (Euclid assumes in IV.3 that the tangents meet.)
+				array("CIJKPQ",
+					  "ONAJ",
+					  "ONBJ",
+					  "NCAKB"
+					),
+				array("RRKAM",
+					  "RRKBM",
+					  "BEAXB",
+					  "BEKXM",
+					  "EAAMKBMK",
+					  "RRAXK"
+					),
+				"MX"
+				),
+new Theorem("proposition", "IV.3",
+// About a given circle to circumscribe a triangle equiangular with a given triangle.
+// Each side touches the circle at a point between its ends (Def. IV.4 with Def. III.2).
+				array("CIJKPQ",
+					  "ONBJ",
+					  "NCDEF"
+					),
+				array("ONAJ",
+					  "ONCJ",
+					  "TALMJA",
+					  "TAMNJB",
+					  "TANLJC",
+					  "BELAM",
+					  "BEMBN",
+					  "BENCL",
+					  "EALMNDEF",
+					  "EALNMDFE",
+					  "EAMLNEDF"
+					),
+				"ACLMN"
 				),
 /*
 

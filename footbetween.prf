@@ -1,0 +1,92 @@
+PAGAMLA
+ACGML
+ACGLM
+ANCOGAA+COMLA+COMLx+RRxAG  defn:perpat
+COMLA
+COMLx
+RRxAG
+NCxAG  lemma:rightangleNC
+NExA  lemma:NCdistinct
+ANRRstu+AOGMLstu  defn:acute
+RRstu
+AOGMLstu
+NCGML  lemma:angleorderNC
+NEML  lemma:NCdistinct
+COLMx  lemma:collinearorder
+COLMA  lemma:collinearorder
+EQMM  cn:equalityreflexive
+COMLM  defn:collinear
+EQLL  cn:equalityreflexive
+COMLL  defn:collinear
+COxAM  lemma:collinear5
+COxAL  lemma:collinear5
+OREQML|EQMA|EQLA|BELMA|BEMLA|BEMAL  defn:collinear
+cases BEMAL:EQML|EQMA|EQLA|BELMA|BEMLA|BEMAL
+	case 1:EQML
+		NOBEMAL  assumption
+			NEML
+		BEMAL  reductio
+		qedcase
+	case 2:EQMA
+		NOBEMAL  assumption
+			EQAM  lemma:equalitysymmetric
+			RRxMG  cn:equalitysub
+			COxML  cn:equalitysub
+			NELM  lemma:inequalitysymmetric
+			RRLMG  lemma:collinearright
+			RRGML  lemma:8.2
+			ANRRghi+AOGMLghi  defn:acute
+			RRghi
+			AOGMLghi
+			EAGMLghi  lemma:Euclid4
+			AOGMLGML  lemma:angleorderrespectscongruence
+			NOAOGMLGML  lemma:angletrichotomy
+		BEMAL  reductio
+		qedcase
+	case 3:EQLA
+		NOBEMAL  assumption
+			EQAL  lemma:equalitysymmetric
+			RRxLG  cn:equalitysub
+			COxLM  cn:equalitysub
+			NEML
+			RRMLG  lemma:collinearright
+			RRGLM  lemma:8.2
+			ANRRghi+AOGLMghi  defn:acute
+			RRghi
+			AOGLMghi
+			EAGLMghi  lemma:Euclid4
+			AOGLMGLM  lemma:angleorderrespectscongruence
+			NOAOGLMGLM  lemma:angletrichotomy
+		BEMAL  reductio
+		qedcase
+	case 4:BELMA
+		NOBEMAL  assumption
+			NEMA  lemma:betweennotequal
+			NEAM  lemma:inequalitysymmetric
+			RRMAG  lemma:collinearright
+			ACAMG  lemma:anglesofrightareacute
+			NCMAG  lemma:rightangleNC
+			NCGMA  lemma:NCorder
+			RTAMGGML  proposition:13
+			ASAMGGMLghi  lemma:acuteplusacute
+			AOGMLGML  lemma:fivehelper
+			NOAOGMLGML  lemma:angletrichotomy
+		BEMAL  reductio
+		qedcase
+	case 5:BEMLA
+		NOBEMAL  assumption
+			NELA  lemma:betweennotequal
+			NEAL  lemma:inequalitysymmetric
+			RRLAG  lemma:collinearright
+			ACALG  lemma:anglesofrightareacute
+			NCLAG  lemma:rightangleNC
+			NCGLA  lemma:NCorder
+			RTALGGLM  proposition:13
+			ASALGGLMghi  lemma:acuteplusacute
+			AOGLMGLM  lemma:fivehelper
+			NOAOGLMGLM  lemma:angletrichotomy
+		BEMAL  reductio
+		qedcase
+	case 6:BEMAL
+		qedcase
+BEMAL  cases
