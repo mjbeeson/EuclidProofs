@@ -1,0 +1,64 @@
+REABCD
+REabcd
+EEABab
+EEBCbc
+ANRRDAB+RRABC+RRBCD+RRCDA+CRACBD  defn:rectangle
+RRDAB
+RRBCD
+CRACBD
+ANRRdab+RRabc+RRbcd+RRcda+CRacbd  defn:rectangle
+RRdab
+RRbcd
+CRacbd
+PGABCD  lemma:rectangleparallelogram
+PGabcd  lemma:rectangleparallelogram
+ANEEADBC+EEABDC+EABADDCB+EAADCCBA+TCBADDCB  proposition:34
+EEADBC
+EEABDC
+ANEEadbc+EEabdc+EAbaddcb+EAadccba+TCbaddcb  proposition:34
+EEadbc
+EEabdc
+EEADbc  lemma:congruencetransitive
+EEbcad  lemma:congruencesymmetric
+EEADad  lemma:congruencetransitive
+EADABdab  lemma:Euclid4
+PRABCD  defn:parallelogram
+PRabcd  defn:parallelogram
+NCABD  lemma:parallelNC
+NCabd  lemma:parallelNC
+EEDBdb  proposition:04
+EEBDbd  lemma:congruenceflip
+TRABD  defn:triangle
+TCABDabd  defn:trianglecongruence
+ETABDabd  axiom:congruentequal
+ETABDbda  axiom:ETpermutation
+ETbdaABD  axiom:ETsymmetric
+ETbdaBDA  axiom:ETpermutation
+ETBDAbda axiom:ETsymmetric
+EEDCAB  lemma:congruencesymmetric
+EEDCab  lemma:congruencetransitive
+EEabdc  
+EEDCdc  lemma:congruencetransitive
+EECDcd  lemma:congruenceflip
+EABCDbcd  lemma:Euclid4
+NCBCD  lemma:parallelNC
+EECBcb  lemma:congruenceflip
+EEBDbd
+TRBCD  defn:triangle
+TCBCDbcd  defn:trianglecongruence
+ETBCDbcd  axiom:congruentequal
+ETBCDbdc  axiom:ETpermutation
+ETbdcBCD  axiom:ETsymmetric
+ETbdcBDC  axiom:ETpermutation
+ETBDCbdc  axiom:ETsymmetric
+ANBEAMC+BEBMD  defn:cross
+BEAMC
+BEBMD
+ANBEamc+BEbmd  defn:cross
+BEamc
+BEbmd
+EFBADCbadc  axiom:paste3
+EFBADCabcd  axiom:EFpermutation
+EFabcdBADC  axiom:EFsymmetric
+EFabcdABCD  axiom:EFpermutation
+EFABCDabcd  axiom:EFsymmetric

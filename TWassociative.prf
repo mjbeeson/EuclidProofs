@@ -1,0 +1,108 @@
+TWABCDabcdPQRS
+TWPQRSEFGHefgh
+ANPGKLMN+BEKIL+BENJM+PGKIJN+PGILMJ+EFKIJNABCD+EFILMJabcd+EFKLMNPQRS  defn:togetherwith
+PGKLMN
+BEKIL
+BENJM
+PGKIJN
+PGILMJ
+EFKIJNABCD
+EFILMJabcd
+EFKLMNPQRS
+ANPGtuvw+BEtxu+BEwyv+PGtxyw+PGxuvy+EFtxywPQRS+EFxuvyEFGH+EFtuvwefgh  defn:togetherwith
+PGtuvw
+BEtxu
+BEwyv
+PGtxyw
+PGxuvy
+EFtxywPQRS
+EFxuvyEFGH
+EFtuvwefgh
+PRxuvy  defn:parallelogram
+ANNCxuv+NCxvy+NCuvy+NCxuy  lemma:parallelNC
+NCxuy
+NCuvy
+NCvuy  lemma:NCorder
+ANMIxov+MIuoy  lemma:diagonalsbisect
+MIxov
+MIuoy
+ANBExov+EExoov  defn:midpoint
+BExov
+ANBEuoy+EEuooy  defn:midpoint
+BEuoy
+PRKLMN  defn:parallelogram
+NCKLM  lemma:parallelNC
+NCMLK  lemma:NCorder
+NEKL  lemma:NCdistinct
+ANBEKLW+EELWKL  lemma:extension
+BEKLW
+NCLKM  lemma:NCorder
+EQLL  cn:equalityreflexive
+COLKL  defn:collinear
+COKLW  defn:collinear
+COLKW  lemma:collinearorder
+NELW  lemma:betweennotequal
+NCLWM  lemma:NChelper
+NCMLW  lemma:NCorder
+ANPGMLOT+EAMLOMLW+EFMLOTxuvy+OSOMLK  proposition:45B
+PGMLOT
+EAMLOMLW
+EFMLOTxuvy
+OSOMLK
+RTWLMMLK  proposition:13
+RTMLKWLM  lemma:RTsymmetric
+EAMLKKLM  lemma:ABCequalsCBA
+RTKLMWLM  lemma:RTcongruence
+RTWLMKLM  lemma:RTsymmetric
+EAMLWMLO  lemma:equalanglessymmetric
+NCWLM  lemma:NCorder
+EAWLMMLW  lemma:ABCequalsCBA
+EAWLMMLO  lemma:equalanglestransitive
+RTMLOKLM  lemma:RTcongruence
+RTKLMMLO  lemma:RTsymmetric
+NEML  lemma:NCdistinct
+NELM  lemma:inequalitysymmetric
+EQMM  cn:equalityreflexive
+ORBELMM|EQMM|BELMM
+RALMM  lemma:ray4
+ANSUKLMMO+BEKLO  proposition:14
+BEKLO
+PGLMNK  lemma:PGrotate
+PGMNKL  lemma:PGrotate
+PGNKLM  lemma:PGrotate
+ANPGNKOT+BENMT  lemma:PGstack
+PGNKOT
+BENMT
+PGLMJI  lemma:PGrotate
+PGMJIL  lemma:PGrotate
+PGJILM  lemma:PGrotate
+BEILO  lemma:3.6a
+ANPGJIOT+BEJMT  lemma:PGstack
+PGJIOT
+BEJMT
+PGLOTM  lemma:PGrotate
+PGIOTJ  lemma:PGrotate
+EFxuvyMLOT  axiom:EFsymmetric
+EFxuvyLOTM  axiom:EFpermutation
+EFLOTMxuvy  axiom:EFsymmetric
+EFLOTMEFGH  axiom:EFtransitive
+PRIOTJ  defn:parallelogram
+NCIOT  lemma:parallelNC
+ANMIIqT+MIOqJ  lemma:diagonalsbisect
+MIIqT
+MIOqJ
+ANBEIqT+EEIqqT  defn:midpoint
+BEIqT
+ANBEOqJ+EEOqqJ  defn:midpoint
+BEOqJ
+EFIOTJIOTJ  lemma:EFreflexive
+TWabcdEFGHIOTJ  defn:togetherwith
+PGKOTN  lemma:PGrotate
+BEKIO  lemma:3.6b
+BENJT  lemma:3.6b
+EFPQRStxyw  axiom:EFsymmetric
+EFKLMNtxyw  axiom:EFtransitive
+EFKOTNtuvw  lemma:PGadd
+EFKOTNefgh  axiom:EFtransitive
+TWABCDIOTJefgh  defn:togetherwith
+ANTWabcdEFGHIOTJ+TWABCDIOTJefgh

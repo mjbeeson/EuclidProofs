@@ -2469,6 +2469,14 @@ $results = array(
 				array("REABCD"),
 				array("REBCDA")
 			   ),
+	new Theorem( "lemma", "rectanglesequal",
+				array("REABCD",
+					  "REabcd",
+					  "EEABab",
+					  "EEBCbc"
+					 ),
+				array("EFABCDabcd")
+			   ),
 	new Theorem( "lemma", "squaresequal",
 				array("EEABab",
 					  "SQABCD",
@@ -2640,6 +2648,16 @@ $results = array(
 					  "NCabd", "NCcbd", "BEaoc", "BEbod"
 					 ),
 				array("TWABCDabcdXYZU"),
+				"XYZU"
+				),
+	new Theorem( "lemma", "TWassociative",
+	// (X + Y) + Z = W  implies  X + (Y + Z) = W
+				array("TWABCDabcdPQRS",
+					  "TWPQRSEFGHefgh"
+					 ),
+				array("TWabcdEFGHXYZU",
+					  "TWABCDXYZUefgh"
+					 ),
 				"XYZU"
 				),
 	new Theorem( "lemma", "TWcancel",
