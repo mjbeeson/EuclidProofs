@@ -1,0 +1,190 @@
+NEAB
+ANBEACB+RECBUV+EEBUAB+SQACWY+EFCBUVACWY  proposition:II.11
+BEACB
+RECBUV
+EEBUAB
+SQACWY
+EFCBUVACWY
+CIJAAB  postulate:Euclid3
+EEABAB  cn:congruencereflexive
+ONBJ  defn:on
+NEBA  lemma:inequalitysymmetric
+ANBEBAE+EEAEAB  lemma:extension
+BEBAE
+EEAEAB
+ONEJ  defn:on
+BEEAB  axiom:betweennesssymmetry
+NEAC  lemma:betweennotequal
+EEACAC  cn:congruencereflexive
+LTACAB  defn:lessthan
+EEEAAB  lemma:congruenceflip
+LTABEB  defn:lessthan
+LTACEB  lemma:lessthantransitive
+NOLTEBAC  lemma:trichotomy2
+ANONDJ+EEBDAC  proposition:IV.1
+ONDJ
+EEBDAC
+EEACBD  lemma:congruencesymmetric
+EEADAB  axiom:circle-center-radius
+NEAD  lemma:centernotoncircle
+NEBD  axiom:nocollapse
+BEABD  assumption
+ EEABAB
+ LTABAD  defn:lessthan
+ LTABAB  lemma:lessthancongruence
+ NOLTABAB  lemma:trichotomy2
+NOBEABD  reductio
+BEADB  assumption
+ EEADAD  cn:congruencereflexive
+ LTADAB  defn:lessthan
+ LTABAB  lemma:lessthancongruence2
+ NOLTABAB  lemma:trichotomy2
+NOBEADB  reductio
+BEBAD  assumption
+ EEBABA  cn:congruencereflexive
+ LTBABD  defn:lessthan
+ LTBAAC  lemma:lessthancongruence
+ EEBAAB  cn:equalityreverse
+ LTABAC  lemma:lessthancongruence2
+ LTABAB  lemma:lessthantransitive
+ NOLTABAB  lemma:trichotomy2
+NOBEBAD  reductio
+NCABD  defn:noncollinear
+COABC  defn:collinear
+EQAA  cn:equalityreflexive
+COABA  defn:collinear
+NCACD  lemma:NChelper
+ANCIKOOA+ONCK+ONDK+EEOAOC+EEOAOD  proposition:IV.5
+CIKOOA
+ONCK
+ONDK
+NEOC  lemma:centernotoncircle
+EEOAOC
+EEOCOA  lemma:congruencesymmetric
+NEOA  axiom:nocollapse
+EEOAOA  cn:congruencereflexive
+ONAK  defn:on
+REBUVC  lemma:rectanglerotate
+PGCBUV  lemma:rectangleparallelogram
+ANEECVBU+EECBVU+EABCVVUB+EACVUUBC+TCBCVVUB  proposition:34
+EECBVU
+EEVUCB  lemma:congruencesymmetric
+EEUVBC  lemma:congruenceflip
+EFACWYCBUV  axiom:EFsymmetric
+EFACWYBUVC  axiom:EFpermutation
+EFBUVCACWY  axiom:EFsymmetric
+TABDKD  proposition:III.37
+ANCIKghi+ONDK+BEBDj+NOLCBjK+COBDj+NEBD  defn:tangentline
+BEBDj
+NOLCBjK
+EQjj  cn:equalityreflexive
+COBjj  defn:collinear
+NEBj  lemma:betweennotequal
+TABjKD  defn:tangentline
+NCDCA  lemma:NCorder
+NECD  lemma:NCdistinct
+NEDC  lemma:inequalitysymmetric
+ANBEDMC+EEMDMC  proposition:10
+BEDMC
+ICMK  proposition:III.02
+EQDD  cn:equalityreflexive
+CODCD  defn:collinear
+CODMC  defn:collinear
+CODCM  lemma:collinearorder
+NEDM  lemma:betweennotequal
+NCDMA  lemma:NChelper
+NEMA  lemma:NCdistinct
+NEAM  lemma:inequalitysymmetric
+ANCOAMq+BEAMp+ONqK+ONpK+BEqMp  postulate:line-circle
+BEAMp
+ONpK
+OSADCp  defn:oppositeside
+EQCC  cn:equalityreflexive
+CODCC  defn:collinear
+OSADCB  defn:oppositeside
+OSpDCA  lemma:oppositesidesymmetric
+ANBEpkA+CODCk+NCDCp  defn:oppositeside
+NCDCp
+OSBDCA  lemma:oppositesidesymmetric
+ANBEBlA+CODCl+NCDCB  defn:oppositeside
+NCDCB
+BEpMA  axiom:betweennesssymmetry
+BEBCA  axiom:betweennesssymmetry
+SSpBDC  defn:sameside
+OSBDCj  defn:oppositeside
+OSpDCj  lemma:planeseparation
+ANEAjDCDpC+EABDCDAC  proposition:III.32
+EABDCDAC
+NCDAC  lemma:NCorder
+TRDAC  defn:triangle
+ASCDADACDCB  proposition:32
+COACB  defn:collinear
+COACC  defn:collinear
+NEBC  lemma:betweennotequal
+NCBCD  lemma:NChelper
+NCBDC  lemma:NCorder
+EABDCBDC  lemma:equalanglesreflexive
+NCCDA  lemma:NCorder
+EACDACDA  lemma:equalanglesreflexive
+ASBDCCDABDA  defn:anglesum
+ASDACCDADCB  lemma:anglesumcommutative
+EABDADCB  lemma:angleaddition
+EEADAB
+EEABAD  lemma:congruencesymmetric
+TRABD  defn:triangle
+ISABD  defn:isosceles
+EAABDADB  proposition:05
+ORBEBCA|EQAC|BEBAC
+RABAC  lemma:ray4
+EQDD
+NEDB  lemma:inequalitysymmetric
+ORBEBDD|EQDD|BEBDD
+RABDD  lemma:ray4
+EAABDABD  lemma:equalanglesreflexive
+EAABDCBD  lemma:equalangleshelper
+NCDBC  lemma:NCorder
+EADBCCBD  lemma:ABCequalsCBA
+EACBDABD  lemma:equalanglessymmetric
+NCADB  lemma:NCorder
+EAADBBDA  lemma:ABCequalsCBA
+EADBCABD  lemma:equalanglestransitive
+EADBCADB  lemma:equalanglestransitive
+EADBCBDA  lemma:equalanglestransitive
+EADBCDCB  lemma:equalanglestransitive
+TRDBC  defn:triangle
+EEDBDC  proposition:06
+EECAAC  cn:equalityreverse
+EECABD  lemma:congruencetransitive
+EEBDDB  cn:equalityreverse
+EECADB  lemma:congruencetransitive
+EECADC  lemma:congruencetransitive
+EECACD  lemma:congruenceflip
+NCCAD  lemma:NCorder
+TRCAD  defn:triangle
+ISCAD  defn:isosceles
+EACADCDA  proposition:05
+EADACCAD  lemma:ABCequalsCBA
+EADACCDA  lemma:equalanglestransitive
+DADCBDAC  lemma:sumofequalsisdouble
+ASDACDACDCB  lemma:doublesum2
+ORBEACB|EQBC|BEABC
+RAABC  lemma:ray4
+ORBEADD|EQDD|BEADD
+RAADD  lemma:ray4
+NCBAD  lemma:NCorder
+EABADBAD  lemma:equalanglesreflexive
+EABADCAD  lemma:equalangleshelper
+EACADBAD  lemma:equalanglessymmetric
+EADACBAD  lemma:equalanglestransitive
+ASBADBADDCB  lemma:anglesumrespectscongruence
+EADCBBDA  lemma:equalanglessymmetric
+NCBDA  lemma:NCorder
+EABDAADB  lemma:ABCequalsCBA
+EAADBABD  lemma:equalanglessymmetric
+EADCBADB  lemma:equalanglestransitive
+EADCBABD  lemma:equalanglestransitive
+ASBADBADABD  lemma:angleaddition2
+DAABDBAD  lemma:doublesum
+ASBADBADADB  lemma:angleaddition2
+DAADBBAD  lemma:doublesum
+ANISABD+DAABDBAD+DAADBBAD

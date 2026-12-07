@@ -4324,6 +4324,15 @@ new Theorem("proposition", "IV.9",
 					),
 				"JM"
 				),
+new Theorem("proposition", "IV.10",
+// To construct an isosceles triangle having each of the angles at the base double of the remaining one.
+				array("NEAB"),
+				array("ISABX",
+					  "DAABXBAX",
+					  "DAAXBBAX"
+					),
+				"X"
+				),
 new Theorem("proposition", "IV.15",
 // In a given circle to inscribe an equilateral and equiangular hexagon.
 // AD, BE, CF are diameters, as in Euclid's construction.
