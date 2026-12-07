@@ -1,0 +1,538 @@
+CIJGPQ
+ONAJ
+NEGA  lemma:centernotoncircle
+NEAG  lemma:inequalitysymmetric
+EEGAPQ  axiom:circle-center-radius
+NEPQ  axiom:nocollapse
+ANBEAGD+EEGDGA  lemma:extension
+BEAGD
+EEGDGA
+NEGD  lemma:betweennotequal
+ANELGDC+TRGDC  proposition:01
+ELGDC
+TRGDC
+ANEEGDDC+EEDCCG  defn:equilateral
+EEGDDC
+EEDCCG
+NCGDC  defn:triangle
+NCDGC  lemma:NCorder
+NCCGD  lemma:NCorder
+NCGCD  lemma:NCorder
+NCCDG  lemma:NCorder
+NEGC  lemma:NCdistinct
+ANRAGDK+EALGKDGC+OSLGDC  proposition:23B
+RAGDK
+EALGKDGC
+OSLGDC
+NELG  lemma:angledistinct
+NEGL  lemma:inequalitysymmetric
+ANRAGLE+EEGEGC  lemma:layoff
+RAGLE
+EEGEGC
+RAGKD  lemma:ray5
+EADGCLGK  lemma:equalanglessymmetric
+EADGCEGD  lemma:equalangleshelper
+EAEGDDGC  lemma:equalanglessymmetric
+RAGEL  lemma:ray5
+EQGG  cn:equalityreflexive
+COGDG  defn:collinear
+OSEGDC  lemma:9.5
+NCEGD  lemma:equalanglesNC
+NCGDE  lemma:NCorder
+NCGED  lemma:NCorder
+EADGCCGD  lemma:ABCequalsCBA
+EAEGDCGD  lemma:equalanglestransitive
+EEGDGD  cn:congruencereflexive
+ANEEEDCD+EAGEDGCD+EAGDEGDC  proposition:04
+EEEDCD
+ANBEGMD+EEMGMD  proposition:10
+BEGMD
+EEMGMD
+EEGMDM  lemma:congruenceflip
+EECGDC  lemma:congruencesymmetric
+EEGCDC  lemma:congruenceflip
+COGMD  defn:collinear
+COGDM  lemma:collinearorder
+NEGM  lemma:betweennotequal
+NCGMC  lemma:NChelper
+NEMC  lemma:NCdistinct
+RRGMC  defn:rightangle
+EEGEDC  lemma:congruencetransitive
+EECDED  lemma:congruencesymmetric
+EEDCDE  lemma:congruenceflip
+EEGEDE  lemma:congruencetransitive
+NCGME  lemma:NChelper
+NEME  lemma:NCdistinct
+RRGME  defn:rightangle
+RRCMG  lemma:8.2
+OSCGDE  lemma:oppositesidesymmetric
+ANBECRE+COGDR+NCGDC  defn:oppositeside
+BECRE
+COGDR
+COGMR  lemma:collinear5
+OSCGME  defn:oppositeside
+ANRTCMGGME+BECME  lemma:righttogether
+BECME
+NCEGD
+EAEGDEGD  lemma:equalanglesreflexive
+NEGE  lemma:NCdistinct
+EQEE  cn:equalityreflexive
+ORBEGEE|EQEE|BEGEE
+RAGEE  lemma:ray4
+ORBEGMD|EQMD|BEGDM
+RAGDM  lemma:ray4
+EAEGDEGM  lemma:equalangleshelper
+EADGCDGC  lemma:equalanglesreflexive
+EQCC  cn:equalityreflexive
+ORBEGCC|EQCC|BEGCC
+RAGCC  lemma:ray4
+EADGCMGC  lemma:equalangleshelper
+BEEMC  axiom:betweennesssymmetry
+ASEGDDGCEGC  defn:anglesum
+TRCDG  defn:triangle
+BEDGA  axiom:betweennesssymmetry
+ASGCDCDGCGA  proposition:32
+EEDCGD  lemma:congruencesymmetric
+EECDDG  lemma:congruenceflip
+EEDCDG  lemma:congruenceflip
+EEGCDG  lemma:congruencetransitive
+NCDCG  lemma:NCorder
+TRDCG  defn:triangle
+ANEADGCCDG+EACDGGCD+EAGCDDGC  proposition:08
+EADGCCDG
+EACDGGCD
+EAGCDDGC
+EAGCDEGD  lemma:equalanglestransitive
+EACDGDGC  lemma:equalanglessymmetric
+EACGAEGC  lemma:angleaddition
+COAGD  defn:collinear
+COGDA  lemma:collinearorder
+NCGAC  lemma:NChelper
+NCCGA  lemma:NCorder
+EAEGCCGA  lemma:equalanglessymmetric
+EACGAAGC  lemma:ABCequalsCBA
+EAEGCAGC  lemma:equalanglestransitive
+NECG  lemma:inequalitysymmetric
+ANBECGF+EEGFGC  lemma:extension
+BECGF
+EEGFGC
+NEEG  lemma:inequalitysymmetric
+ANBEEGB+EEGBGE  lemma:extension
+BEEGB
+EEGBGE
+SUEGCCB  defn:supplement
+SUAGCCD  defn:supplement
+EACGBCGD  lemma:supplements
+EEGCGD  lemma:congruencetransitive
+EEGCGA  lemma:congruencetransitive
+EEGEGA  lemma:congruencetransitive
+EEGBGA  lemma:congruencetransitive
+EEGFGA  lemma:congruencetransitive
+EEGAGA  cn:congruencereflexive
+BEBGE  axiom:betweennesssymmetry
+BEFGC  axiom:betweennesssymmetry
+COEGB  defn:collinear
+COGEB  lemma:collinearorder
+COGBE  lemma:collinearorder
+COCGF  defn:collinear
+COGCF  lemma:collinearorder
+COGEG  defn:collinear
+COGBG  defn:collinear
+COGCG  defn:collinear
+NEGB  lemma:betweennotequal
+NEGF  lemma:betweennotequal
+NCGBD  lemma:NChelper
+NCGDB  lemma:NCorder
+NCGAB  lemma:NChelper
+NCAGB  lemma:NCorder
+EADGEDGC  lemma:equalanglesflip
+EADGECGD  lemma:equalanglestransitive
+ANEAAGBEGD+EABGDAGE  proposition:15
+EAAGBEGD
+EAAGBCGD  lemma:equalanglestransitive
+NCGFD  lemma:NChelper
+NCGDF  lemma:NCorder
+NCGAF  lemma:NChelper
+NCAGF  lemma:NCorder
+ANEAAGFCGD+EAFGDAGC  proposition:15
+EAAGFCGD
+EAFGADGC  lemma:equalanglesflip
+EAFGACGD  lemma:equalanglestransitive
+EABGCDGC  lemma:equalanglesflip
+EABGCCGD  lemma:equalanglestransitive
+EACGDCGB  lemma:equalanglessymmetric
+NCCGB  lemma:equalanglesNC
+NCGBC  lemma:NCorder
+NCGEC  lemma:NChelper
+NCGCE  lemma:NCorder
+NCGFE  lemma:NChelper
+NCEGF  lemma:NCorder
+ANEAEGFCGB+EAFGBEGC  proposition:15
+EAEGFCGB
+EAEGFCGD  lemma:equalanglestransitive
+EACGDCGD  lemma:equalanglesreflexive
+EEGBPQ  lemma:congruencetransitive
+ONBJ  defn:on
+EEGCPQ  lemma:congruencetransitive
+ONCJ  defn:on
+EEGDPQ  lemma:congruencetransitive
+ONDJ  defn:on
+EEGEPQ  lemma:congruencetransitive
+ONEJ  defn:on
+EEGFPQ  lemma:congruencetransitive
+ONFJ  defn:on
+EEGAGB  lemma:congruencesymmetric
+EEGAGC  lemma:congruencesymmetric
+EEGAGD  lemma:congruencesymmetric
+EEGAGE  lemma:congruencesymmetric
+EEGAGF  lemma:congruencesymmetric
+EEGBGC  lemma:congruencetransitive
+EEGBGD  lemma:congruencetransitive
+EEGBGE  lemma:congruencetransitive
+EEGBGF  lemma:congruencetransitive
+EEGCGB  lemma:congruencetransitive
+EEGCGD  lemma:congruencetransitive
+EEGCGE  lemma:congruencetransitive
+EEGCGF  lemma:congruencetransitive
+EEGDGB  lemma:congruencetransitive
+EEGDGC  lemma:congruencetransitive
+EEGDGE  lemma:congruencetransitive
+EEGDGF  lemma:congruencetransitive
+EEGEGB  lemma:congruencetransitive
+EEGEGC  lemma:congruencetransitive
+EEGEGD  lemma:congruencetransitive
+EEGEGF  lemma:congruencetransitive
+EEGFGB  lemma:congruencetransitive
+EEGFGC  lemma:congruencetransitive
+EEGFGD  lemma:congruencetransitive
+EEGFGE  lemma:congruencetransitive
+EEGCGC  cn:congruencereflexive
+EACGDAGB  lemma:equalanglessymmetric
+NCAGB  lemma:equalanglesNC
+ANEEABCD+EAGABGCD+EAGBAGDC  proposition:04
+EEABCD
+EACGDBGC  lemma:equalanglessymmetric
+NCBGC  lemma:equalanglesNC
+ANEEBCCD+EAGBCGCD+EAGCBGDC  proposition:04
+EEBCCD
+NCCGD  lemma:equalanglesNC
+ANEECDCD+EAGCDGCD+EAGDCGDC  proposition:04
+EECDCD
+EACGDDGE  lemma:equalanglessymmetric
+NCDGE  lemma:equalanglesNC
+ANEEDECD+EAGDEGCD+EAGEDGDC  proposition:04
+EEDECD
+EACGDEGF  lemma:equalanglessymmetric
+NCEGF  lemma:equalanglesNC
+ANEEEFCD+EAGEFGCD+EAGFEGDC  proposition:04
+EEEFCD
+EACGDFGA  lemma:equalanglessymmetric
+NCFGA  lemma:equalanglesNC
+ANEEFACD+EAGFAGCD+EAGAFGDC  proposition:04
+EEFACD
+EECDBC  lemma:congruencesymmetric
+EEABBC  lemma:congruencetransitive
+EECDCD  lemma:congruencesymmetric
+EEBCCD  lemma:congruencetransitive
+EECDDE  lemma:congruencesymmetric
+EECDDE  lemma:congruencetransitive
+EECDEF  lemma:congruencesymmetric
+EEDEEF  lemma:congruencetransitive
+EECDFA  lemma:congruencesymmetric
+EEEFFA  lemma:congruencetransitive
+EECDAB  lemma:congruencesymmetric
+EEFAAB  lemma:congruencetransitive
+EAFGACGD
+EACGDDGC  lemma:ABCequalsCBA
+EACGBDGC  lemma:equalanglesflip
+EADGCCGB  lemma:equalanglessymmetric
+EAFGADGC  lemma:equalanglestransitive
+EAFGACGB  lemma:equalanglestransitive
+EQAA  cn:equalityreflexive
+EQBB  cn:equalityreflexive
+NEGA  lemma:NCdistinct
+NEGB  lemma:NCdistinct
+ORBEGAA|EQAA|BEGAA
+RAGAA  lemma:ray4
+ORBEGBB|EQBB|BEGBB
+RAGBB  lemma:ray4
+BEFGC
+BECGF
+SUFGAAC  defn:supplement
+SUCGBBF  defn:supplement
+EAAGCBGF  lemma:supplements
+ANEEACBF+EAGACGBF+EAGCAGFB  proposition:04
+EEACBF
+EEBFAC  lemma:congruencesymmetric
+EEFBAC  lemma:congruenceflip
+EEFAAB
+EEAFBA  lemma:congruenceflip
+EEABBC
+COFGC  defn:collinear
+COGCF  lemma:collinearorder
+COGCG  defn:collinear
+COGFC  lemma:collinearorder
+COGFG  defn:collinear
+NCGCB  lemma:NCorder
+NEGF  lemma:betweennotequal
+NEGC  lemma:betweennotequal
+NCGFB  lemma:NChelper
+NCGFA  lemma:NCorder
+NCGCA  lemma:NChelper
+NEFB  lemma:NCdistinct
+NEAC  lemma:NCdistinct
+NEAF  lemma:NCdistinct
+NEAB  lemma:NCdistinct
+NEBC  lemma:NCdistinct
+NEBA  lemma:inequalitysymmetric
+NEAG  lemma:inequalitysymmetric
+NEBG  lemma:inequalitysymmetric
+EEGAGF
+EEGAGB
+EEGBGA
+EEGBGC
+NCAFB  lemma:circleNC
+NCBAC  lemma:circleNC
+TRAFB  defn:triangle
+TRBAC  defn:triangle
+ANEAFABABC+EABFACAB+EAABFBCA  proposition:08
+EAFABABC
+EAAGBCGD
+EACGDDGC  lemma:ABCequalsCBA
+EADGCDGC  lemma:equalanglesflip
+EADGCDGC  lemma:equalanglessymmetric
+EAAGBDGC  lemma:equalanglestransitive
+EAAGBDGC  lemma:equalanglestransitive
+EQBB  cn:equalityreflexive
+EQCC  cn:equalityreflexive
+NEGB  lemma:NCdistinct
+NEGC  lemma:NCdistinct
+ORBEGBB|EQBB|BEGBB
+RAGBB  lemma:ray4
+ORBEGCC|EQCC|BEGCC
+RAGCC  lemma:ray4
+BEAGD
+BEDGA
+SUAGBBD  defn:supplement
+SUDGCCA  defn:supplement
+EABGDCGA  lemma:supplements
+ANEEBDCA+EAGBDGCA+EAGDBGAC  proposition:04
+EEBDCA
+EECABD  lemma:congruencesymmetric
+EEACBD  lemma:congruenceflip
+EEABBC
+EEBACB  lemma:congruenceflip
+EEBCCD
+COAGD  defn:collinear
+COGDA  lemma:collinearorder
+COGDG  defn:collinear
+COGAD  lemma:collinearorder
+COGAG  defn:collinear
+NCGDC  lemma:NCorder
+NEGA  lemma:betweennotequal
+NEGD  lemma:betweennotequal
+NCGAC  lemma:NChelper
+NCGAB  lemma:NCorder
+NCGDB  lemma:NChelper
+NEAC  lemma:NCdistinct
+NEBD  lemma:NCdistinct
+NEBA  lemma:NCdistinct
+NEBC  lemma:NCdistinct
+NECD  lemma:NCdistinct
+NECB  lemma:inequalitysymmetric
+NEBG  lemma:inequalitysymmetric
+NECG  lemma:inequalitysymmetric
+EEGBGA
+EEGBGC
+EEGCGB
+EEGCGD
+NCBAC  lemma:circleNC
+NCCBD  lemma:circleNC
+TRBAC  defn:triangle
+TRCBD  defn:triangle
+ANEAABCBCD+EACABDBC+EABCACDB  proposition:08
+EAABCBCD
+EABGCCGD
+EACGDDGC  lemma:ABCequalsCBA
+EAEGDDGC  lemma:equalanglesflip
+EADGCEGD  lemma:equalanglessymmetric
+EABGCDGC  lemma:equalanglestransitive
+EABGCEGD  lemma:equalanglestransitive
+EQCC  cn:equalityreflexive
+EQDD  cn:equalityreflexive
+NEGC  lemma:NCdistinct
+NEGD  lemma:NCdistinct
+ORBEGCC|EQCC|BEGCC
+RAGCC  lemma:ray4
+ORBEGDD|EQDD|BEGDD
+RAGDD  lemma:ray4
+BEBGE
+BEEGB
+SUBGCCE  defn:supplement
+SUEGDDB  defn:supplement
+EACGEDGB  lemma:supplements
+ANEECEDB+EAGCEGDB+EAGECGBD  proposition:04
+EECEDB
+EEDBCE  lemma:congruencesymmetric
+EEBDCE  lemma:congruenceflip
+EEBCCD
+EECBDC  lemma:congruenceflip
+EECDDE
+COBGE  defn:collinear
+COGEB  lemma:collinearorder
+COGEG  defn:collinear
+COGBE  lemma:collinearorder
+COGBG  defn:collinear
+NCGED  lemma:NCorder
+NEGB  lemma:betweennotequal
+NEGE  lemma:betweennotequal
+NCGBD  lemma:NChelper
+NCGBC  lemma:NCorder
+NCGEC  lemma:NChelper
+NEBD  lemma:NCdistinct
+NECE  lemma:NCdistinct
+NECB  lemma:NCdistinct
+NECD  lemma:NCdistinct
+NEDE  lemma:NCdistinct
+NEDC  lemma:inequalitysymmetric
+NECG  lemma:inequalitysymmetric
+NEDG  lemma:inequalitysymmetric
+EEGCGB
+EEGCGD
+EEGDGC
+EEGDGE
+NCCBD  lemma:circleNC
+NCDCE  lemma:circleNC
+TRCBD  defn:triangle
+TRDCE  defn:triangle
+ANEABCDCDE+EADBCECD+EACDBDEC  proposition:08
+EABCDCDE
+EACGDCGD
+EACGDDGC  lemma:ABCequalsCBA
+EAFGEDGC  lemma:equalanglesflip
+EADGCFGE  lemma:equalanglessymmetric
+EACGDDGC  lemma:equalanglestransitive
+EACGDFGE  lemma:equalanglestransitive
+EQDD  cn:equalityreflexive
+EQEE  cn:equalityreflexive
+NEGD  lemma:NCdistinct
+NEGE  lemma:NCdistinct
+ORBEGDD|EQDD|BEGDD
+RAGDD  lemma:ray4
+ORBEGEE|EQEE|BEGEE
+RAGEE  lemma:ray4
+BECGF
+BEFGC
+SUCGDDF  defn:supplement
+SUFGEEC  defn:supplement
+EADGFEGC  lemma:supplements
+ANEEDFEC+EAGDFGEC+EAGFDGCE  proposition:04
+EEDFEC
+EEECDF  lemma:congruencesymmetric
+EECEDF  lemma:congruenceflip
+EECDDE
+EEDCED  lemma:congruenceflip
+EEDEEF
+COCGF  defn:collinear
+COGFC  lemma:collinearorder
+COGFG  defn:collinear
+COGCF  lemma:collinearorder
+COGCG  defn:collinear
+NCGFE  lemma:NCorder
+NEGC  lemma:betweennotequal
+NEGF  lemma:betweennotequal
+NCGCE  lemma:NChelper
+NCGCD  lemma:NCorder
+NCGFD  lemma:NChelper
+NECE  lemma:NCdistinct
+NEDF  lemma:NCdistinct
+NEDC  lemma:NCdistinct
+NEDE  lemma:NCdistinct
+NEEF  lemma:NCdistinct
+NEED  lemma:inequalitysymmetric
+NEDG  lemma:inequalitysymmetric
+NEEG  lemma:inequalitysymmetric
+EEGDGC
+EEGDGE
+EEGEGD
+EEGEGF
+NCDCE  lemma:circleNC
+NCEDF  lemma:circleNC
+TRDCE  defn:triangle
+TREDF  defn:triangle
+ANEACDEDEF+EAECDFDE+EADECEFD  proposition:08
+EACDEDEF
+EADGECGD
+EACGDDGC  lemma:ABCequalsCBA
+EAAGFDGC  lemma:equalanglesflip
+EADGCAGF  lemma:equalanglessymmetric
+EADGEDGC  lemma:equalanglestransitive
+EADGEAGF  lemma:equalanglestransitive
+EQEE  cn:equalityreflexive
+EQFF  cn:equalityreflexive
+NEGE  lemma:NCdistinct
+NEGF  lemma:NCdistinct
+ORBEGEE|EQEE|BEGEE
+RAGEE  lemma:ray4
+ORBEGFF|EQFF|BEGFF
+RAGFF  lemma:ray4
+BEDGA
+BEAGD
+SUDGEEA  defn:supplement
+SUAGFFD  defn:supplement
+EAEGAFGD  lemma:supplements
+ANEEEAFD+EAGEAGFD+EAGAEGDF  proposition:04
+EEEAFD
+EEFDEA  lemma:congruencesymmetric
+EEDFEA  lemma:congruenceflip
+EEDEEF
+EEEDFE  lemma:congruenceflip
+EEEFFA
+CODGA  defn:collinear
+COGAD  lemma:collinearorder
+COGAG  defn:collinear
+COGDA  lemma:collinearorder
+COGDG  defn:collinear
+NCGAF  lemma:NCorder
+NEGD  lemma:betweennotequal
+NEGA  lemma:betweennotequal
+NCGDF  lemma:NChelper
+NCGDE  lemma:NCorder
+NCGAE  lemma:NChelper
+NEDF  lemma:NCdistinct
+NEEA  lemma:NCdistinct
+NEED  lemma:NCdistinct
+NEEF  lemma:NCdistinct
+NEFA  lemma:NCdistinct
+NEFE  lemma:inequalitysymmetric
+NEEG  lemma:inequalitysymmetric
+NEFG  lemma:inequalitysymmetric
+EEGEGD
+EEGEGF
+EEGFGE
+EEGFGA
+NCEDF  lemma:circleNC
+NCFEA  lemma:circleNC
+TREDF  defn:triangle
+TRFEA  defn:triangle
+ANEADEFEFA+EAFDEAEF+EAEFDFAE  proposition:08
+EADEFEFA
+ONBJ
+ONCJ
+ONDJ
+ONEJ
+ONFJ
+EEABBC
+EEBCCD
+EECDDE
+EEDEEF
+EEEFFA
+EAFABABC
+EAABCBCD
+EABCDCDE
+EACDEDEF
+EADEFEFA
+BEAGD
+BEBGE
+BECGF
+ANONBJ+ONCJ+ONDJ+ONEJ+ONFJ+EEABBC+EEBCCD+EECDDE+EEDEEF+EEEFFA+EAFABABC+EAABCBCD+EABCDCDE+EACDEDEF+EADEFEFA+BEAGD+BEBGE+BECGF

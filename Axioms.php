@@ -4056,6 +4056,33 @@ new Theorem("proposition", "IV.9",
 					),
 				"JM"
 				),
+new Theorem("proposition", "IV.15",
+// In a given circle to inscribe an equilateral and equiangular hexagon.
+// AD, BE, CF are diameters, as in Euclid's construction.
+				array("CIJGPQ",
+					  "ONAJ"
+					),
+				array("ONBJ",
+					  "ONCJ",
+					  "ONDJ",
+					  "ONEJ",
+					  "ONFJ",
+					  "EEABBC",
+					  "EEBCCD",
+					  "EECDDE",
+					  "EEDEEF",
+					  "EEEFFA",
+					  "EAFABABC",
+					  "EAABCBCD",
+					  "EABCDCDE",
+					  "EACDEDEF",
+					  "EADEFEFA",
+					  "BEAGD",
+					  "BEBGE",
+					  "BECGF"
+					),
+				"BCDEF"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
