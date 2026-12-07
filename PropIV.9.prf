@@ -1,0 +1,91 @@
+SQABCD
+ANEEABCD+EEABBC+EEABDA+RRDAB+RRABC+RRBCD+RRCDA  defn:square
+EEABCD
+EEABBC
+EEABDA
+RRDAB
+RRABC
+RRBCD
+RRCDA
+PGABCD  lemma:squareparallelogram
+ANMIAMC+MIBMD  lemma:diagonalsbisect
+MIAMC
+MIBMD
+ANBEAMC+EEAMMC  defn:midpoint
+BEAMC
+EEAMMC
+ANBEBMD+EEBMMD  defn:midpoint
+BEBMD
+EEBMMD
+NCABC  lemma:rightangleNC
+NCBCD  lemma:rightangleNC
+NCCDA  lemma:rightangleNC
+NCDAB  lemma:rightangleNC
+EEBAAB  cn:equalityreverse
+EEBCAB  lemma:congruencesymmetric
+EEBCDA  lemma:congruencetransitive
+EEBCAD  lemma:congruenceflip
+RRBAD  lemma:8.2
+EAABCBAD  lemma:Euclid4
+EEACBD  proposition:04
+EABACABD  proposition:04
+NCCAB  lemma:NCorder
+EACABBAC  lemma:ABCequalsCBA
+EACABABD  lemma:equalanglestransitive
+NCABD  lemma:NCorder
+EAABDDBA  lemma:ABCequalsCBA
+EACABDBA  lemma:equalanglestransitive
+NEAM  lemma:betweennotequal
+NEAC  lemma:NCdistinct
+ORBEAMC|EQMC|BEACM
+RAACM  lemma:ray4
+NEAB  lemma:NCdistinct
+EQBB  cn:equalityreflexive
+ORBEABB|EQBB|BEABB
+RAABB  lemma:ray4
+EACABCAB  lemma:equalanglesreflexive
+EACABMAB  lemma:equalangleshelper
+NEBM  lemma:betweennotequal
+NEBD  lemma:NCdistinct
+ORBEBMD|EQMD|BEBDM
+RABDM  lemma:ray4
+NEBA  lemma:inequalitysymmetric
+EQAA  cn:equalityreflexive
+ORBEBAA|EQAA|BEBAA
+RABAA  lemma:ray4
+NCDBA  lemma:NCorder
+EADBADBA  lemma:equalanglesreflexive
+EADBAMBA  lemma:equalangleshelper
+EAMABCAB  lemma:equalanglessymmetric
+EAMABDBA  lemma:equalanglestransitive
+EAMABMBA  lemma:equalanglestransitive
+NCACB  lemma:NCorder
+COACA  defn:collinear
+COAMC  defn:collinear
+COACM  lemma:collinearorder
+NCAMB  lemma:NChelper
+NCMAB  lemma:NCorder
+TRMAB  defn:triangle
+EEMAMB  proposition:06
+EEAMBM  lemma:congruenceflip
+EEMAMC  lemma:congruenceflip
+EEMCMA  lemma:congruencesymmetric
+EEMBMD  lemma:congruenceflip
+EEMDMB  lemma:congruencesymmetric
+EEMBMA  lemma:congruencesymmetric
+EEMBMC  lemma:congruencetransitive
+EEBMCM  lemma:congruenceflip
+EEMCMB  lemma:congruencesymmetric
+EEMCMD  lemma:congruencetransitive
+EECMDM  lemma:congruenceflip
+EEMDMC  lemma:congruencesymmetric
+EEMDMA  lemma:congruencetransitive
+NEMA  lemma:inequalitysymmetric
+CIJMMA  postulate:Euclid3
+EEMAMA  cn:congruencereflexive
+ONAJ  defn:on
+EEMBMA  lemma:congruencesymmetric
+ONBJ  defn:on
+ONCJ  defn:on
+ONDJ  defn:on
+ANCIJMMA+ONAJ+ONBJ+ONCJ+ONDJ

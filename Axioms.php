@@ -4045,6 +4045,17 @@ new Theorem("proposition", "IV.8",
 					),
 				"JMEFGH"
 				),
+new Theorem("proposition", "IV.9",
+// About a given square to circumscribe a circle.
+				array("SQABCD"),
+				array("CIJMMA",
+					  "ONAJ",
+					  "ONBJ",
+					  "ONCJ",
+					  "ONDJ"
+					),
+				"JM"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",
