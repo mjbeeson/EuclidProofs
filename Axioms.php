@@ -4029,6 +4029,22 @@ new Theorem("proposition", "IV.7",
 					),
 				"BCDFGHK"
 				),
+new Theorem("proposition", "IV.8",
+// In a given square to inscribe a circle.
+// The circle touches each side at a point between its ends.
+				array("SQABCD"),
+				array("CIJMME",
+					  "TAABJE",
+					  "TABCJF",
+					  "TACDJG",
+					  "TADAJH",
+					  "BEAEB",
+					  "BEBFC",
+					  "BECGD",
+					  "BEDHA"
+					),
+				"JMEFGH"
+				),
 /*
 
 new Theorem( "lemma", "rectanglediagonalsequal",

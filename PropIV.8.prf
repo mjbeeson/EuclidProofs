@@ -1,0 +1,277 @@
+SQABCD
+ANEEABCD+EEABBC+EEABDA+RRDAB+RRABC+RRBCD+RRCDA  defn:square
+EEABCD
+EEABBC
+EEABDA
+RRDAB
+RRABC
+RRBCD
+RRCDA
+PGABCD  lemma:squareparallelogram
+ANMIAMC+MIBMD  lemma:diagonalsbisect
+MIAMC
+MIBMD
+ANBEAMC+EEAMMC  defn:midpoint
+BEAMC
+EEAMMC
+ANBEBMD+EEBMMD  defn:midpoint
+BEBMD
+EEBMMD
+NCABC  lemma:rightangleNC
+NCBCD  lemma:rightangleNC
+NCCDA  lemma:rightangleNC
+NCDAB  lemma:rightangleNC
+EEBAAB  cn:equalityreverse
+EEBCAB  lemma:congruencesymmetric
+EEBCDA  lemma:congruencetransitive
+EEBCAD  lemma:congruenceflip
+RRBAD  lemma:8.2
+EAABCBAD  lemma:Euclid4
+EEACBD  proposition:04
+EABACABD  proposition:04
+NCCAB  lemma:NCorder
+EACABBAC  lemma:ABCequalsCBA
+EACABABD  lemma:equalanglestransitive
+NCABD  lemma:NCorder
+EAABDDBA  lemma:ABCequalsCBA
+EACABDBA  lemma:equalanglestransitive
+NEAM  lemma:betweennotequal
+NEAC  lemma:NCdistinct
+ORBEAMC|EQMC|BEACM
+RAACM  lemma:ray4
+NEAB  lemma:NCdistinct
+EQBB  cn:equalityreflexive
+ORBEABB|EQBB|BEABB
+RAABB  lemma:ray4
+EACABCAB  lemma:equalanglesreflexive
+EACABMAB  lemma:equalangleshelper
+NEBM  lemma:betweennotequal
+NEBD  lemma:NCdistinct
+ORBEBMD|EQMD|BEBDM
+RABDM  lemma:ray4
+NEBA  lemma:inequalitysymmetric
+EQAA  cn:equalityreflexive
+ORBEBAA|EQAA|BEBAA
+RABAA  lemma:ray4
+NCDBA  lemma:NCorder
+EADBADBA  lemma:equalanglesreflexive
+EADBAMBA  lemma:equalangleshelper
+EAMABCAB  lemma:equalanglessymmetric
+EAMABDBA  lemma:equalanglestransitive
+EAMABMBA  lemma:equalanglestransitive
+NCACB  lemma:NCorder
+COACA  defn:collinear
+COAMC  defn:collinear
+COACM  lemma:collinearorder
+NCAMB  lemma:NChelper
+NCMAB  lemma:NCorder
+TRMAB  defn:triangle
+EEMAMB  proposition:06
+EEAMBM  lemma:congruenceflip
+EEMAMC  lemma:congruenceflip
+EEMCMA  lemma:congruencesymmetric
+EEMBMD  lemma:congruenceflip
+EEMDMB  lemma:congruencesymmetric
+EEMBMA  lemma:congruencesymmetric
+EEMBMC  lemma:congruencetransitive
+EEBMCM  lemma:congruenceflip
+EEMCMB  lemma:congruencesymmetric
+EEMCMD  lemma:congruencetransitive
+EECMDM  lemma:congruenceflip
+EEMDMC  lemma:congruencesymmetric
+EEMDMA  lemma:congruencetransitive
+EEDMAM  lemma:congruenceflip
+EECDAB  lemma:congruencesymmetric
+EEBCCD  lemma:congruencetransitive
+EEDAAB  lemma:congruencesymmetric
+EECDDA  lemma:congruencetransitive
+NCBDC  lemma:NCorder
+EQDD  cn:equalityreflexive
+COBDB  defn:collinear
+COBMD  defn:collinear
+COBDM  lemma:collinearorder
+NCBMC  lemma:NChelper
+NCBCM  lemma:NCorder
+NCCAD  lemma:NCorder
+EQCC  cn:equalityreflexive
+COCAC  defn:collinear
+COCMA  lemma:collinearorder
+COCAM  lemma:collinearorder
+NEMC  lemma:betweennotequal
+NECM  lemma:inequalitysymmetric
+NCCMD  lemma:NChelper
+NCCDM  lemma:NCorder
+CODBD  defn:collinear
+CODMB  lemma:collinearorder
+CODBM  lemma:collinearorder
+NEMD  lemma:betweennotequal
+NEDM  lemma:inequalitysymmetric
+NCDMA  lemma:NChelper
+NCDAM  lemma:NCorder
+NCABM  lemma:NCorder
+NEBC  lemma:NCdistinct
+NECD  lemma:NCdistinct
+NEDA  lemma:NCdistinct
+ANBEAEB+EEEAEB  proposition:10
+BEAEB
+EEEAEB
+EEAEBE  lemma:congruenceflip
+COABA  defn:collinear
+COAEB  defn:collinear
+COABE  lemma:collinearorder
+NEAE  lemma:betweennotequal
+NCAEM  lemma:NChelper
+NEEM  lemma:NCdistinct
+RRAEM  defn:rightangle
+ANBEBFC+EEFBFC  proposition:10
+BEBFC
+EEFBFC
+EEBFCF  lemma:congruenceflip
+COBCB  defn:collinear
+COBFC  defn:collinear
+COBCF  lemma:collinearorder
+NEBF  lemma:betweennotequal
+NCBFM  lemma:NChelper
+NEFM  lemma:NCdistinct
+RRBFM  defn:rightangle
+ANBECGD+EEGCGD  proposition:10
+BECGD
+EEGCGD
+EECGDG  lemma:congruenceflip
+COCDC  defn:collinear
+COCGD  defn:collinear
+COCDG  lemma:collinearorder
+NECG  lemma:betweennotequal
+NCCGM  lemma:NChelper
+NEGM  lemma:NCdistinct
+RRCGM  defn:rightangle
+ANBEDHA+EEHDHA  proposition:10
+BEDHA
+EEHDHA
+EEDHAH  lemma:congruenceflip
+CODAD  defn:collinear
+CODHA  defn:collinear
+CODAH  lemma:collinearorder
+NEDH  lemma:betweennotequal
+NCDHM  lemma:NChelper
+NEHM  lemma:NCdistinct
+RRDHM  defn:rightangle
+NCAMB  lemma:NCorder
+TRAMB  defn:triangle
+NCBMC  lemma:NCorder
+TRBMC  defn:triangle
+EAMABMBC  proposition:08
+EAMABMAB  lemma:equalanglesreflexive
+ORBEAEB|EQEB|BEABE
+RAABE  lemma:ray4
+EQMM  cn:equalityreflexive
+ORBEAMM|EQMM|BEAMM
+RAAMM  lemma:ray4
+EAMABMAE  lemma:equalangleshelper
+NCMBC  lemma:NCorder
+EAMBCMBC  lemma:equalanglesreflexive
+NEBC  lemma:NCdistinct
+ORBEBFC|EQFC|BEBCF
+RABCF  lemma:ray4
+ORBEBMM|EQMM|BEBMM
+RABMM  lemma:ray4
+EAMBCMBF  lemma:equalangleshelper
+EAMAEMAB  lemma:equalanglessymmetric
+EAMAEMBC  lemma:equalanglestransitive
+EAMAEMBF  lemma:equalanglestransitive
+RRMEA  lemma:8.2
+RRMFB  lemma:8.2
+NCMEA  lemma:rightangleNC
+EAAEMBFM  lemma:Euclid4
+NCMAE  lemma:NCorder
+TRMAE  defn:triangle
+NCBFM  lemma:rightangleNC
+NCMBF  lemma:NCorder
+TRMBF  defn:triangle
+ANEEAEBF+EEMEMF+EAAMEBMF  proposition:26B
+EEMEMF
+NCBMC  lemma:NCorder
+TRBMC  defn:triangle
+NCCMD  lemma:NCorder
+TRCMD  defn:triangle
+EAMBCMCD  proposition:08
+EAMBCMBC  lemma:equalanglesreflexive
+ORBEBFC|EQFC|BEBCF
+RABCF  lemma:ray4
+EQMM  cn:equalityreflexive
+ORBEBMM|EQMM|BEBMM
+RABMM  lemma:ray4
+EAMBCMBF  lemma:equalangleshelper
+NCMCD  lemma:NCorder
+EAMCDMCD  lemma:equalanglesreflexive
+NECD  lemma:NCdistinct
+ORBECGD|EQGD|BECDG
+RACDG  lemma:ray4
+ORBECMM|EQMM|BECMM
+RACMM  lemma:ray4
+EAMCDMCG  lemma:equalangleshelper
+EAMBFMBC  lemma:equalanglessymmetric
+EAMBFMCD  lemma:equalanglestransitive
+EAMBFMCG  lemma:equalanglestransitive
+RRMFB  lemma:8.2
+RRMGC  lemma:8.2
+NCMFB  lemma:rightangleNC
+EABFMCGM  lemma:Euclid4
+NCMBF  lemma:NCorder
+TRMBF  defn:triangle
+NCCGM  lemma:rightangleNC
+NCMCG  lemma:NCorder
+TRMCG  defn:triangle
+ANEEBFCG+EEMFMG+EABMFCMG  proposition:26B
+EEMFMG
+NCCMD  lemma:NCorder
+TRCMD  defn:triangle
+NCDMA  lemma:NCorder
+TRDMA  defn:triangle
+EAMCDMDA  proposition:08
+EAMCDMCD  lemma:equalanglesreflexive
+ORBECGD|EQGD|BECDG
+RACDG  lemma:ray4
+EQMM  cn:equalityreflexive
+ORBECMM|EQMM|BECMM
+RACMM  lemma:ray4
+EAMCDMCG  lemma:equalangleshelper
+NCMDA  lemma:NCorder
+EAMDAMDA  lemma:equalanglesreflexive
+NEDA  lemma:NCdistinct
+ORBEDHA|EQHA|BEDAH
+RADAH  lemma:ray4
+ORBEDMM|EQMM|BEDMM
+RADMM  lemma:ray4
+EAMDAMDH  lemma:equalangleshelper
+EAMCGMCD  lemma:equalanglessymmetric
+EAMCGMDA  lemma:equalanglestransitive
+EAMCGMDH  lemma:equalanglestransitive
+RRMGC  lemma:8.2
+RRMHD  lemma:8.2
+NCMGC  lemma:rightangleNC
+EACGMDHM  lemma:Euclid4
+NCMCG  lemma:NCorder
+TRMCG  defn:triangle
+NCDHM  lemma:rightangleNC
+NCMDH  lemma:NCorder
+TRMDH  defn:triangle
+ANEECGDH+EEMGMH+EACMGDMH  proposition:26B
+EEMGMH
+NEME  lemma:inequalitysymmetric
+CIJMME  postulate:Euclid3
+EEMEME  cn:congruencereflexive
+ONEJ  defn:on
+EEMFME  lemma:congruencesymmetric
+ONFJ  defn:on
+EEMEMG  lemma:congruencetransitive
+EEMGME  lemma:congruencesymmetric
+ONGJ  defn:on
+EEMEMH  lemma:congruencetransitive
+EEMHME  lemma:congruencesymmetric
+ONHJ  defn:on
+TAABJE  lemma:III.16C
+TABCJF  lemma:III.16C
+TACDJG  lemma:III.16C
+TADAJH  lemma:III.16C
+ANCIJMME+TAABJE+TABCJF+TACDJG+TADAJH+BEAEB+BEBFC+BECGD+BEDHA
