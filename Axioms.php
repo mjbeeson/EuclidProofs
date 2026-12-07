@@ -2737,6 +2737,17 @@ $results = array(
 					 ),
 				array("TWpqrsabcdefgh")
 				),
+	new Theorem( "proposition", "II.11",
+	// To cut a given straight line AB at X so that the rectangle contained by the whole
+	// and one of the segments (AB, BX) is equal to the square on the remaining segment AX.
+				array("NEAB"),
+				array("BEAXB",
+					  "REXBUV", "EEBUAB",   // rectangle contained by XB and BU = AB
+					  "SQAXWY",             // square on AX
+					  "EFXBUVAXWY"
+					 ),
+				"XUVWY"
+				),
 	new Theorem( "proposition", "III.01",
 	/* D is the midpoint of chord AB, CE perpendicular to AB at D, 
 	   C and E on the circle, then the midpoint F of CE is the center.  */

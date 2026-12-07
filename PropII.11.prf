@@ -1,0 +1,264 @@
+NEAB
+NEBA  lemma:inequalitysymmetric
+ANELABR+TRABR  proposition:01
+TRABR
+NCABR  defn:triangle
+ANSQABDC+OSCABR+PGABDC  proposition:46
+SQABDC
+PGABDC
+ANEEABDC+EEABBD+EEABCA+RRCAB+RRABD+RRBDC+RRDCA  defn:square
+RRCAB
+EEABBD
+NCCAB  lemma:rightangleNC
+NECA  lemma:NCdistinct
+NEAC  lemma:inequalitysymmetric
+ANBEAEC+EEEAEC  proposition:10
+BEAEC
+EEEAEC
+RRBAC  lemma:8.2
+NEAE  lemma:betweennotequal
+ORBEAEC|EQEC|BEACE
+RAACE  lemma:ray4
+RRBAE  lemma:8.3
+RREAB  lemma:8.2
+ANLTEAEB+LTABEB  lemma:legsmallerhypotenuse
+LTEAEB
+NEEA  lemma:inequalitysymmetric
+NCEAB  lemma:rightangleNC
+NEEB  lemma:NCdistinct
+ANRAEAF+EEEFEB  lemma:layoff
+RAEAF
+EEEFEB
+EEEBEF  lemma:congruencesymmetric
+LTEAEF  lemma:lessthancongruence
+BEEAF  lemma:lessthanbetween
+NCAEB  lemma:NCorder
+TRAEB  defn:triangle
+TGEAABEB  proposition:20
+ANBEEAx+EEAxAB+LTEBEx  defn:togethergreater
+BEEAx
+EEAxAB
+LTEBEx
+LTEFEx  lemma:lessthancongruence2
+ORBEExA|EQxA|BEEAx
+RAEAx  lemma:ray4
+RAEFx  lemma:ray3
+BEEFx  lemma:lessthanbetween
+BEAFx  lemma:3.6a
+EEAFAF  cn:congruencereflexive
+LTAFAx  defn:lessthan
+LTAFAB  lemma:lessthancongruence
+ANBEAHB+EEAHAF  defn:lessthan
+BEAHB
+EEAHAF
+REABDC  lemma:squarerectangle
+ANBECKD+REAHKC+REHBDK+EECKAH  lemma:rectanglecut
+BECKD
+REAHKC
+REHBDK
+EECKAH
+ANRRCAH+RRAHK+RRHKC+RRKCA+CRAKHC  defn:rectangle
+RRCAH
+RRAHK
+NCAHK  lemma:rightangleNC
+NEHK  lemma:NCdistinct
+NEKH  lemma:inequalitysymmetric
+NEAF  lemma:betweennotequal
+ANBEKHG+EEHGAF  lemma:extension
+BEKHG
+EEHGAF
+RRKHA  lemma:8.2
+COKHG  defn:collinear
+NEHG  lemma:betweennotequal
+NEGH  lemma:inequalitysymmetric
+RRGHA  lemma:collinearright
+RRAHG  lemma:8.2
+BECEA  axiom:betweennesssymmetry
+BECAF  lemma:3.7a
+COCAF  defn:collinear
+NEFA  lemma:inequalitysymmetric
+RRFAH  lemma:collinearright
+PGAHKC  lemma:rectangleparallelogram
+PRAHKC  defn:parallelogram
+TPAHKC  lemma:paralleldef2B
+ANNEAH+NEKC+NOMEAHKC+SSKCAH  defn:tarski_parallel
+SSKCAH
+NCCAH  lemma:rightangleNC
+NCAHC  lemma:NCorder
+EQAA  cn:equalityreflexive
+EQHH  cn:equalityreflexive
+COAHA  defn:collinear
+COAHH  defn:collinear
+OSCAHF  defn:oppositeside
+OSKAHG  defn:oppositeside
+OSKAHF  lemma:planeseparation
+OSFAHK  lemma:oppositesidesymmetric
+OSGAHK  lemma:oppositesidesymmetric
+ANBEFuK+COAHu+NCAHF  defn:oppositeside
+BEFuK
+COAHu
+NCAHF
+ANBEGvK+COAHv+NCAHG  defn:oppositeside
+BEGvK
+COAHv
+NCAHG
+SSFGAH  defn:sameside
+EEAFHG  lemma:congruencesymmetric
+REAHGF  lemma:rectangleerect
+PGAHGF  lemma:rectangleparallelogram
+ANEEAFHG+EEAHFG+EAHAFFGH+EAAFGGHA+TCHAFFGH  proposition:34
+EEAHFG
+EEAHGF  lemma:congruenceflip
+EEAHHG  lemma:congruencetransitive
+EEAHFA  lemma:congruenceflip
+ANRRFAH+RRAHG+RRHGF+RRGFA+CRAGHF  defn:rectangle
+RRHGF
+RRGFA
+SQAHGF  defn:square
+PGGFAH  lemma:PGsymmetric
+PGHACK  lemma:PGflip
+BEFAC  axiom:betweennesssymmetry
+ANPGGFCK+BEGHK  lemma:PGstack
+PGGFCK
+BEGHK
+PGFCKG  lemma:PGrotate
+PGFAHG  lemma:PGrotate
+PGACKH  lemma:PGrotate
+ORBEFCA|EQAC|BEFAC
+NEFC  lemma:betweennotequal
+RAFAC  lemma:ray4
+RRGFC  lemma:8.3
+REFCKG  lemma:PGrectangle
+REFGHA  lemma:rectanglereverse
+REGHAF  lemma:rectanglerotate
+REFAHG  lemma:rectanglereverse
+REHKCA  lemma:rectanglerotate
+REACKH  lemma:rectanglereverse
+ANRRGFA+RRFAH+RRAHG+RRHGF+CRFHAG  defn:rectangle
+CRFHAG
+ANBEFiH+BEAiG  defn:cross
+BEFiH
+BEAiG
+RRFAH
+NCFAH  lemma:rightangleNC
+EFFAHGFAHG  lemma:EFreflexive
+ANRRHAC+RRACK+RRCKH+RRKHA+CRAKCH  defn:rectangle
+CRAKCH
+ANBEAjK+BECjH  defn:cross
+BEAjK
+BECjH
+RRACK
+NCACK  lemma:rightangleNC
+EFACKHACKH  lemma:EFreflexive
+ANRRGFC+RRFCK+RRCKG+RRKGF+CRFKCG  defn:rectangle
+CRFKCG
+ANBEFlK+BEClG  defn:cross
+BEFlK
+BEClG
+RRFCK
+NCFCK  lemma:rightangleNC
+EFFCKGFCKG  lemma:EFreflexive
+ANRRCAH+RRAHK+RRHKC+RRKCA+CRAKHC  defn:rectangle
+CRAKHC
+ANBEAoK+BEHoC  defn:cross
+BEAoK
+BEHoC
+RRAHK
+NCAHK  lemma:rightangleNC
+EFAHKCAHKC  lemma:EFreflexive
+ANRRKHB+RRHBD+RRBDK+RRDKH+CRHDBK  defn:rectangle
+CRHDBK
+ANBEHpD+BEBpK  defn:cross
+BEHpD
+BEBpK
+RRHBD
+NCHBD  lemma:rightangleNC
+EFHBDKHBDK  lemma:EFreflexive
+ANRRCAB+RRABD+RRBDC+RRDCA+CRADBC  defn:rectangle
+CRADBC
+ANBEAqD+BEBqC  defn:cross
+BEAqD
+BEBqC
+RRABD
+NCABD  lemma:rightangleNC
+EFABDCABDC  lemma:EFreflexive
+PGHBDK  lemma:rectangleparallelogram
+TWFAHGACKHFCKG  defn:togetherwith
+TWAHKCHBDKABDC  defn:togetherwith
+NCABE  lemma:NCorder
+ANSQABfg+OSgABE+PGABfg  proposition:46
+SQABfg
+OSgABE
+OSgBAE  lemma:oppositesideflip
+ANSQAEkh+OShAEB+PGAEkh  proposition:46
+SQAEkh
+OShAEB
+OShEAB  lemma:oppositesideflip
+NCBEA  lemma:NCorder
+NEBE  lemma:NCdistinct
+ANSQBEed+OSdBEA+PGBEed  proposition:46
+SQBEed
+PGBEed
+OSdBEA
+OSdEBA  lemma:oppositesideflip
+TRABE  defn:triangle
+ANPGBmnd+BEBmE+PGmEen+BEdne+EFABfgBmnd+EFAEkhmEen  proposition:47
+PGBmnd
+BEBmE
+PGmEen
+BEdne
+EFABfgBmnd
+EFAEkhmEen
+EFBmndABfg  axiom:EFsymmetric
+EFmEenAEkh  axiom:EFsymmetric
+REBEed  lemma:squarerectangle
+REAEkh  lemma:squarerectangle
+REABfg  lemma:squarerectangle
+ANRRdBE+RRBEe+RREed+RRedB+CRBeEd  defn:rectangle
+CRBeEd
+ANBEBre+BEErd  defn:cross
+BEBre
+BEErd
+RRBEe
+NCBEe  lemma:rightangleNC
+EFBEedBEed  lemma:EFreflexive
+ANRRhAE+RRAEk+RREkh+RRkhA+CRAkEh  defn:rectangle
+CRAkEh
+ANBEAsk+BEEsh  defn:cross
+BEAsk
+BEEsh
+RRAEk
+NCAEk  lemma:rightangleNC
+EFAEkhAEkh  lemma:EFreflexive
+ANRRgAB+RRABf+RRBfg+RRfgA+CRAfBg  defn:rectangle
+CRAfBg
+ANBEAtf+BEBtg  defn:cross
+BEAtf
+BEBtg
+RRABf
+NCABf  lemma:rightangleNC
+EFABfgABfg  lemma:EFreflexive
+TWABfgAEkhBEed  defn:togetherwith
+EEECEA  lemma:congruencesymmetric
+EECEEA  lemma:congruenceflip
+EEFCCF  cn:equalityreverse
+EECKAF  lemma:congruencetransitive
+EECKFA  lemma:congruenceflip
+EEAEEA  cn:equalityreverse
+EEBEEF  lemma:congruenceflip
+TWFCKGAEkhBEed  proposition:II.6
+TWAEkhABfgBEed  lemma:TWcommutative
+TWAEkhFCKGBEed  lemma:TWcommutative
+EFABfgFCKG  lemma:TWcancel
+EEABAB  cn:congruencereflexive
+EFABDCABfg  lemma:squaresequal
+EFABDCFCKG  axiom:EFtransitive
+EFFCKGABDC  axiom:EFsymmetric
+EFAHKCACKH  axiom:EFpermutation
+TWACKHHBDKABDC  lemma:TWsubstitution
+TWACKHFAHGFCKG  lemma:TWcommutative
+EFFAHGHBDK  lemma:TWcancel
+EFHBDKFAHG  axiom:EFsymmetric
+EFHBDKAHGF  axiom:EFpermutation
+EEBDAB  lemma:congruencesymmetric
+ANBEAHB+REHBDK+EEBDAB+SQAHGF+EFHBDKAHGF
