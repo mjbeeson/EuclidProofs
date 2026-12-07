@@ -1,0 +1,264 @@
+BEACB
+EEACCB
+BECDB
+REpqrs
+EEpqAD
+EEqrDB
+SQabcd
+EEabCD
+SQefgh
+EEefCB
+BEADB  lemma:3.5b
+BEACD  lemma:3.6c
+NEAB  lemma:betweennotequal
+NECB  lemma:betweennotequal
+ANELABR+TRABR  proposition:01
+TRABR
+NCABR  defn:triangle
+ANREABFZ+EEBFCB+OSFABR  lemma:rectangleexists
+REABFZ
+EEBFCB
+ANBEZEF+REACEZ+RECBFE+EEZEAC  lemma:rectanglecut
+BEZEF
+REACEZ
+RECBFE
+BEBDC  axiom:betweennesssymmetry
+EEBDBD  cn:congruencereflexive
+LTBDBC  defn:lessthan
+EECBBF  lemma:congruencesymmetric
+EEBCBF  lemma:congruenceflip
+LTBDBF  lemma:lessthancongruence
+ANBEBMF+EEBMBD  defn:lessthan
+BEBMF
+EEBMBD
+REBFEC  lemma:rectanglerotate
+ANBECLE+REBMLC+REMFEL+EECLBM  lemma:rectanglecut
+BECLE
+REBMLC
+REMFEL
+EECLBM
+RECLMB  lemma:rectanglereverse
+RELMBC  lemma:rectanglerotate
+RECBML  lemma:rectanglereverse
+ANBELHM+RECDHL+REDBMH+EELHCD  lemma:rectanglecut
+BELHM
+RECDHL
+EELHCD
+RECEZA  lemma:rectanglerotate
+ANBEAKZ+RECLKA+RELEZK+EEAKCL  lemma:rectanglecut
+BEAKZ
+RECLKA
+RELEFM  lemma:rectanglereverse
+REEFML  lemma:rectanglerotate
+RELMFE  lemma:rectanglereverse
+ANBEEGF+RELHGE+REHMFG+EEEGLH  lemma:rectanglecut
+BEEGF
+RELHGE
+REHMFG
+PGCLKA  lemma:rectangleparallelogram
+PGCDHL  lemma:rectangleparallelogram
+PGKACL  lemma:PGsymmetric
+PGHLCD  lemma:PGsymmetric
+PGLCDH  lemma:PGrotate
+ANPGKADH+BEKLH  lemma:PGstack
+PGKADH
+BEKLH
+PGADHK  lemma:PGrotate
+ANRRACL+RRCLK+RRLKA+RRKAC+CRCKLA  defn:rectangle
+RRKAC
+NEAC  lemma:betweennotequal
+ORBEACD|EQDC|BEADC
+RAACD  lemma:ray4
+RRKAD  lemma:8.3
+READHK  lemma:PGrectangle
+REAKLC  lemma:rectanglereverse
+REKLCA  lemma:rectanglerotate
+REACLK  lemma:rectanglereverse
+RECEFB  lemma:rectanglereverse
+ANRRBCE+RRCEF+RREFB+RRFBC+CRCFEB  defn:rectangle
+CRCFEB
+ANBECiF+BEEiB  defn:cross
+BECiF
+BEEiB
+RRCEF
+NCCEF  lemma:rightangleNC
+EFCEFBCEFB  lemma:EFreflexive
+ANRRBCL+RRCLM+RRLMB+RRMBC+CRCMLB  defn:rectangle
+CRCMLB
+ANBECjM+BELjB  defn:cross
+BECjM
+BELjB
+RRCLM
+NCCLM  lemma:rightangleNC
+EFCLMBCLMB  lemma:EFreflexive
+ANRRMLE+RRLEF+RREFM+RRFML+CRLFEM  defn:rectangle
+CRLFEM
+ANBELkF+BEEkM  defn:cross
+BELkF
+BEEkM
+RRLEF
+NCLEF  lemma:rightangleNC
+EFLEFMLEFM  lemma:EFreflexive
+ANRRLCB+RRCBM+RRBML+RRMLC+CRCMBL  defn:rectangle
+CRCMBL
+ANBEClM+BEBlL  defn:cross
+BEClM
+BEBlL
+RRCBM
+NCCBM  lemma:rightangleNC
+EFCBMLCBML  lemma:EFreflexive
+ANRRELM+RRLMF+RRMFE+RRFEL+CRLFME  defn:rectangle
+CRLFME
+ANBELmF+BEMmE  defn:cross
+BELmF
+BEMmE
+RRLMF
+NCLMF  lemma:rightangleNC
+EFLMFELMFE  lemma:EFreflexive
+ANRRECB+RRCBF+RRBFE+RRFEC+CRCFBE  defn:rectangle
+CRCFBE
+ANBECnF+BEBnE  defn:cross
+BECnF
+BEBnE
+RRCBF
+NCCBF  lemma:rightangleNC
+EFCBFECBFE  lemma:EFreflexive
+ANRRELH+RRLHG+RRHGE+RRGEL+CRLGHE  defn:rectangle
+CRLGHE
+ANBELoG+BEHoE  defn:cross
+BELoG
+BEHoE
+RRLHG
+NCLHG  lemma:rightangleNC
+EFLHGELHGE  lemma:EFreflexive
+ANRRGHM+RRHMF+RRMFG+RRFGH+CRHFMG  defn:rectangle
+CRHFMG
+ANBEHtF+BEMtG  defn:cross
+BEHtF
+BEMtG
+RRHMF
+NCHMF  lemma:rightangleNC
+EFHMFGHMFG  lemma:EFreflexive
+ANRRKAC+RRACL+RRCLK+RRLKA+CRALCK  defn:rectangle
+CRALCK
+ANBEAuL+BECuK  defn:cross
+BEAuL
+BECuK
+RRACL
+NCACL  lemma:rightangleNC
+EFACLKACLK  lemma:EFreflexive
+ANRRLCD+RRCDH+RRDHL+RRHLC+CRCHDL  defn:rectangle
+CRCHDL
+ANBECvH+BEDvL  defn:cross
+BECvH
+BEDvL
+RRCDH
+NCCDH  lemma:rightangleNC
+EFCDHLCDHL  lemma:EFreflexive
+ANRRKAD+RRADH+RRDHK+RRHKA+CRAHDK  defn:rectangle
+CRAHDK
+ANBEAwH+BEDwK  defn:cross
+BEAwH
+BEDwK
+RRADH
+NCADH  lemma:rightangleNC
+EFADHKADHK  lemma:EFreflexive
+PGCEFB  lemma:rectangleparallelogram
+PGCLMB  lemma:rectangleparallelogram
+PGLEFM  lemma:rectangleparallelogram
+PGLMFE  lemma:rectangleparallelogram
+PGLHGE  lemma:rectangleparallelogram
+PGHMFG  lemma:rectangleparallelogram
+PGACLK  lemma:rectangleparallelogram
+PGCBML  lemma:rectangleparallelogram
+EFCBMLCBML  axiom:EFsymmetric
+EFCBMLCLMB  axiom:EFpermutation
+EFCLMBCBML  axiom:EFsymmetric
+EFLMFELMFE  axiom:EFsymmetric
+EFLMFELEFM  axiom:EFpermutation
+EFLEFMLMFE  axiom:EFsymmetric
+EFCBFECBFE  axiom:EFsymmetric
+EFCBFECEFB  axiom:EFpermutation
+EFCEFBCBFE  axiom:EFsymmetric
+TWCBMLLMFECBFE  defn:togetherwith
+TWLHGEHMFGLMFE  defn:togetherwith
+TWACLKCDHLADHK  defn:togetherwith
+TWHMFGLHGELMFE  lemma:TWcommutative
+ANTWCBMLHMFGTUVW+TWTUVWLHGECBFE  lemma:TWassociative2
+TWCBMLHMFGTUVW
+TWTUVWLHGECBFE
+EECLBD  lemma:congruencetransitive
+EEBMCL  lemma:congruencesymmetric
+EECBAC  lemma:congruencesymmetric
+EEACCB
+EFACLKCBML  lemma:rectanglesequal
+EEDBDB  cn:congruencereflexive
+EEBDBM  lemma:congruencesymmetric
+EEBCBF  
+EEBFBC  lemma:congruenceflip
+EEMFDC  lemma:differenceofparts
+EEDCMF  lemma:congruencesymmetric
+EECDMF  lemma:congruenceflip
+ANEECLDH+EECDLH+EADCLLHD+EACLHHDC+TCDCLLHD  proposition:34
+EECLDH
+EEDHCL  lemma:congruencesymmetric
+EEDHBM  lemma:congruencetransitive
+PGCBML  lemma:rectangleparallelogram
+ANEECLBM+EECBLM+EABCLLMB+EACLMMBC+TCBCLLMB  proposition:34
+EECBLM
+EELMCB  lemma:congruencesymmetric
+BEBDC
+BECDB
+EEHMDB  lemma:differenceofparts
+ANEEHGMF+EEHMGF+EAMHGGFM+EAHGFFMH+TCMHGGFM  proposition:34
+EEHMGF
+EEGFHM  lemma:congruencesymmetric
+EEFGHM  lemma:congruenceflip
+EEFGDB  lemma:congruencetransitive
+EEDBBM  lemma:congruenceflip
+EEFGBM  lemma:congruencetransitive
+EEBMFG  lemma:congruencesymmetric
+EEDHFG  lemma:congruencetransitive
+REMFGH  lemma:rectanglerotate
+EFCDHLMFGH  lemma:rectanglesequal
+EFCDHLHMFG  axiom:EFpermutation
+EFCBMLCBML
+EFHMFGHMFG
+EFADHKADHK
+TWCBMLHMFGADHK  lemma:TWsubstitution
+EFTUVWADHK  lemma:TWunique
+EFLHGELHGE
+EFCBFECBFE
+TWADHKLHGECBFE  lemma:TWsubstitution
+EEDHDB  lemma:congruencetransitive
+EEDBqr  lemma:congruencesymmetric
+EEDHqr  lemma:congruencetransitive
+EEADpq  lemma:congruencesymmetric
+EFADHKpqrs  lemma:rectanglesequal
+REabcd  lemma:squarerectangle
+REefgh  lemma:squarerectangle
+EECDab  lemma:congruencesymmetric
+EELHab  lemma:congruencetransitive
+ANEELEHG+EELHEG+EAHLEEGH+EALEGGHL+TCHLEEGH  proposition:34
+EELEHG
+PGMFEL  lemma:rectangleparallelogram
+ANEEMLFE+EEMFLE+EAFMLLEF+EAMLEEFM+TCFMLLEF  proposition:34
+EEMFLE
+EEHGLE  lemma:congruencesymmetric
+EELEMF  lemma:congruencesymmetric
+EEHGMF  lemma:congruencetransitive
+EEHGDC  lemma:congruencetransitive
+EEDCCD  cn:equalityreverse
+EEHGCD  lemma:congruencetransitive
+EEHGab  lemma:congruencetransitive
+ANEEabcd+EEabbc+EEabda+RRdab+RRabc+RRbcd+RRcda  defn:square
+EEabbc
+EEHGbc  lemma:congruencetransitive
+EFLHGEabcd  lemma:rectanglesequal
+EECBef  lemma:congruencesymmetric
+ANEEefgh+EEeffg+EEefhe+RRhef+RRefg+RRfgh+RRghe  defn:square
+EEeffg
+EEBFef  lemma:congruencetransitive
+EEBFfg  lemma:congruencetransitive
+EFCBFEefgh  lemma:rectanglesequal
+TWpqrsabcdefgh  lemma:TWsubstitution

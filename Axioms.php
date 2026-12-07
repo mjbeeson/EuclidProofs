@@ -2717,6 +2717,16 @@ $results = array(
 					 ),
 				array("EFabcdefgh")
 				),
+	new Theorem( "proposition", "II.5",
+	// If a straight line AB be cut into equal segments at C and into unequal segments at D,
+	// the rectangle contained by AD, DB together with the square on CD is equal to the square on CB.
+				array("BEACB", "EEACCB", "BECDB",
+					  "REpqrs", "EEpqAD", "EEqrDB",   // rectangle contained by AD, DB
+					  "SQabcd", "EEabCD",             // square on CD
+					  "SQefgh", "EEefCB"              // square on CB
+					 ),
+				array("TWpqrsabcdefgh")
+				),
 	new Theorem( "proposition", "II.6",
 	// If a straight line AB be bisected at C and a straight line BD be added to it in a straight line,
 	// the rectangle contained by AD, DB together with the square on CB is equal to the square on CD.
