@@ -1,0 +1,717 @@
+CIJKPQ
+ONAJ
+ANONBJ+ONFJ+ONGJ+ONHJ+EEABBF+EEBFFG+EEFGGH+EEGHHA+EAHABABF+EAABFBFG+EABFGFGH+EAFGHGHA+CRAFBG  proposition:IV.11
+ONBJ
+ONFJ
+ONGJ
+ONHJ
+EEABBF
+EEBFFG
+EEFGGH
+EEGHHA
+EAHABABF
+EAABFBFG
+EABFGFGH
+EAFGHGHA
+CRAFBG
+EEKAPQ  axiom:circle-center-radius
+EEKBPQ  axiom:circle-center-radius
+EEKFPQ  axiom:circle-center-radius
+EEKGPQ  axiom:circle-center-radius
+EEKHPQ  axiom:circle-center-radius
+NEKA  lemma:centernotoncircle
+NEKB  lemma:centernotoncircle
+NEKF  lemma:centernotoncircle
+NEKG  lemma:centernotoncircle
+NEPQ  axiom:nocollapse
+NEAK  lemma:inequalitysymmetric
+NEFK  lemma:inequalitysymmetric
+ANBEAKD+EEKDPQ  lemma:extension
+BEAKD
+EEKDPQ
+ONDJ  defn:on
+EEPQKA  lemma:congruencesymmetric
+EEPQKB  lemma:congruencesymmetric
+EEPQKF  lemma:congruencesymmetric
+EEPQKG  lemma:congruencesymmetric
+EEPQKH  lemma:congruencesymmetric
+EEPQKD  lemma:congruencesymmetric
+EEKAKB  lemma:congruencetransitive
+EEKAKF  lemma:congruencetransitive
+EEKAKG  lemma:congruencetransitive
+EEKAKD  lemma:congruencetransitive
+EEKBKF  lemma:congruencetransitive
+EEKBKD  lemma:congruencetransitive
+EEKFKA  lemma:congruencetransitive
+EEKFKG  lemma:congruencetransitive
+EEKFKH  lemma:congruencetransitive
+EEKFKD  lemma:congruencetransitive
+EEKGKD  lemma:congruencetransitive
+NEHA  lemma:angledistinct
+NEAB  lemma:angledistinct
+NEBF  lemma:angledistinct
+NEAF  lemma:angledistinct
+NEFG  lemma:angledistinct
+NEGH  lemma:angledistinct
+NEFH  lemma:angledistinct
+NEGA  lemma:angledistinct
+NEAG  lemma:inequalitysymmetric
+NEFA  lemma:inequalitysymmetric
+NEBK  lemma:inequalitysymmetric
+NEBG  lemma:angledistinct
+EEKBKG  lemma:congruencetransitive
+EEABFG  lemma:congruencetransitive
+EEABGH  lemma:congruencetransitive
+EEABHA  lemma:congruencetransitive
+EEBAHA  lemma:congruenceflip
+EEBFGH  lemma:congruencetransitive
+EEBFHG  lemma:congruenceflip
+EAABFFGH  lemma:equalanglestransitive
+EAABFGHA  lemma:equalanglestransitive
+NCGHA  lemma:equalanglesNC
+EAGHAAHG  lemma:ABCequalsCBA
+EAABFAHG  lemma:equalanglestransitive
+EEAFAG  proposition:04
+NCFAG  lemma:circleNC
+OSFKAG  lemma:IV.12A
+NCFKA  lemma:IV.12A
+EEGFGH  lemma:congruenceflip
+NCFGH  lemma:circleNC
+OSFKGH  lemma:IV.12A
+NCFKG  lemma:IV.12A
+EEBABF  lemma:congruenceflip
+NCABF  lemma:circleNC
+OSAKBF  lemma:IV.12A
+NCAKB  lemma:IV.12A
+EEFBFG  lemma:congruenceflip
+NCBFG  lemma:circleNC
+OSBKFG  lemma:IV.12A
+NCBKF  lemma:IV.12A
+ANBEAZF+BEBZG  defn:cross
+BEAZF
+BEBZG
+NCKAF  lemma:NCorder
+SSFFKA  lemma:samesidereflexive
+ORBEAZF|EQZF|BEAFZ
+RAAFZ  lemma:ray4
+EQAA  cn:equalityreflexive
+COKAA  defn:collinear
+SSFZKA  lemma:sameside2
+SSZFKA  lemma:samesidesymmetric
+OSZKAG  lemma:planeseparation
+ANBEZTG+COKAT+NCKAZ  defn:oppositeside
+BEZTG
+COKAT
+NCKAZ
+BEGTZ  axiom:betweennesssymmetry
+BEGZB  axiom:betweennesssymmetry
+BETZB  lemma:3.6a
+NETZ  lemma:betweennotequal
+ORBETBZ|EQBZ|BETZB
+RATZB  lemma:ray4
+SSZZKA  lemma:samesidereflexive
+COKTA  lemma:collinearorder
+SSZBKA  lemma:sameside2
+SSBZKA  lemma:samesidesymmetric
+SSBFKA  lemma:samesidetransitive
+ANBEAWF+COKBW+NCKBA  defn:oppositeside
+BEAWF
+COKBW
+NCKBA
+EQKK  cn:equalityreflexive
+EQKW  assumption
+ EQWK  lemma:equalitysymmetric
+ BEAKF  cn:equalitysub
+ COAKF  defn:collinear
+ COKAF  lemma:collinearorder
+ NCKAF
+NOEQKW  reductio
+NEKW  defn:unequal
+ORBEAWF|EQWF|BEAFW
+RAAFW  lemma:ray4
+SSFWKA  lemma:sameside2
+SSBWKA  lemma:samesidetransitive
+BEBKW  assumption
+ COKAK  defn:collinear
+ NCKAB  lemma:NCorder
+ OSBKAW  defn:oppositeside
+ NOOSBKAW  lemma:samenotopposite
+NOBEBKW  reductio
+OREQKB|EQKW|EQBW|BEBKW|BEKBW|BEKWB  defn:collinear
+OREQBW|BEKBW|BEKWB
+cases RAKBW:EQBW|BEKBW|BEKWB
+ case 1:EQBW
+  EQWB  lemma:equalitysymmetric
+  ORBEKWB|EQWB|BEKBW
+  RAKBW  lemma:ray4
+ qedcase
+ case 2:BEKBW
+  ORBEKWB|EQWB|BEKBW
+  RAKBW  lemma:ray4
+ qedcase
+ case 3:BEKWB
+  ORBEKWB|EQWB|BEKBW
+  RAKBW  lemma:ray4
+ qedcase
+RAKBW  cases
+NEKA
+ORBEKAA|EQAA|BEKAA
+RAKAA  lemma:ray4
+EQFF  cn:equalityreflexive
+ORBEKFF|EQFF|BEKFF
+RAKFF  lemma:ray4
+EQBB  cn:equalityreflexive
+ORBEKBB|EQBB|BEKBB
+RAKBB  lemma:ray4
+EAAKBAKB  lemma:equalanglesreflexive
+EAAKBAKW  lemma:equalangleshelper
+NCBKF
+EABKFBKF  lemma:equalanglesreflexive
+EABKFWKF  lemma:equalangleshelper
+ASAKBBKFAKF  defn:anglesum
+NCKAB  lemma:NCorder
+NCKBF  lemma:NCorder
+TRKAB  defn:triangle
+TRKBF  defn:triangle
+EEKBKA  lemma:congruencesymmetric
+EEABBF
+EAAKBBKF  proposition:08
+DAAKFAKB  lemma:sumofequalsisdouble
+ANBEFMG+COKAM+NCKAF  defn:oppositeside
+BEFMG
+COKAM
+OSGKAF  lemma:oppositesidesymmetric
+ANBEGVF+COKAV+NCKAG  defn:oppositeside
+NCKAG
+NCKFG  lemma:NCorder
+TRKFG  defn:triangle
+EEKGKB  lemma:congruencesymmetric
+EEFGAB  lemma:congruencesymmetric
+EAFKGAKB  proposition:08
+NEKD  lemma:betweennotequal
+COAKD  defn:collinear
+COKAD  lemma:collinearorder
+COKAK  defn:collinear
+NCKDF  lemma:NChelper
+NCKFD  lemma:NCorder
+NCFKD  lemma:NCorder
+NCKDG  lemma:NChelper
+NCKGD  lemma:NCorder
+EQFD  assumption
+ EQDF  lemma:equalitysymmetric
+ BEAKF  cn:equalitysub
+ COAKF  defn:collinear
+ COKAF  lemma:collinearorder
+ NCKAF
+NOEQFD  reductio
+NEFD  defn:unequal
+EQGD  assumption
+ EQDG  lemma:equalitysymmetric
+ BEAKG  cn:equalitysub
+ COAKG  defn:collinear
+ COKAG  lemma:collinearorder
+ NCKAG
+NOEQGD  reductio
+NEGD  defn:unequal
+RRAFD  lemma:III.31A
+RRAGD  lemma:III.31A
+EEADAD  cn:congruencereflexive
+EEFDGD  lemma:hypotenuseleg
+EEKDKD  cn:congruencereflexive
+TRKFD  defn:triangle
+TRKGD  defn:triangle
+EAFKDGKD  proposition:08
+RAKAM  assumption
+ EAFKAFKA  lemma:equalanglesreflexive
+ EAFKAFKM  lemma:equalangleshelper
+ NCAKG  lemma:NCorder
+ EQGG  cn:equalityreflexive
+ ORBEKGG|EQGG|BEKGG
+ RAKGG  lemma:ray4
+ EAAKGAKG  lemma:equalanglesreflexive
+ EAAKGMKG  lemma:equalangleshelper
+ AOFKAFKG  defn:anglelessthan
+ EAAKBFKG  lemma:equalanglessymmetric
+ AOFKAAKB  lemma:angleorderrespectscongruence
+ AOAKBAKF  defn:anglelessthan
+ AOFKAAKF  lemma:angleordertransitive
+ NCAKF  lemma:NCorder
+ EAAKFFKA  lemma:ABCequalsCBA
+ EAFKAAKF  lemma:equalanglessymmetric
+ AOFKAFKA  lemma:angleorderrespectscongruence
+ NOAOFKAFKA  lemma:angletrichotomy
+NORAKAM  reductio
+EQKM  assumption
+ EQMK  lemma:equalitysymmetric
+ BEFKG  cn:equalitysub
+ COFKG  defn:collinear
+ NCFKG
+NOEQKM  reductio
+NEKM  defn:unequal
+EQAM  assumption
+ EQMA  lemma:equalitysymmetric
+ BEFAG  cn:equalitysub
+ COFAG  defn:collinear
+ NCFAG
+NOEQAM  reductio
+NEAM  defn:unequal
+OREQKA|EQKM|EQAM|BEAKM|BEKAM|BEKMA  defn:collinear
+ORBEAKM|BEKAM|BEKMA
+cases DAAKBFKD:BEAKM|BEKAM|BEKMA
+ case 1:BEAKM
+  RAKDM  defn:ray
+  EAFKDFKD  lemma:equalanglesreflexive
+  EAFKDFKM  lemma:equalangleshelper
+  NCDKG  lemma:NCorder
+  EQGG  cn:equalityreflexive
+  ORBEKGG|EQGG|BEKGG
+  RAKGG  lemma:ray4
+  EADKGDKG  lemma:equalanglesreflexive
+  EADKGMKG  lemma:equalangleshelper
+  ASFKDDKGFKG  defn:anglesum
+  NCGKD  lemma:NCorder
+  EAGKDDKG  lemma:ABCequalsCBA
+  EAFKDDKG  lemma:equalanglestransitive
+  DAFKGFKD  lemma:sumofequalsisdouble
+  ASFKDFKDFKG  lemma:doublesum2
+  ASFKDFKDAKB  lemma:anglesumcongruence
+  DAAKBFKD  lemma:doublesum
+ qedcase
+ case 2:BEKAM
+  NODAAKBFKD  assumption
+   ORBEKMA|EQMA|BEKAM
+   RAKAM  lemma:ray4
+   NORAKAM
+  DAAKBFKD  reductio
+ qedcase
+ case 3:BEKMA
+  NODAAKBFKD  assumption
+   ORBEKMA|EQMA|BEKAM
+   RAKAM  lemma:ray4
+   NORAKAM
+  DAAKBFKD  reductio
+ qedcase
+DAAKBFKD  cases
+ANELKDR+TRKDR  proposition:01
+ELKDR
+TRKDR
+ANEEKDDR+EEDRRK  defn:equilateral
+EEKDDR
+EEDRRK
+NCKDR  defn:triangle
+NCRKD  lemma:NCorder
+NCKDB  lemma:NChelper
+ANRAKDS+EANKSRKD+SSNBKD  proposition:23C
+RAKDS
+EANKSRKD
+SSNBKD
+NENK  lemma:angledistinct
+NEKN  lemma:inequalitysymmetric
+ANRAKNC+EEKCKD  lemma:layoff
+RAKNC
+EEKCKD
+EARKDNKS  lemma:equalanglessymmetric
+RAKSD  lemma:ray5
+EARKDCKD  lemma:equalangleshelper
+EACKDRKD  lemma:equalanglessymmetric
+EEKDRK  lemma:congruencetransitive
+EEKDKR  lemma:congruenceflip
+EEKCKR  lemma:congruencetransitive
+EECDRD  proposition:04
+EERDDR  cn:equalityreverse
+EEDRKD  lemma:congruencesymmetric
+EECDDR  lemma:congruencetransitive
+EECDKD  lemma:congruencetransitive
+EEKCPQ  lemma:congruencetransitive
+ONCJ  defn:on
+SSBNKD  lemma:samesidesymmetric
+COKKD  defn:collinear
+SSBCKD  lemma:sameside2
+SSCBKD  lemma:samesidesymmetric
+COKDA  lemma:collinearorder
+SSCBKA  lemma:samesidecollinear
+NCCKD  lemma:equalanglesNC
+NCKCD  lemma:NCorder
+NCKDC  lemma:NCorder
+TRCKD  defn:triangle
+TRKCD  defn:triangle
+EEKDCD  lemma:congruencesymmetric
+EEKCCD  lemma:congruencetransitive
+EECKCD  lemma:congruenceflip
+ISCKD  defn:isosceles
+EACKDCDK  proposition:05
+ISKCD  defn:isosceles
+EAKCDKDC  proposition:05
+NCCDK  lemma:NCorder
+TRCDK  defn:triangle
+BEDKA  axiom:betweennesssymmetry
+ASKCDCDKCKA  proposition:32
+NCKDC
+EAKDCCDK  lemma:ABCequalsCBA
+EAKCDCDK  lemma:equalanglestransitive
+EACDKCKD  lemma:equalanglessymmetric
+EAKCDCKD  lemma:equalanglestransitive
+ASCKDCKDCKA  lemma:anglesumrespectscongruence
+DACKACKD  lemma:doublesum
+EACKDCKD  lemma:equalanglesreflexive
+ACCKD  lemma:halfangleisacute
+ASCDKCDKCKA  lemma:anglesumrespectscongruence
+EACDKCDK  lemma:equalanglesreflexive
+ACCDK  lemma:halfangleisacute
+PACnKDn  proposition:12
+BEKnD  lemma:footbetween
+ANCOCnn+COKDn+COKDj+RRjnC  defn:perpat
+COKDn
+COKDj
+RRjnC
+COKDK  defn:collinear
+EQDD  cn:equalityreflexive
+COKDD  defn:collinear
+NEKn  lemma:betweennotequal
+NEnD  lemma:betweennotequal
+NEDn  lemma:inequalitysymmetric
+COjnK  lemma:collinear5
+COjnD  lemma:collinear5
+RRKnC  lemma:collinearright
+RRDnC  lemma:collinearright
+RRCnK  lemma:8.2
+RRCnD  lemma:8.2
+NCCnK  lemma:rightangleNC
+NECn  lemma:NCdistinct
+NEnC  lemma:inequalitysymmetric
+ANBECnL+EEnLnC  lemma:extension
+BECnL
+EEnLnC
+EEnCnL  lemma:congruencesymmetric
+EECnnL  lemma:congruenceflip
+EECKLK  lemma:rightreverse
+EECDLD  lemma:rightreverse
+EEKCKL  lemma:congruenceflip
+EEKLKC  lemma:congruencesymmetric
+EEKLPQ  lemma:congruencetransitive
+ONLJ  defn:on
+NEnL  lemma:betweennotequal
+COCnL  defn:collinear
+COnLC  lemma:collinearorder
+COKDL  assumption
+ COnLK  lemma:collinear5
+ COnLD  lemma:collinear5
+ COKDC  lemma:collinear5
+ NCKDC
+NCKDL  reductio
+NCKLD  lemma:NCorder
+TRKLD  defn:triangle
+EACKDLKD  proposition:08
+EQCC  cn:equalityreflexive
+ORBEKCC|EQCC|BEKCC
+NEKC  lemma:NCdistinct
+RAKCC  lemma:ray4
+ORBEKnD|EQnD|BEKDn
+RAKDn  lemma:ray4
+EACKDCKn  lemma:equalangleshelper
+NCDKL  lemma:NCorder
+EADKLDKL  lemma:equalanglesreflexive
+EQLL  cn:equalityreflexive
+NEKL  lemma:NCdistinct
+ORBEKLL|EQLL|BEKLL
+RAKLL  lemma:ray4
+EADKLnKL  lemma:equalangleshelper
+ASCKDDKLCKL  defn:anglesum
+NCLKD  lemma:NCorder
+EALKDDKL  lemma:ABCequalsCBA
+EACKDDKL  lemma:equalanglestransitive
+DACKLCKD  lemma:sumofequalsisdouble
+ASCKDCKDCKL  lemma:doublesum2
+EACKLCKA  lemma:angleaddition
+EEKCKC  cn:congruencereflexive
+EEKLKA  lemma:congruencetransitive
+EECLCA  proposition:04
+EADKCDKL  lemma:equalanglesflip
+SUDKCCA  defn:supplement
+SUDKLLA  defn:supplement
+EACKALKA  lemma:supplements
+EEKAKA  cn:congruencereflexive
+EECALA  proposition:04
+EECACL  lemma:congruencesymmetric
+EEACCL  lemma:congruenceflip
+EECLLA  lemma:congruencetransitive
+NCAFK  lemma:NCorder
+SSKKAF  lemma:samesidereflexive
+ORBEADK|EQDK|BEAKD
+RAAKD  lemma:ray4
+COAAF  defn:collinear
+SSKDAF  lemma:sameside2
+DAAKFADF  lemma:III.20D
+EAAKBADF  lemma:anglebisectorunique
+NEAD  lemma:betweennotequal
+NEDA  lemma:inequalitysymmetric
+ORBEDKA|EQKA|BEDAK
+RADAK  lemma:ray4
+NCADF  lemma:NChelper
+EAADFADF  lemma:equalanglesreflexive
+NEDF  lemma:inequalitysymmetric
+ORBEDFF|EQFF|BEDFF
+RADFF  lemma:ray4
+EAADFKDF  lemma:equalangleshelper
+EAAKBKDF  lemma:equalanglestransitive
+ASFKDFKDAKB  lemma:doublesum2
+ANEAFKDAKe+EAFKDeKB+BEAeB  defn:anglesum
+EAFKDAKe
+BEAeB
+AOFKDAKB  defn:anglelessthan
+EAKDFAKB  lemma:equalanglessymmetric
+AOFKDKDF  lemma:angleorderrespectscongruence
+NCDKF  lemma:NCorder
+EADKFFKD  lemma:ABCequalsCBA
+AODKFKDF  lemma:angleorderrespectscongruence2
+NCFDK  lemma:NCorder
+EAFDKKDF  lemma:ABCequalsCBA
+AODKFFDK  lemma:angleorderrespectscongruence
+TRFDK  defn:triangle
+LTFDFK  proposition:19
+EEFKKD  lemma:congruenceflip
+EEFKCD  lemma:congruencetransitive
+LTFDCD  lemma:lessthancongruence
+EEKCKF  lemma:congruencetransitive
+AOFKDCKD  proposition:25
+NCABK  lemma:NCorder
+SSKKAB  lemma:samesidereflexive
+COAAB  defn:collinear
+SSKDAB  lemma:sameside2
+DAAKBADB  lemma:III.20D
+EAFKDADB  lemma:anglebisectorunique
+NCADB  lemma:NChelper
+EAADBADB  lemma:equalanglesreflexive
+NCKDB
+NEDB  lemma:NCdistinct
+ORBEDBB|EQBB|BEDBB
+RADBB  lemma:ray4
+EAADBKDB  lemma:equalangleshelper
+EAFKDKDB  lemma:equalanglestransitive
+AOAKBAKF  defn:anglelessthan
+SUAKFFD  defn:supplement
+SUAKBBD  defn:supplement
+AOFKDBKD  lemma:supplementinequality
+EAKDBFKD  lemma:equalanglessymmetric
+AOKDBBKD  lemma:angleorderrespectscongruence2
+NCBKD  lemma:NCorder
+TRBKD  defn:triangle
+LTBKBD  proposition:19
+EEBKKD  lemma:congruenceflip
+EEBKCD  lemma:congruencetransitive
+LTCDBD  lemma:lessthancongruence2
+NCKBD  lemma:NCorder
+TRKBD  defn:triangle
+EEPQKC  lemma:congruencesymmetric
+EEKBKC  lemma:congruencetransitive
+AOCKDBKD  proposition:25
+NCDKC  lemma:NCorder
+EADKCCKD  lemma:ABCequalsCBA
+AODKCBKD  lemma:angleorderrespectscongruence2
+NCDKB  lemma:NCorder
+EADKBBKD  lemma:ABCequalsCBA
+EABKDDKB  lemma:equalanglessymmetric
+AODKCDKB  lemma:angleorderrespectscongruence
+SUDKBBA  defn:supplement
+AOBKACKA  lemma:supplementinequality
+NCAKB
+EAAKBBKA  lemma:ABCequalsCBA
+AOAKBCKA  lemma:angleorderrespectscongruence2
+NCCKA  lemma:anglesumNC
+NCAKC  lemma:NCorder
+EAAKCCKA  lemma:ABCequalsCBA
+EACKAAKC  lemma:equalanglessymmetric
+AOAKBAKC  lemma:angleorderrespectscongruence
+AODKFCKD  lemma:angleorderrespectscongruence2
+EACKDDKC  lemma:equalanglessymmetric
+AODKFDKC  lemma:angleorderrespectscongruence
+SUDKFFA  defn:supplement
+AOCKAFKA  lemma:supplementinequality
+AOAKCFKA  lemma:angleorderrespectscongruence2
+NCAKF  lemma:NCorder
+EAAKFFKA  lemma:ABCequalsCBA
+EAFKAAKF  lemma:equalanglessymmetric
+AOAKCAKF  lemma:angleorderrespectscongruence
+SSBCKA  lemma:samesidesymmetric
+ASAKBBKCAKC  lemma:lessanglesum
+SSCFKA  lemma:samesidetransitive
+ASAKCCKFAKF  lemma:lessanglesum
+SSFCKA  lemma:samesidesymmetric
+NEKD
+SSFCKD  lemma:samesidecollinear
+ASDKFFKCDKC  lemma:lessanglesum
+EAFKDDKF  lemma:ABCequalsCBA
+ASDKFDKFAKB  lemma:anglesumrespectscongruence
+EACKDDKC  lemma:ABCequalsCBA
+ASDKCDKCCKA  lemma:anglesumrespectscongruence
+EACKAAKC  lemma:ABCequalsCBA
+ASDKCDKCAKC  lemma:anglesumcongruence
+ASBKCAKBAKC  lemma:anglesumcommutative
+ASBKCDKFrst  lemma:anglesumassociative3
+ASDKFBKCrst  lemma:anglesumcommutative
+ASDKFrstAKC  lemma:anglesumassociative
+ASFKCDKFDKC  lemma:anglesumcommutative
+ASDKCFKCuvw  lemma:anglesumassociative3
+ASFKCDKCuvw  lemma:anglesumcommutative
+ASDKFuvwAKC  lemma:anglesumassociative
+EArstuvw  lemma:anglesubtraction
+ASFKCFKCxyz  lemma:anglesumassociative3
+ASxyzDKFuvw  lemma:anglesumassociative2
+ASDKFxyzuvw  lemma:anglesumcommutative
+EAuvwrst  lemma:equalanglessymmetric
+ASDKFxyzrst  lemma:anglesumcongruence
+EABKCxyz  lemma:anglesubtraction
+EAxyzBKC  lemma:equalanglessymmetric
+ASFKCFKCBKC  lemma:anglesumcongruence
+DABKCFKC  lemma:doublesum
+NCBKC  lemma:anglesumNC
+ANEABKOOKC+IABKCO  proposition:09
+EABKOOKC
+IABKCO
+NEKO  lemma:angledistinct
+ANRAKOE+EEKEPQ  lemma:layoff
+RAKOE
+EEKEPQ
+ONEJ  defn:on
+ANRAKBg+RAKCh+BEgOh  defn:interior
+RAKBg
+RAKCh
+BEgOh
+EAOKCBKO  lemma:equalanglessymmetric
+NCBKO  lemma:equalanglesNC
+NCOKC  lemma:equalanglesNC
+EABKOBKO  lemma:equalanglesreflexive
+EQOO  cn:equalityreflexive
+ORBEKOO|EQOO|BEKOO
+RAKOO  lemma:ray4
+EABKOgKO  lemma:equalangleshelper
+EAOKCOKC  lemma:equalanglesreflexive
+EAOKCOKh  lemma:equalangleshelper
+ASBKOOKCgKh  defn:anglesum
+EABKCBKC  lemma:equalanglesreflexive
+EABKCgKh  lemma:equalangleshelper
+EAgKhBKC  lemma:equalanglessymmetric
+ASBKOOKCBKC  lemma:anglesumcongruence
+DABKCBKO  lemma:sumofequalsisdouble
+EABKOFKC  lemma:anglebisectorunique
+EABKOBKE  lemma:equalangleshelper
+EABKEBKO  lemma:equalanglessymmetric
+EABKEFKC  lemma:equalanglestransitive
+EAOKCEKC  lemma:equalangleshelper
+EAEKCOKC  lemma:equalanglessymmetric
+EAEKCBKO  lemma:equalanglestransitive
+EAEKCFKC  lemma:equalanglestransitive
+ASBKEEKCBKC  lemma:anglesumrespectscongruence
+EEPQKE  lemma:congruencesymmetric
+EEKEKC  lemma:congruencetransitive
+EEKEKF  lemma:congruencetransitive
+EEBEFC  proposition:04
+EEECFC  proposition:04
+ASCKFAKCAKF  lemma:anglesumcommutative
+ASCKFBKClmo  lemma:anglesumassociative3
+ASBKCCKFlmo  lemma:anglesumcommutative
+ASAKBlmoAKF  lemma:anglesumassociative
+EAlmoBKF  lemma:anglesubtraction
+ASBKCCKFBKF  lemma:anglesumcongruence
+NCKBA
+ANRAKBd+EAcKdBKC+SScAKB  proposition:23C
+RAKBd
+EAcKdBKC
+SScAKB
+NEcK  lemma:angledistinct
+NEKc  lemma:inequalitysymmetric
+ANRAKcX+EEKXPQ  lemma:layoff
+RAKcX
+EEKXPQ
+ONXJ  defn:on
+EABKCcKd  lemma:equalanglessymmetric
+RAKdB  lemma:ray5
+EABKCXKB  lemma:equalangleshelper
+NCXKB  lemma:equalanglesNC
+NCBKX  lemma:NCorder
+EABKXXKB  lemma:ABCequalsCBA
+EAXKBBKC  lemma:equalanglessymmetric
+EABKXBKC  lemma:equalanglestransitive
+SSAcKB  lemma:samesidesymmetric
+COKKB  defn:collinear
+SSAXKB  lemma:sameside2
+SSXAKB  lemma:samesidesymmetric
+ANEABKCBKq+EACKFqKF+BEBqF  defn:anglesum
+EABKCBKq
+BEBqF
+AOBKCBKF  defn:anglelessthan
+EABKFAKB  lemma:equalanglessymmetric
+EAAKBBKA  lemma:ABCequalsCBA
+EABKFBKA  lemma:equalanglestransitive
+EABKABKF  lemma:equalanglessymmetric
+AOBKXBKF  lemma:angleorderrespectscongruence2
+AOBKXBKA  lemma:angleorderrespectscongruence
+ASBKXXKABKA  lemma:lessanglesum
+EAFKCBKE  lemma:equalanglessymmetric
+NCBKE  lemma:equalanglesNC
+ANRAKBb+EAaKbBKE+SSaAKB  proposition:23C
+RAKBb
+EAaKbBKE
+SSaAKB
+NEaK  lemma:angledistinct
+NEKa  lemma:inequalitysymmetric
+ANRAKaY+EEKYPQ  lemma:layoff
+RAKaY
+EEKYPQ
+ONYJ  defn:on
+EABKEaKb  lemma:equalanglessymmetric
+RAKbB  lemma:ray5
+EABKEYKB  lemma:equalangleshelper
+NCYKB  lemma:equalanglesNC
+NCBKY  lemma:NCorder
+EABKYYKB  lemma:ABCequalsCBA
+EAYKBBKE  lemma:equalanglessymmetric
+EABKYBKE  lemma:equalanglestransitive
+SSAaKB  lemma:samesidesymmetric
+SSAYKB  lemma:sameside2
+SSYAKB  lemma:samesidesymmetric
+ANEABKEBKi+EAEKCiKC+BEBiC  defn:anglesum
+EABKEBKi
+BEBiC
+AOBKEBKC  defn:anglelessthan
+EABKCBKX  lemma:equalanglessymmetric
+AOBKYBKC  lemma:angleorderrespectscongruence2
+AOBKYBKX  lemma:angleorderrespectscongruence
+SSYXKB  lemma:samesidetransitive
+ASBKYYKXBKX  lemma:lessanglesum
+ANEABKYBKp+EAYKXpKX+BEBpX  defn:anglesum
+EAYKXpKX
+EApKXYKX  lemma:equalanglessymmetric
+NCYKX  lemma:equalanglesNC
+EAYKXYKX  lemma:equalanglesreflexive
+ASBKEYKXBKX  lemma:anglesumrespectscongruence
+ASBKEYKXBKC  lemma:anglesumcongruence
+EAYKXEKC  lemma:anglesubtraction
+ANEABKXBKk+EAXKAkKA+BEBkA  defn:anglesum
+EAXKAkKA
+EAkKAXKA  lemma:equalanglessymmetric
+NCXKA  lemma:equalanglesNC
+EAXKAXKA  lemma:equalanglesreflexive
+ASBKCXKABKA  lemma:anglesumrespectscongruence
+ASBKCXKABKF  lemma:anglesumcongruence
+EAXKACKF  lemma:anglesubtraction
+EEPQKX  lemma:congruencesymmetric
+EEPQKY  lemma:congruencesymmetric
+EEKXKC  lemma:congruencetransitive
+EEXACF  proposition:04
+EEKYKE  lemma:congruencetransitive
+EEYXEC  proposition:04
+EEKBKB  cn:congruencereflexive
+EEBYBE  proposition:04
+EEAXFC  lemma:congruenceflip
+EEFCEC  lemma:congruencesymmetric
+EEAXEC  lemma:congruencetransitive
+EEXYEC  lemma:congruenceflip
+EEECXY  lemma:congruencesymmetric
+EEAXXY  lemma:congruencetransitive
+EEYBBE  lemma:congruenceflip
+EEBEEC  lemma:congruencetransitive
+EEYBEC  lemma:congruencetransitive
+EEECYB  lemma:congruencesymmetric
+EEXYYB  lemma:congruencetransitive
+ANONBJ+ONFJ+ONGJ+ONHJ+EEABBF+EEBFFG+EEFGGH+EEGHHA+EAHABABF+EAABFBFG+EABFGFGH+EAFGHGHA+CRAFBG+ONCJ+ONLJ+EEACCL+EECLLA+ONEJ+ONXJ+ONYJ+EEAXXY+EEXYYB+EEYBBE+EEBEEC

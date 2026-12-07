@@ -1,0 +1,30 @@
+AOHGAHGP
+SSAPGH
+NCHGA  lemma:angleorderNC
+NCHGP  lemma:angleorderNC
+NEGH  lemma:NCdistinct
+NEGP  lemma:NCdistinct
+EQHH  cn:equalityreflexive
+ORBEGHH|EQHH|BEGHH
+RAGHH  lemma:ray4
+EQPP  cn:equalityreflexive
+ORBEGPP|EQPP|BEGPP
+RAGPP  lemma:ray4
+ANBEPXH+RAGAX  lemma:crossbar2
+BEPXH
+RAGAX
+BEHXP  axiom:betweennesssymmetry
+EAHGAHGA  lemma:equalanglesreflexive
+EAHGAHGX  lemma:equalangleshelper
+NCPHG  lemma:NCorder
+COPHX  defn:collinear
+COPHP  defn:collinear
+NEPX  lemma:betweennotequal
+NEXP  lemma:inequalitysymmetric
+NCXPG  lemma:NChelper
+NCXGP  lemma:NCorder
+EAXGPXGP  lemma:equalanglesreflexive
+RAGXA  lemma:ray5
+EAXGPAGP  lemma:equalangleshelper
+EAAGPXGP  lemma:equalanglessymmetric
+ASHGAAGPHGP  defn:anglesum

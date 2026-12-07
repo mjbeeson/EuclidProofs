@@ -464,4 +464,6 @@ EABCDABC  lemma:equalanglessymmetric
 EAEABCDE  lemma:equalanglestransitive
 EAEABBCD  lemma:equalanglestransitive
 EAEABABC  lemma:equalanglestransitive
-ANONBJ+ONCJ+ONDJ+ONEJ+EEABBC+EEBCCD+EECDDE+EEDEEA+EAEABABC+EAABCBCD+EABCDCDE+EACDEDEA
+BEByD  axiom:betweennesssymmetry
+CRACBD  defn:cross
+ANONBJ+ONCJ+ONDJ+ONEJ+EEABBC+EEBCCD+EECDDE+EEDEEA+EAEABABC+EAABCBCD+EABCDCDE+EACDEDEA+CRACBD

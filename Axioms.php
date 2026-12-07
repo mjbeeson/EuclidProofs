@@ -4349,7 +4349,8 @@ new Theorem("proposition", "IV.11",
 				array("CIJOPQ", "ONAJ"),
 				array("ONBJ", "ONCJ", "ONDJ", "ONEJ",
 					  "EEABBC", "EEBCCD", "EECDDE", "EEDEEA",
-					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA"
+					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA",
+					  "CRACBD"   // the diagonals AC and BD cross, so the pentagon is not a pentagram
 					),
 				"BCDE"
 				),
@@ -4430,6 +4431,28 @@ new Theorem("proposition", "IV.15",
 					  "BECGF"
 					),
 				"BCDEF"
+				),
+new Theorem("lemma", "lessanglesum",
+// If angle HGA is less than angle HGP and A, P are on the same side of GH,
+// then angle HGP is the sum of the angles HGA and AGP.
+				array("AOHGAHGP", "SSAPGH"),
+				array("ASHGAAGPHGP")
+				),
+new Theorem("proposition", "IV.16A",
+// What Euclid's proof of IV.16 establishes (the closing of the 15-gon is only asserted by him).
+// ABFGH is an inscribed equilateral and equiangular pentagon (as in IV.11), ACL an inscribed
+// equilateral triangle, E bisects the circumference BC, and the circumference AC is cut into
+// five equal parts by X, Y, B, E:  AX = XY = YB = BE = EC.  So BE is the side of a fifteen-angled figure.
+				array("CIJKPQ", "ONAJ"),
+				array("ONBJ", "ONFJ", "ONGJ", "ONHJ",
+					  "EEABBF", "EEBFFG", "EEFGGH", "EEGHHA",
+					  "EAHABABF", "EAABFBFG", "EABFGFGH", "EAFGHGHA",
+					  "CRAFBG",
+					  "ONCJ", "ONLJ", "EEACCL", "EECLLA",
+					  "ONEJ", "ONXJ", "ONYJ",
+					  "EEAXXY", "EEXYYB", "EEYBBE", "EEBEEC"
+					),
+				"BFGHCLEXY"
 				),
 /*
 
