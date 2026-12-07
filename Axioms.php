@@ -2550,6 +2550,16 @@ $results = array(
 				     ), 
 				"X"
 				),
+	// Book II preliminaries: application of areas.
+	new Theorem( "lemma", "parallelogramunique",
+	// Equal parallelograms on the same base, in the same angle and on the same side, coincide.
+				array("PGABCD",
+					  "PGABcd",
+					  "RAADd",
+					  "EFABCDABcd"
+					 ),
+				array("EQDd")
+				),
 	new Theorem( "proposition", "III.01",
 	/* D is the midpoint of chord AB, CE perpendicular to AB at D, 
 	   C and E on the circle, then the midpoint F of CE is the center.  */

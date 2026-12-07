@@ -1,0 +1,62 @@
+PGABCD
+PGABcd
+RAADd
+EFABCDABcd
+TCBADDCB  proposition:34
+TCBAddcB  proposition:34
+ETBADDCB  axiom:congruentequal
+ETBAddcB  axiom:congruentequal
+ETBADBDC  axiom:ETpermutation
+ETBDCBAD  axiom:ETsymmetric
+ETBDCABD  axiom:ETpermutation
+ETABDBDC  axiom:ETsymmetric
+ETBAdBdc  axiom:ETpermutation
+ETBdcBAd  axiom:ETsymmetric
+ETBdcABd  axiom:ETpermutation
+ETABdBdc  axiom:ETsymmetric
+ANMIAXC+MIBXD  lemma:diagonalsbisect
+MIAXC
+MIBXD
+ANBEAXC+EEAXXC  defn:midpoint
+BEAXC
+ANBEBXD+EEBXXD  defn:midpoint
+BEBXD
+CRACBD  defn:cross
+ANMIAYc+MIBYd  lemma:diagonalsbisect
+MIAYc
+MIBYd
+ANBEAYc+EEAYYc  defn:midpoint
+BEAYc
+ANBEBYd+EEBYYd  defn:midpoint
+BEBYd
+CRAcBd  defn:cross
+PRABCD  defn:parallelogram
+NCABD  lemma:parallelNC
+PRABcd  defn:parallelogram
+NCABd  lemma:parallelNC
+OSABDC  lemma:crossimpliesopposite
+OSABdc  lemma:crossimpliesopposite
+ETABDABd  axiom:halvesofequals
+ETABDdAB  axiom:ETpermutation
+ETdABABD  axiom:ETsymmetric
+ETdABDAB  axiom:ETpermutation
+ETDABdAB  axiom:ETsymmetric
+ANBEZAd+BEZAD  defn:ray
+BEZAd
+BEZAD
+BEDAZ  axiom:betweennesssymmetry
+BEdAZ  axiom:betweennesssymmetry
+EQAA  cn:equalityreflexive
+COABA  defn:collinear
+SSDdAB  defn:sameside
+NCDAB  lemma:NCorder
+NCdAB  lemma:NCorder
+TRDAB  defn:triangle
+TRdAB  defn:triangle
+COADd  lemma:rayimpliescollinear
+CODdA  lemma:collinearorder
+NEDd  assumption
+ PRDdAB  proposition:39
+ NCDdA  lemma:parallelNC
+ CODdA
+EQDd  reductio
