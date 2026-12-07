@@ -3999,6 +3999,17 @@ new Theorem("proposition", "III.29",
 					),
 				array("EEBCEF")
 				),
+new Theorem("lemma", "III.29A",
+// In a circle, equal angles at the circumference stand on equal straight lines
+// (III.26 followed by III.29, as Euclid uses them in IV.11).
+				array("CIJGPQ",
+					  "ONAJ", "ONBJ", "ONCJ",
+					  "ONDJ", "ONEJ", "ONFJ",
+					  "NCBCA", "NCEFD",
+					  "EABACEDF"
+					),
+				array("EEBCEF")
+				),
 new Theorem("proposition", "III.30",
 // To bisect a given circumference.
 // The given circumference is AKB.  X is on it (same side of AB as K), and the
@@ -4332,6 +4343,15 @@ new Theorem("proposition", "IV.10",
 					  "DAAXBBAX"
 					),
 				"X"
+				),
+new Theorem("proposition", "IV.11",
+// In a given circle to inscribe an equilateral and equiangular pentagon.
+				array("CIJOPQ", "ONAJ"),
+				array("ONBJ", "ONCJ", "ONDJ", "ONEJ",
+					  "EEABBC", "EEBCCD", "EECDDE", "EEDEEA",
+					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA"
+					),
+				"BCDE"
 				),
 new Theorem("proposition", "IV.15",
 // In a given circle to inscribe an equilateral and equiangular hexagon.
