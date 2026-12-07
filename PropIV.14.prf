@@ -1,0 +1,29 @@
+EEABBC
+EEBCCD
+EECDDE
+EEDEEA
+EAEABABC
+EAABCBCD
+EABCDCDE
+EACDEDEA
+SSADBC
+SSEBDC
+ANNEXB+EEXBXA+EEXBXC+EEXBXD+EEXBXE  lemma:IV.13A
+NEXB
+EEXBXA
+EEXBXC
+EEXBXD
+EEXBXE
+NEXA  axiom:nocollapse
+CIJXXA  postulate:Euclid3
+ONBJ  defn:on
+EEXCXB  lemma:congruencesymmetric
+EEXCXA  lemma:congruencetransitive
+ONCJ  defn:on
+EEXDXB  lemma:congruencesymmetric
+EEXDXA  lemma:congruencetransitive
+ONDJ  defn:on
+EEXEXB  lemma:congruencesymmetric
+EEXEXA  lemma:congruencetransitive
+ONEJ  defn:on
+ANCIJXXA+ONBJ+ONCJ+ONDJ+ONEJ

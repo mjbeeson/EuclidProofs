@@ -1,0 +1,292 @@
+EEABBC
+EEBCCD
+EECDDE
+EEDEEA
+EAEABABC
+EAABCBCD
+EABCDCDE
+EACDEDEA
+SSADBC
+SSEBDC
+ANNEXB+EEXBXA+EEXBXC+EEXBXD+EEXBXE  lemma:IV.13A
+NEXB
+EEXBXA
+EEXBXC
+EEXBXD
+EEXBXE
+NEXA  axiom:nocollapse
+CIKXXA  postulate:Euclid3
+EEXAXA  cn:congruencereflexive
+ONAK  defn:on
+ONBK  defn:on
+EEXCXB  lemma:congruencesymmetric
+EEXCXA  lemma:congruencetransitive
+ONCK  defn:on
+EEXDXB  lemma:congruencesymmetric
+EEXDXA  lemma:congruencetransitive
+ONDK  defn:on
+EEXEXB  lemma:congruencesymmetric
+EEXEXA  lemma:congruencetransitive
+ONEK  defn:on
+NCABC  lemma:equalanglesNC
+NCBCD  lemma:equalanglesNC
+NCCDE  lemma:equalanglesNC
+NCDEA  lemma:equalanglesNC
+EAABCEAB  lemma:equalanglessymmetric
+NCEAB  lemma:equalanglesNC
+EEBCAB  lemma:congruencesymmetric
+EEABCD  lemma:congruencetransitive
+EECDAB  lemma:congruencesymmetric
+EEABDE  lemma:congruencetransitive
+EEDEAB  lemma:congruencesymmetric
+EEABEA  lemma:congruencetransitive
+EEEAAB  lemma:congruencesymmetric
+EEXAXB  lemma:congruencesymmetric
+EEXCXD  lemma:congruencetransitive
+EEXDXE  lemma:congruencetransitive
+EEXEXA  lemma:congruencetransitive
+EEABBC
+EEBABC  lemma:congruenceflip
+NCABC
+ANOSAXBC+NCAXB  lemma:IV.12A
+NCAXB
+EEBCAB
+EEABCD
+EECBCD  lemma:congruenceflip
+NCBCD
+ANOSBXCD+NCBXC  lemma:IV.12A
+NCBXC
+EECDAB
+EEABDE
+EEDCDE  lemma:congruenceflip
+NCCDE
+ANOSCXDE+NCCXD  lemma:IV.12A
+NCCXD
+EEDEAB
+EEABEA
+EEEDEA  lemma:congruenceflip
+NCDEA
+ANOSDXEA+NCDXE  lemma:IV.12A
+NCDXE
+EEEAAB
+EEAEAB  lemma:congruenceflip
+NCEAB
+ANOSEXAB+NCEXA  lemma:IV.12A
+NCEXA
+NEAB  lemma:NCdistinct
+ANBEAUB+EEUAUB  proposition:10
+BEAUB
+EEUAUB
+NCABX  lemma:NCorder
+EQAA  cn:equalityreflexive
+COABA  defn:collinear
+COAUB  defn:collinear
+COABU  lemma:collinearorder
+NEAU  lemma:betweennotequal
+NCAUX  lemma:NChelper
+NEUX  lemma:NCdistinct
+EEAUBU  lemma:congruenceflip
+EEXAXB
+EEAXBX  lemma:congruenceflip
+RRAUX  defn:rightangle
+NEBC  lemma:NCdistinct
+ANBEBVC+EEVBVC  proposition:10
+BEBVC
+EEVBVC
+NCBCX  lemma:NCorder
+EQBB  cn:equalityreflexive
+COBCB  defn:collinear
+COBVC  defn:collinear
+COBCV  lemma:collinearorder
+NEBV  lemma:betweennotequal
+NCBVX  lemma:NChelper
+NEVX  lemma:NCdistinct
+EEBVCV  lemma:congruenceflip
+EEXBXC
+EEBXCX  lemma:congruenceflip
+RRBVX  defn:rightangle
+NECD  lemma:NCdistinct
+ANBECWD+EEWCWD  proposition:10
+BECWD
+EEWCWD
+NCCDX  lemma:NCorder
+EQCC  cn:equalityreflexive
+COCDC  defn:collinear
+COCWD  defn:collinear
+COCDW  lemma:collinearorder
+NECW  lemma:betweennotequal
+NCCWX  lemma:NChelper
+NEWX  lemma:NCdistinct
+EECWDW  lemma:congruenceflip
+EEXCXD
+EECXDX  lemma:congruenceflip
+RRCWX  defn:rightangle
+NEDE  lemma:NCdistinct
+ANBEDYE+EEYDYE  proposition:10
+BEDYE
+EEYDYE
+NCDEX  lemma:NCorder
+EQDD  cn:equalityreflexive
+CODED  defn:collinear
+CODYE  defn:collinear
+CODEY  lemma:collinearorder
+NEDY  lemma:betweennotequal
+NCDYX  lemma:NChelper
+NEYX  lemma:NCdistinct
+EEDYEY  lemma:congruenceflip
+EEXDXE
+EEDXEX  lemma:congruenceflip
+RRDYX  defn:rightangle
+NEEA  lemma:NCdistinct
+ANBEEZA+EEZEZA  proposition:10
+BEEZA
+EEZEZA
+NCEAX  lemma:NCorder
+EQEE  cn:equalityreflexive
+COEAE  defn:collinear
+COEZA  defn:collinear
+COEAZ  lemma:collinearorder
+NEEZ  lemma:betweennotequal
+NCEZX  lemma:NChelper
+NEZX  lemma:NCdistinct
+EEEZAZ  lemma:congruenceflip
+EEXEXA
+EEEXAX  lemma:congruenceflip
+RREZX  defn:rightangle
+NCXAB  lemma:NCorder
+TRXAB  defn:triangle
+NCAUX  lemma:rightangleNC
+NCXAU  lemma:NCorder
+TRXAU  defn:triangle
+NEAX  lemma:NCdistinct
+EQXX  cn:equalityreflexive
+ORBEAXX|EQXX|BEAXX
+RAAXX  lemma:ray4
+ORBEAUB|EQUB|BEABU
+RAABU  lemma:ray4
+NCXBC  lemma:NCorder
+TRXBC  defn:triangle
+EEXBXA
+EEXCXB
+EEBCAB
+ANEABXCAXB+EACBXBAX+EAXCBXBA  proposition:08
+EACBXBAX
+NCCBX  lemma:NCorder
+EAXBCCBX  lemma:ABCequalsCBA
+EAXBCBAX  lemma:equalanglestransitive
+NCBAX  lemma:NCorder
+EABAXXAB  lemma:ABCequalsCBA
+EAXBCXAB  lemma:equalanglestransitive
+EAXBCXAU  lemma:equalangleshelper
+EAXAUXBC  lemma:equalanglessymmetric
+NEBX  lemma:NCdistinct
+ORBEBXX|EQXX|BEBXX
+RABXX  lemma:ray4
+ORBEBVC|EQVC|BEBCV
+RABCV  lemma:ray4
+EAXAUXBV  lemma:equalangleshelper
+EAXBVXAU  lemma:equalanglessymmetric
+NCBVX  lemma:rightangleNC
+NCXBV  lemma:NCorder
+TRXBV  defn:triangle
+EABVXAUX  lemma:Euclid4
+ANEEBVAU+EEXVXU+EABXVAXU  proposition:26B
+EEXVXU
+NCXCD  lemma:NCorder
+TRXCD  defn:triangle
+EEXCXA
+EEXDXB
+EECDAB
+ANEACXDAXB+EADCXBAX+EAXDCXBA  proposition:08
+EADCXBAX
+NCDCX  lemma:NCorder
+EAXCDDCX  lemma:ABCequalsCBA
+EAXCDBAX  lemma:equalanglestransitive
+NCBAX  lemma:NCorder
+EABAXXAB  lemma:ABCequalsCBA
+EAXCDXAB  lemma:equalanglestransitive
+EAXCDXAU  lemma:equalangleshelper
+EAXAUXCD  lemma:equalanglessymmetric
+NECX  lemma:NCdistinct
+ORBECXX|EQXX|BECXX
+RACXX  lemma:ray4
+ORBECWD|EQWD|BECDW
+RACDW  lemma:ray4
+EAXAUXCW  lemma:equalangleshelper
+EAXCWXAU  lemma:equalanglessymmetric
+NCCWX  lemma:rightangleNC
+NCXCW  lemma:NCorder
+TRXCW  defn:triangle
+EACWXAUX  lemma:Euclid4
+ANEECWAU+EEXWXU+EACXWAXU  proposition:26B
+EEXWXU
+NCXDE  lemma:NCorder
+TRXDE  defn:triangle
+EEXDXA
+EEXEXB
+EEDEAB
+ANEADXEAXB+EAEDXBAX+EAXEDXBA  proposition:08
+EAEDXBAX
+NCEDX  lemma:NCorder
+EAXDEEDX  lemma:ABCequalsCBA
+EAXDEBAX  lemma:equalanglestransitive
+NCBAX  lemma:NCorder
+EABAXXAB  lemma:ABCequalsCBA
+EAXDEXAB  lemma:equalanglestransitive
+EAXDEXAU  lemma:equalangleshelper
+EAXAUXDE  lemma:equalanglessymmetric
+NEDX  lemma:NCdistinct
+ORBEDXX|EQXX|BEDXX
+RADXX  lemma:ray4
+ORBEDYE|EQYE|BEDEY
+RADEY  lemma:ray4
+EAXAUXDY  lemma:equalangleshelper
+EAXDYXAU  lemma:equalanglessymmetric
+NCDYX  lemma:rightangleNC
+NCXDY  lemma:NCorder
+TRXDY  defn:triangle
+EADYXAUX  lemma:Euclid4
+ANEEDYAU+EEXYXU+EADXYAXU  proposition:26B
+EEXYXU
+NCXEA  lemma:NCorder
+TRXEA  defn:triangle
+EEXEXA
+EEXAXB
+EEEAAB
+ANEAEXAAXB+EAAEXBAX+EAXAEXBA  proposition:08
+EAAEXBAX
+NCAEX  lemma:NCorder
+EAXEAAEX  lemma:ABCequalsCBA
+EAXEABAX  lemma:equalanglestransitive
+NCBAX  lemma:NCorder
+EABAXXAB  lemma:ABCequalsCBA
+EAXEAXAB  lemma:equalanglestransitive
+EAXEAXAU  lemma:equalangleshelper
+EAXAUXEA  lemma:equalanglessymmetric
+NEEX  lemma:NCdistinct
+ORBEEXX|EQXX|BEEXX
+RAEXX  lemma:ray4
+ORBEEZA|EQZA|BEEAZ
+RAEAZ  lemma:ray4
+EAXAUXEZ  lemma:equalangleshelper
+EAXEZXAU  lemma:equalanglessymmetric
+NCEZX  lemma:rightangleNC
+NCXEZ  lemma:NCorder
+TRXEZ  defn:triangle
+EAEZXAUX  lemma:Euclid4
+ANEEEZAU+EEXZXU+EAEXZAXU  proposition:26B
+EEXZXU
+NEXU  lemma:inequalitysymmetric
+CIJXXU  postulate:Euclid3
+EEXUXU  cn:congruencereflexive
+ONUJ  defn:on
+TAABJU  lemma:III.16C
+ONVJ  defn:on
+TABCJV  lemma:III.16C
+ONWJ  defn:on
+TACDJW  lemma:III.16C
+ONYJ  defn:on
+TADEJY  lemma:III.16C
+ONZJ  defn:on
+TAEAJZ  lemma:III.16C
+ANCIJXXU+TAABJU+TABCJV+TACDJW+TADEJY+TAEAJZ+BEAUB+BEBVC+BECWD+BEDYE+BEEZA

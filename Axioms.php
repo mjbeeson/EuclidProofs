@@ -4374,6 +4374,36 @@ new Theorem("proposition", "IV.12",
 					),
 				"BCDEGHLMN"
 				),
+new Theorem("lemma", "IV.13A",
+// In an equilateral and equiangular pentagon ABCDE, with A, D on the same side of BC and
+// E, B on the same side of DC (Euclid reads this from the figure), the center X of the circle
+// through B, C, D is equidistant from all five vertices.  Used for IV.13 and IV.14.
+				array("EEABBC", "EEBCCD", "EECDDE", "EEDEEA",
+					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA",
+					  "SSADBC", "SSEBDC"),   // A, D on the same side of BC; E, B on the same side of DC
+				array("NEXB", "EEXBXA", "EEXBXC", "EEXBXD", "EEXBXE"),
+				"X"
+				),
+new Theorem("proposition", "IV.13",
+// In a given equilateral and equiangular pentagon to inscribe a circle.
+// The circle touches each side at a point between its ends.
+				array("EEABBC", "EEBCCD", "EECDDE", "EEDEEA",
+					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA",
+					  "SSADBC", "SSEBDC"),   // A, D on the same side of BC; E, B on the same side of DC
+				array("CIJXXU",
+					  "TAABJU", "TABCJV", "TACDJW", "TADEJY", "TAEAJZ",
+					  "BEAUB", "BEBVC", "BECWD", "BEDYE", "BEEZA"
+					),
+				"JXUVWYZ"
+				),
+new Theorem("proposition", "IV.14",
+// About a given equilateral and equiangular pentagon to circumscribe a circle.
+				array("EEABBC", "EEBCCD", "EECDDE", "EEDEEA",
+					  "EAEABABC", "EAABCBCD", "EABCDCDE", "EACDEDEA",
+					  "SSADBC", "SSEBDC"),   // A, D on the same side of BC; E, B on the same side of DC
+				array("CIJXXA", "ONBJ", "ONCJ", "ONDJ", "ONEJ"),
+				"JX"
+				),
 new Theorem("proposition", "IV.15",
 // In a given circle to inscribe an equilateral and equiangular hexagon.
 // AD, BE, CF are diameters, as in Euclid's construction.
