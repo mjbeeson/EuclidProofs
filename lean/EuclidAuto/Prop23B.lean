@@ -1,0 +1,215 @@
+import EuclidAuto.Basic
+import EuclidAuto.L_8_2
+import EuclidAuto.L_8_3
+import EuclidAuto.L_9_5
+import EuclidAuto.L_Euclid4
+import EuclidAuto.L_angledistinct
+import EuclidAuto.L_collinear4
+import EuclidAuto.L_collinear5
+import EuclidAuto.L_collinearright
+import EuclidAuto.L_doublereverse
+import EuclidAuto.L_equalanglesNC
+import EuclidAuto.L_equalanglesflip
+import EuclidAuto.L_equalangleshelper
+import EuclidAuto.L_equalanglestransitive
+import EuclidAuto.L_extension
+import EuclidAuto.L_layoff
+import EuclidAuto.L_ray4
+import EuclidAuto.L_ray5
+import EuclidAuto.L_rayimpliescollinear
+import EuclidAuto.L_raystrict
+import EuclidAuto.L_rightangleNC
+import EuclidAuto.L_supplements
+import EuclidAuto.Prop04
+import EuclidAuto.Prop11B
+import EuclidAuto.Prop12
+import EuclidAuto.Prop23
+import EuclidAuto.BK
+set_option maxHeartbeats 0
+
+set_option linter.unusedSectionVars false
+namespace Euclid
+variable {𝕄 : Type} [EuclidSig 𝕄] [Euclid 𝕄]
+
+theorem «proposition:23B» (A B D C E P : 𝕄) (h1 : NE A B) (h2 : NC D C E) (h3 : NC A B P) :
+    ∃ X Y, (RA A B Y) ∧ (EA X A Y D C E) ∧ (OS X A B P) := by
+  obtain ⟨F, G, h5⟩ := «proposition:23» A B D C E h1 h2
+  have h7 : NE A G := «lemma:raystrict» A B G (by bk)
+  have h22 : NC A B F := by
+    have hf : (CO A B F) → False := by
+      intro h9
+      have h11 : NC F A G := «lemma:equalanglesNC» D C E F A G (by bk)
+      have h12 : CO A B G := «lemma:rayimpliescollinear» A B G (by bk)
+      have h13 : CO B F G := «lemma:collinear4» A B F G h9 h12 h1
+      have h19 : NE F B := by
+        intro h15
+        have h16 : RA A F G := by have hr := (show RA A B G by bk); subst h15; exact hr
+        have h17 : CO A F G := «lemma:rayimpliescollinear» A F G h16
+        exact nc_co_false h11 (show CO F A G by bk)
+      have h21 : CO F A G := «lemma:collinear4» B F A G (by bk) h13 (by bk)
+      exact nc_co_false h11 h21
+    exact nc_of_not_co hf
+  obtain ⟨H, h23⟩ := «proposition:12» A B F h1 h22
+  obtain ⟨J, h24⟩ := id h23
+  have h27 : NC J H F := «lemma:rightangleNC» J H F (by bk)
+  have h31 : NE F H := by
+    intro h28
+    have h29 : CO A B F := by have hr := (show CO A B H by bk); subst h28; exact hr
+    exact nc_co_false (show NC A B F by bk) h29
+  have h34 : NE J H := by
+    intro h32
+    have h33 : CO J H F := Or.inl h32
+    exact nc_co_false h27 h33
+  obtain ⟨T, h36⟩ := «lemma:extension» J H H J h34 (by bk)
+  have h38 : CO J H T := Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (show BE J H T by bk)))))
+  have h41 : CO B J H := «lemma:collinear4» A B J H (by bk) (by bk) h1
+  have h47 : CO J B T := «lemma:collinear4» H J B T (by bk) (by bk) (by bk)
+  have h51 : CO A J H := «lemma:collinear4» B A J H (by bk) (by bk) (by bk)
+  have h53 : CO J A T := «lemma:collinear4» H J A T (by bk) (by bk) (by bk)
+  have h58 : NC J T P := by
+    have hf : (CO J T P) → False := by
+      intro h55
+      have h57 : CO A B P := «lemma:collinear5» J T A B P (by bk) (by bk) (by bk) (by bk)
+      exact nc_co_false h3 h57
+    exact nc_of_not_co hf
+  obtain ⟨Q, h59⟩ := «proposition:11B» J H T P (by bk) h58
+  have h61 : NC J H Q := «lemma:rightangleNC» J H Q (by bk)
+  have h64 : NE H Q := by
+    intro h62
+    have h63 : CO J H Q := Or.inr (Or.inr (Or.inl h62))
+    exact nc_co_false h61 h63
+  have h67 : NE H F := by
+    intro h65
+    have h66 : CO J H F := Or.inr (Or.inr (Or.inl h65))
+    exact nc_co_false h27 h66
+  obtain ⟨S, h68⟩ := «lemma:layoff» H Q H F h64 h67
+  have h72 : NE D C := («lemma:angledistinct» F A G D C E (by bk)).2.2.2.1
+  have h74 : NE C E := («lemma:angledistinct» F A G D C E (by bk)).2.2.2.2.1
+  have h78 : RR J H S := «lemma:8.3» J H Q S (by bk) (by bk)
+  have h79 : RR S H J := «lemma:8.2» J H S h78
+  have h80 : EA J H F J H S := «lemma:Euclid4» J H F J H S (by bk) h78
+  have h82 : NE H S := («lemma:angledistinct» J H F J H S h80).2.2.2.2.1
+  have h211 : EA F A G S A G := by
+    have hor : (A = H) ∨ (NE A H) := Classical.byCases (fun h : A = H => Or.inl h) (fun h => Or.inr h)
+    rcases hor with h84 | h102
+    · have h86 : RR J A F := by have hr := (show RR J H F by bk); subst h84; exact hr
+      have h87 : RR J A S := by subst h84; exact h78
+      have h90 : CO A B G := «lemma:rayimpliescollinear» A B G (by bk)
+      have h91 : CO J H G := «lemma:collinear5» A B J H G h1 (by bk) (by bk) h90
+      have h92 : CO J A G := by subst h84; exact h91
+      have h95 : RR G A F := «lemma:collinearright» J A F G (by bk) h92 (by bk)
+      have h96 : RR F A G := «lemma:8.2» G A F h95
+      have h98 : RR G A S := «lemma:collinearright» J A S G (by bk) h92 (by bk)
+      have h99 : RR S A G := «lemma:8.2» G A S h98
+      have h100 : EA F A G S A G := «lemma:Euclid4» F A G S A G h96 h99
+      exact h100
+    · have h103 : EE F H S H := («lemma:doublereverse» H S H F (by bk)).1
+      have h105 : RR A H F := «lemma:collinearright» J H F A (by bk) (by bk) h102
+      have h106 : RR F H A := «lemma:8.2» A H F h105
+      have h108 : RR J H S := «lemma:8.2» S H J (by bk)
+      have h109 : RR A H S := «lemma:collinearright» J H S A h108 (by bk) h102
+      have h110 : EA A H F A H S := «lemma:Euclid4» A H F A H S h105 h109
+      have h111 : NC F H A := «lemma:rightangleNC» F H A h106
+      have h113 : EA F H A A H S := «lemma:equalanglestransitive» F H A A H F A H S (by bk) h110
+      have h114 : NC A H S := «lemma:rightangleNC» A H S h109
+      have h116 : EA F H A S H A := «lemma:equalanglestransitive» F H A A H S S H A h113 (by bk)
+      have h121 : NC S H A := by
+        have hf : (CO S H A) → False := by
+          intro h119
+          exact nc_co_false h114 (show CO A H S by bk)
+        exact nc_of_not_co hf
+      have h122 : (EE F A S A) ∧ (EA H F A H S A) ∧ (EA H A F H A S) := «proposition:04» H F H S A A (by bk) (by bk) h116
+      have h126 : NC F A H := by
+        have hf : (CO F A H) → False := by
+          intro h124
+          exact nc_co_false h111 (show CO F H A by bk)
+        exact nc_of_not_co hf
+      have h130 : NC H A S := by
+        have hf : (CO H A S) → False := by
+          intro h128
+          exact nc_co_false h121 (show CO S H A by bk)
+        exact nc_of_not_co hf
+      have h132 : EA F A H H A S := «lemma:equalanglestransitive» F A H H A F H A S (by bk) (by bk)
+      have h133 : EA F A H S A H := «lemma:equalanglestransitive» F A H H A S S A H h132 (by bk)
+      have h137 : CO A B A := Or.inr (Or.inl (show A = A by bk))
+      have h138 : CO A B G := «lemma:rayimpliescollinear» A B G (by bk)
+      have h146 : CO G H A := by
+        have hor : (G = H) ∨ (NE G H) := Classical.byCases (fun h : G = H => Or.inl h) (fun h => Or.inr h)
+        rcases hor with h140 | h143
+        · have h141 : CO G H A := Or.inl h140
+          exact h141
+        · have h144 : CO G H A := «lemma:collinear5» A B G H A h1 h138 (by bk) h137
+          exact h144
+      have h147 : NE F A := («lemma:angledistinct» F A H S A H h133).1
+      have h149 : RA A F F := «lemma:ray4» A F F (Or.inr (Or.inl (show F = F by bk))) (by bk)
+      have h150 : NE S A := («lemma:angledistinct» F A H S A H h133).2.2.2.1
+      have h152 : RA A S S := «lemma:ray4» A S S (Or.inr (Or.inl (show S = S by bk))) (by bk)
+      have h153 : (G = H) ∨ (G = A) ∨ (H = A) ∨ (BE H G A) ∨ (BE G H A) ∨ (BE G A H) := h146
+      have h209 : EA F A G S A G := by
+        rcases h153 with h155 | h160 | h167 | h172 | h186 | h200
+        · have h158 : EA F A G S A G := by
+            have hf : (¬(EA F A G S A G)) → False := by
+              intro h156
+              have h157 : EA F A G S A G := by subst h155; exact h133
+              exact h156 h157
+            exact Classical.byContradiction hf
+          exact h158
+        · have h165 : EA F A G S A G := by
+            have hf : (¬(EA F A G S A G)) → False := by
+              intro h161
+              have h163 : NE A G := «lemma:raystrict» A B G (by bk)
+              exact (show NE G A by bk) h160
+            exact Classical.byContradiction hf
+          exact h165
+        · have h170 : EA F A G S A G := by
+            have hf : (¬(EA F A G S A G)) → False := by
+              intro h168
+              exact (show NE H A by bk) h167
+            exact Classical.byContradiction hf
+          exact h170
+        · have h174 : RA A H G := «lemma:ray4» A G H (Or.inl (show BE A G H by bk)) h102
+          have h178 : NC S A H := by
+            have hf : (CO S A H) → False := by
+              intro h176
+              exact nc_co_false h121 (show CO S H A by bk)
+            exact nc_of_not_co hf
+          have h180 : EA F A H F A G := «lemma:equalangleshelper» F A H F A H F G (by bk) h149 h174
+          have h181 : EA S A H S A G := «lemma:equalangleshelper» S A H S A H S G (by bk) h152 h174
+          have h183 : EA F A G S A H := «lemma:equalanglestransitive» F A G F A H S A H (by bk) h133
+          have h184 : EA F A G S A G := «lemma:equalanglestransitive» F A G S A H S A G h183 h181
+          exact h184
+        · have h188 : RA A H G := «lemma:ray4» A G H (Or.inr (Or.inr ((show BE A H G by bk)))) h102
+          have h192 : NC S A H := by
+            have hf : (CO S A H) → False := by
+              intro h190
+              exact nc_co_false h121 (show CO S H A by bk)
+            exact nc_of_not_co hf
+          have h194 : EA F A H F A G := «lemma:equalangleshelper» F A H F A H F G (by bk) h149 h188
+          have h195 : EA S A H S A G := «lemma:equalangleshelper» S A H S A H S G (by bk) h152 h188
+          have h197 : EA F A G S A H := «lemma:equalanglestransitive» F A G F A H S A H (by bk) h133
+          have h198 : EA F A G S A G := «lemma:equalanglestransitive» F A G S A H S A G h197 h195
+          exact h198
+        · have h203 : SU H A F F G := ⟨(show RA A F F by bk), (show BE H A G by bk)⟩
+          have h204 : SU H A S S G := ⟨h152, (show BE H A G by bk)⟩
+          have h206 : EA H A F H A S := «lemma:equalanglesflip» F A H S A H (by bk)
+          have h207 : EA F A G S A G := «lemma:supplements» H A F H A S F G S G h206 h203 h204
+          exact h207
+      exact h209
+  have h214 : EA S A G D C E := «lemma:equalanglestransitive» S A G F A G D C E (by bk) (by bk)
+  have h217 : RA H S Q := «lemma:ray5» H Q S (by bk)
+  have h219 : OS S J T P := «lemma:9.5» Q J T P H S (by bk) h217 (by bk)
+  obtain ⟨M, h220⟩ := id h219
+  have h228 : CO T A B := «lemma:collinear4» J T A B (by bk) (by bk) (by bk)
+  have h231 : CO A J T := «lemma:collinear4» B A J T (by bk) (by bk) (by bk)
+  have h233 : CO B J T := «lemma:collinear4» A B J T (by bk) (by bk) h1
+  have h236 : CO A B M := «lemma:collinear5» J T A B M (by bk) (by bk) (by bk) (by bk)
+  have h241 : NC A B S := by
+    have hf : (CO A B S) → False := by
+      intro h237
+      have h240 : CO J T S := «lemma:collinear5» A B J T S h1 (by bk) (by bk) h237
+      exact nc_co_false (show NC J T S by bk) h240
+    exact nc_of_not_co hf
+  have h242 : OS S A B P := ⟨M, (show BE S M P by bk), h236, h241⟩
+  exact ⟨S, G, (show (RA A B G) ∧ (EA S A G D C E) ∧ (OS S A B P) by bk)⟩
+
+end Euclid

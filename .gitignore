@@ -1,3 +1,5 @@
 dependencies/
 *.prfdep
 .DS_Store
+lean/.lake/
+lean/.auto_sites.json

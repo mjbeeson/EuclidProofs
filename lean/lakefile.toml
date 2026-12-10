@@ -1,0 +1,8 @@
+name = "EuclidLean"
+defaultTargets = ["EuclidLean"]
+
+[[lean_lib]]
+name = "EuclidLean"
+
+[[lean_lib]]
+name = "EuclidAuto"

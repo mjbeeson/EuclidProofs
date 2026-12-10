@@ -15,7 +15,7 @@ LCEFJ  assumption
 	ANCIJcpq+COEFx+COEFy+COEFz+CAxyJz  defn:linecutscircle
 	COEFx
 	CAxyJz
-	ANCIJcpq+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
+	ANCIJuvw+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
 	ICxJ
 	cases NOLCEFJ:EQxB|NExB
 		case 1:EQxB

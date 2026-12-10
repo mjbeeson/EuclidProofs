@@ -704,7 +704,8 @@ $definitions = array(
 	                      "BEAEB",
 	                      "ICAJ",
 						  "OCBJ"
-						 )
+						 ),
+					"CPQ"   // the center and radius of J
 				  ),
 	new Definition( "linecutscircle", "LCABJ",
 					"AB (produced) cuts circle J",

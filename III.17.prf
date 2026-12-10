@@ -69,7 +69,7 @@ LCAYJ  assumption
 	ANCIJcpq+COAYx+COAYy+COAYz+CAxyJz  defn:linecutscircle
 	COAYx
 	CAxyJz
-	ANCIJcpq+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
+	ANCIJuvw+ONzJ+BExzy+ICxJ+OCyJ  defn:segmentcutscircle
 	ICxJ
 	cases NOLCAYJ:EQxX|NExX
 		case 1:EQxX
