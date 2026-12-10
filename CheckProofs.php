@@ -636,6 +636,26 @@ function check_fresh($prop, $unifier, $vars, $given)
     }
 }
 
+//_________________________________________________
+
+function existential_vars($authority)
+// Return the letters that must be fresh when $authority is used to deduce a line.
+// For axioms and theorems these are just the declared existential letters.
+// For a definition, every letter of the definiens (the field 'conclusion') that does
+// not occur in the definiendum (the field 'hypotheses') is existential, whether or
+// not Axioms.php declares it so.  Otherwise a proof could unfold the definition and
+// give such a letter any value it liked, e.g. a different center for the same circle.
+{ $ans = $authority->existential;
+  if(get_class($authority) != "Definition")
+     return $ans;
+  $defined = vars_in($authority->hypotheses);
+  foreach(str_split(vars_in($authority->conclusion)) as $v)
+     { if(strstr($defined, $v) === FALSE && strstr($ans, $v) === FALSE)
+          $ans = $ans . $v;
+     }
+  return $ans;
+}
+
 //____________________________________________________
 function process_dependencies($filename, $dependencies)
 // $dependencies is a Stack object containing entries (one, two),
@@ -963,9 +983,9 @@ function check_proof($filename)
 					     // echo "Unifying $prop and $x  with \n";
 					     // print_r($unifier);
 					     // if($unifier == false) echo "failed\n";
-					  if($unifier != false && $authority->existential != "")
+					  if($unifier != false && existential_vars($authority) != "")
 						 { 
-							check_fresh($prop, $unifier, $authority->existential, $valid->stk);
+							check_fresh($prop, $unifier, existential_vars($authority), $valid->stk);
 						 }
 					  if($unifier != false)
 					     { $new_unifier = verify($authority->hypotheses, $unifier, $valid, 
@@ -1052,7 +1072,7 @@ function check_proof($filename)
 				      die();
 				    }
 				 // echo "Hey! $prop\n"; 
-				 check_fresh($prop,$unifier,$authority->existential,$valid->stk);
+				 check_fresh($prop,$unifier,existential_vars($authority),$valid->stk);
 				 $new_unifier = verify($authority->hypotheses, $unifier,$valid,$linenumber, $dependencies);
 				 if($new_unifier != false)
 				    { $valid->push($prop,$linenumber);
